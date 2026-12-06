@@ -6,4 +6,4 @@
 
 + changes Core,
   - Patch, functional processes optimized and algorithms improved
-  - Patch, official support game-version v1.347 & v1.348+, beta-server
+  - Patch, official support game-version v1.349 & v1.350+, beta-server
