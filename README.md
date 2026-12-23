@@ -84,11 +84,6 @@ In this city, **20** buildings have finished production, but only **18** can be 
 
 ## Setup
 
-This guide covers the **WebSocket build**. It uses a local .NET server, a Tampermonkey loader, and a separate helper script. Start with the matching files below, the [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0), and a browser with [Tampermonkey](https://www.tampermonkey.net/).
-
-<details>
-<summary>Using the original desktop package?</summary>
-
 The [desktop ZIP](https://github.com/cfHxqA/Forge-of-Empires-Helper.Bot/raw/main/FoE-Helper.Bot.zip) and its [changelog](https://github.com/cfHxqA/Forge-of-Empires-Helper.Bot/blob/main/CHANGELOG.md) belong to the desktop distribution. If your extracted folder contains `BotNix.ClientApp.dll`, open a terminal in that folder and run the following command.
 
 ```sh
@@ -96,8 +91,6 @@ dotnet BotNix.ClientApp.dll
 ```
 
 Older desktop documentation mentions Guild vs. Guild (GvG) attacks. The browser build shown here has dedicated panels for Guild Battlegrounds and Guild Expedition, with no separate GvG panel.
-
-</details>
 
 ## Troubleshooting
 
