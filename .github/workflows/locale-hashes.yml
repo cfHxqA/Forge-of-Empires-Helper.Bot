@@ -2,7 +2,7 @@ name: Locale hashes
 on:
   push:
     branches: [main]
-    paths: ["locales/*.json", "!locales/hashes.json"]
+    paths: ["locales/*.json", "changelog/*.json", "!**/hashes.json"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,24 +11,25 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Write locales/hashes.json
+      - name: Write hashes.json
         run: |
           python3 - <<'PY'
           import glob, hashlib, json, os
-          hashes = {}
-          for path in sorted(glob.glob("locales/??.json")):
-              with open(path, "rb") as file:
-                  data = file.read()
-              json.loads(data)  # a broken file must not be published
-              hashes[os.path.basename(path)[:-5]] = hashlib.sha256(data).hexdigest()
-          with open("locales/hashes.json", "w", newline="\n") as file:
-              file.write(json.dumps(hashes, indent=2) + "\n")
+          for folder in ("locales", "changelog"):
+              hashes = {}
+              for path in sorted(glob.glob(folder + "/??.json")):
+                  with open(path, "rb") as file:
+                      data = file.read()
+                  json.loads(data)  # a broken file must not be published
+                  hashes[os.path.basename(path)[:-5]] = hashlib.sha256(data).hexdigest()
+              with open(folder + "/hashes.json", "w", newline="\n") as file:
+                  file.write(json.dumps(hashes, indent=2) + "\n")
           PY
       - name: Commit if changed
         run: |
-          git add locales/hashes.json
+          git add locales/hashes.json changelog/hashes.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update locale hashes"
+          git commit -m "Update hashes"
           git push
