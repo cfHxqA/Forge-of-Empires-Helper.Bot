@@ -1,0 +1,10 @@
+{
+  "4.1.5.4": {
+    "Languages": [
+      "Translations are loaded from GitHub.",
+      "Only the selected language is downloaded and then kept in the browser.",
+      "Without a connection the stored texts or English are used.",
+      "The changelog is loaded from GitHub too."
+    ]
+  }
+}

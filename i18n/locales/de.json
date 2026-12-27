@@ -1,7 +1,6 @@
 {
   "bellEnable": "Benachrichtigungen aktivieren",
   "bellMute": "Benachrichtigungen stummschalten",
-  "changelog4154": "Sprachen|Übersetzungen werden von GitHub geladen.|Nur die gewählte Sprache wird heruntergeladen und im Browser gespeichert.|Ohne Verbindung gelten die gespeicherten Texte oder Englisch.",
   "welcomeTitle": "Willkommen",
   "welcomeNoteTitle": "Bitte beachten",
   "welcomeNote": "Dieser Helfer steht in keiner Verbindung zu InnoGames.<br>Automatisierungen verstoßen gegen die Spielregeln und können zur Sperrung deines Kontos führen.<br>Die Nutzung erfolgt auf eigene Gefahr.",
@@ -372,5 +371,6 @@
   "scriptVersion": "Skriptversion",
   "build": "ForgeHX-Build ",
   "seconds": "Sek.",
-  "minutes": "Min."
+  "minutes": "Min.",
+  "changelogUnavailable": "Der Changelog konnte nicht geladen werden."
 }
