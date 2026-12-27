@@ -1121,7 +1121,7 @@ section button:disabled {
 #snControls svg{width:18px;height:18px}
 #snGroups{--columns:2}
 #snGroups .choiceTile{padding:6px 24px}
-#snGroups .choiceTile[aria-pressed=true]::after{right:7px}
+#snGroups .choiceTile[aria-pressed=true]::after{right:9px}
 #snTiers{--columns:3}
 #snTiers .choiceTile{flex-direction:column;padding:8px 4px;gap:5px}
 #snTiers [data-tier=copper] svg{color:#ffbd8c}
@@ -1142,8 +1142,9 @@ section button:disabled {
 .sn .duration input{min-width:0}
 #snScanBox{margin:9px 0 0;padding:6px 9px 9px}
 #snActions{--columns:3;margin:2px 0 9px}
-#snControls #snTiers .choiceTile[aria-pressed=true]::after{top:calc(50% - 8.5px);bottom:auto;right:6px}
-@media(max-width:625px){#snControls #snGroups .choiceTile[aria-pressed=true]::after{top:calc(50% - 8.5px);bottom:auto;right:5px}}
+#snControls #snTiers .choiceTile[aria-pressed=true]::after{top:calc(50% - 8.5px);bottom:auto;right:9px}
+@media(max-width:625px){#snControls #snGroups .choiceTile[aria-pressed=true]::after{top:calc(50% - 8.5px);bottom:auto;right:9px}
+#snControls #snOptions .choiceTile[aria-pressed=true]::after{right:9px}}
 #snActions .choiceTile{align-items:center}
 #snActions .choiceTile svg{display:block;flex:0 0 18px}
 #snActions #snPreview span,#snActions #snRun span,#snActions #snStop span{position:static;display:block;height:18px;line-height:18px}
