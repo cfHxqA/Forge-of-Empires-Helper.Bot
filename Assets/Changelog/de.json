@@ -1,4 +1,15 @@
 {
+  "4.1.5.9": {
+    "Verbessert": [
+      "Gilden-Expedition: Beim erneuten Start nutzt der Helper die Daten, die das Spiel beim Betreten geladen hat, und macht an der aktuellen Position weiter.",
+      "Gilden-Expedition: Der automatische Modus startet beim Betreten nicht mehr von selbst, sondern wartet auf Start."
+    ],
+    "Behoben": [
+      "Gilden-Expedition: Nach der letzten Belohnung einer Karte bricht der Lauf nicht mehr mit „Bitte laufende Spielaktion abschließen“ ab.",
+      "Gilden-Expedition: Nach dem Verlassen während eines Laufs lässt sich die Automatik wieder starten, ohne falsche Meldungen wie „Spiel wird geladen“ oder „Gestoppt“.",
+      "Gilden-Expedition: Kommt die Antwort auf die Übersichtsabfrage nicht an, fragt der Helper noch einmal nach, statt sich zu sperren."
+    ]
+  },
   "4.1.5.8": {
     "Neu": [
       "Sprachdateien und Changelog werden jetzt aus dem GitHub-Repository geladen. Texte lassen sich so ändern, ohne das Skript anzupassen.",

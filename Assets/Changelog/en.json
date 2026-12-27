@@ -1,4 +1,15 @@
 {
+  "4.1.5.9": {
+    "Improved": [
+      "Guild Expedition: on a new Start the helper uses the data the game loaded when you entered and continues at the current position.",
+      "Guild Expedition: automatic mode no longer starts by itself when you enter; it waits for Start."
+    ],
+    "Fixed": [
+      "Guild Expedition: after the last reward of a map, the run no longer stops with “Finish the current game action first”.",
+      "Guild Expedition: after leaving during a run, automatic mode can be started again, without false messages such as “Game is loading” or “Stopped”.",
+      "Guild Expedition: if the answer to the overview query does not arrive, the helper asks again instead of locking itself."
+    ]
+  },
   "4.1.5.8": {
     "New": [
       "Language files and the changelog are now loaded from the GitHub repository, so texts can be changed without editing the script.",
