@@ -1,0 +1,21 @@
+{
+  "4.1.5.8": {
+    "New": [
+      "Language files and the changelog are now loaded from the GitHub repository, so texts can be changed without editing the script.",
+      "The design can now be adjusted and extended with a CSS file from the GitHub repository.",
+      "Guild Expedition: manual and automatic mode with start/stop. The tab opens by itself when you enter the expedition.",
+      "Guild Expedition: instant attack by clicking the current encounter and instant collection of chests and relics.",
+      "Guild Expedition: attempts can be bought with medals; a slider sets the percentage of medals to keep."
+    ],
+    "Improved": [
+      "New army selection in the Guild Expedition with fixed steps for minimum health.",
+      "The medal slider now shows only the percentage.",
+      "The welcome window shows the Christmas greeting only over the holidays; the helpers start after it is closed.",
+      "The folders for languages, changelog and design are now named “Assets”, “Locales”, “Changelog” and “Styles”.",
+      "Downloaded files are cached in the browser and only downloaded again when they change.",
+      "If GitHub cannot be reached, the last saved version is used. Missing texts appear in English.",
+      "The built-in design remains as a fallback if the file cannot be loaded.",
+      "Translations completed in all languages."
+    ]
+  }
+}

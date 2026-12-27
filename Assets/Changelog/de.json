@@ -1,0 +1,21 @@
+{
+  "4.1.5.8": {
+    "Neu": [
+      "Sprachdateien und Changelog werden jetzt aus dem GitHub-Repository geladen. Texte lassen sich so ändern, ohne das Skript anzupassen.",
+      "Das Design kann jetzt über eine CSS-Datei aus dem GitHub-Repository angepasst und erweitert werden.",
+      "Gilden-Expedition: Manueller und automatischer Modus mit Start/Stopp. Beim Betreten der Expedition öffnet sich der Reiter von selbst.",
+      "Gilden-Expedition: Sofortangriff per Klick auf die aktuelle Begegnung und Sofort-Einsammeln von Truhen und Relikten.",
+      "Gilden-Expedition: Versuche können mit Medaillen gekauft werden; per Regler wird festgelegt, wie viel Prozent der Medaillen behalten werden."
+    ],
+    "Verbessert": [
+      "Neue Armeeauswahl in der Gilden-Expedition mit festen Stufen für die Mindestlebenspunkte.",
+      "Bei den Medaillen zeigt der Regler nur noch die Prozentzahl.",
+      "Das Willkommensfenster mit Weihnachtsgruß erscheint nur über die Feiertage; die Helfer starten nach dem Schließen.",
+      "Die Ordner für Sprachen, Changelog und Design heißen jetzt „Assets“, „Locales“, „Changelog“ und „Styles“.",
+      "Geladene Dateien werden im Browser zwischengespeichert und nur bei einer Änderung erneut heruntergeladen.",
+      "Ist GitHub nicht erreichbar, wird die zuletzt gespeicherte Fassung verwendet. Fehlende Texte erscheinen auf Englisch.",
+      "Das eingebaute Design bleibt als Rückfall erhalten, falls die Datei nicht geladen werden kann.",
+      "Die Übersetzungen aller Sprachen wurden vervollständigt."
+    ]
+  }
+}

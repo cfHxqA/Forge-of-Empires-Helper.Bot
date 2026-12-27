@@ -1,0 +1,70 @@
+{
+  "4.1.5.11": {
+    "New": [
+      "Guild Expedition: “Instant collect” for reward chests and relics on the map."
+    ],
+    "Changed": [
+      "Instant attack starts the fight as soon as the encounter is clicked.",
+      "Guild Expedition: options in their own group, auto and start/stop to the right.",
+      "Guild Battlegrounds and Guild Expedition share the same army selection."
+    ],
+    "Fixed": [
+      "“Clear selection” and “Refresh” use the same font size."
+    ]
+  },
+  "4.1.5.10": {
+    "Changed": [
+      "Guild Expedition: button bar as in Guild Battlegrounds with instant attack, auto and start/stop.",
+      "Auto starts when enabled and stops when disabled."
+    ],
+    "Fixed": [
+      "The expedition is no longer reloaded on every page change.",
+      "General settings are aligned to the left.",
+      "The buttons next to the army selection have more room."
+    ]
+  },
+  "4.1.5.9": {
+    "New": [
+      "Guild Expedition: instant attack. Clicking “Attack” on an encounter runs the fight right away."
+    ],
+    "Fixed": [
+      "The expedition page no longer jumps back to the overview.",
+      "Inside the Guild Expedition the menu now opens on the expedition helper."
+    ]
+  },
+  "4.1.5.8": {
+    "New": [
+      "The helpers only start after the notice at game start has been closed.",
+      "Guild Expedition: automatic button that runs encounters on its own.",
+      "Guild Expedition: army selection with minimum health, as in Guild Battlegrounds."
+    ],
+    "Improved": [
+      "The expedition helper is only active inside the Guild Expedition with a trial selected.",
+      "Trial and map, and encounter and attempts, each share one tile.",
+      "Defeat retries moved to the general settings.",
+      "Christmas greetings only appear from 24 to 26 December."
+    ]
+  },
+  "4.1.5.7": {
+    "Improved": [
+      "Language files, changelog and design are now loaded from the “assets” folder."
+    ]
+  },
+  "4.1.5.6": {
+    "New": [
+      "The design can now be adjusted and extended through a CSS file from the GitHub repository."
+    ],
+    "Improved": [
+      "The built-in design remains as a fallback if the file cannot be loaded."
+    ]
+  },
+  "4.1.5.5": {
+    "New": [
+      "Language files and the changelog are now loaded from the GitHub repository, so texts can be changed without updating the script."
+    ],
+    "Improved": [
+      "Downloaded files are cached in the browser and only downloaded again when they have changed.",
+      "If GitHub cannot be reached, the last stored copy is used. Missing texts are shown in English."
+    ]
+  }
+}
