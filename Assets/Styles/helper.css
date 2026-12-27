@@ -1142,8 +1142,8 @@ section button:disabled {
 .sn .duration input{min-width:0}
 #snScanBox{margin:9px 0 0;padding:6px 9px 9px}
 #snActions{--columns:3;margin:2px 0 9px}
-#snControls #snTiers .choiceTile[aria-pressed=true]::after{top:calc(50% - 18px);bottom:auto;right:6px}
-@media(max-width:625px){#snControls #snGroups .choiceTile[aria-pressed=true]::after{top:calc(50% - 17.5px);bottom:auto;right:5px}}
+#snControls #snTiers .choiceTile[aria-pressed=true]::after{top:calc(50% - 8.5px);bottom:auto;right:6px}
+@media(max-width:625px){#snControls #snGroups .choiceTile[aria-pressed=true]::after{top:calc(50% - 8.5px);bottom:auto;right:5px}}
 #snActions .choiceTile{align-items:center}
 #snActions .choiceTile svg{display:block;flex:0 0 18px}
 #snActions #snPreview span,#snActions #snRun span,#snActions #snStop span{position:static;display:block;height:18px;line-height:18px}
