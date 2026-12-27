@@ -1,10 +1,11 @@
 {
-  "4.1.5.4": {
-    "Languages": [
-      "Translations are loaded from GitHub.",
-      "Only the selected language is downloaded and then kept in the browser.",
-      "Without a connection the stored texts or English are used.",
-      "The changelog is loaded from GitHub too."
+  "4.1.5.5": {
+    "New": [
+      "Language files and the changelog are now loaded from the GitHub repository, so texts can be changed without updating the script."
+    ],
+    "Improved": [
+      "Downloaded files are cached in the browser and only downloaded again when they have changed.",
+      "If GitHub cannot be reached, the last stored copy is used. Missing texts are shown in English."
     ]
   }
 }
