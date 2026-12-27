@@ -415,9 +415,9 @@ section button:disabled {
 #bgFilter .choiceTile:last-child { border-radius: 0 6px 6px 0; }
 #bgFilter .choiceTile:is(:hover, :focus-visible, [aria-pressed=true]) { z-index: 1; }
 #bgFilter .choiceTile[aria-pressed=true]::after {
-    right: 3px;
-    top: auto;
-    bottom: 8px;
+    right: 9px;
+    top: calc(50% - 6.5px);
+    bottom: auto;
     width: 4px;
     height: 8px;
     border-width: 0 1.8px 1.8px 0;
@@ -641,7 +641,7 @@ section button:disabled {
 @media (max-width: 625px) {
     .selectionGrid .choiceTile { flex-direction: column; gap: 4px; padding: 7px 5px; font-size: 12px; }
     .selectionGrid label .choiceTile { justify-content: flex-start; }
-    .selectionGrid :is(button[aria-pressed=true], input:checked + .choiceTile)::after { top: auto; bottom: 11px; right: 4px; }
+    .selectionGrid :is(button[aria-pressed=true], input:checked + .choiceTile)::after { top: calc(50% - 8.5px); bottom: auto; right: 9px; }
 }
 .duration {
     margin-top: 10px;
