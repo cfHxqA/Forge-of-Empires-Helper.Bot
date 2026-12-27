@@ -1,8 +1,8 @@
-name: Locale hashes
+name: Asset hashes
 on:
   push:
     branches: [main]
-    paths: ["i18n/**.json", "!i18n/hashes.json"]
+    paths: ["Assets/**.json", "Assets/**.css", "!Assets/hashes.json"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,24 +11,26 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Write i18n/hashes.json
+      - name: Write Assets/hashes.json
         run: |
           python3 - <<'PY'
           import glob, hashlib, json, os
           hashes = {}
-          for folder in ("locales", "changelog"):
+          for folder, pattern in (("Locales", "??.json"), ("Changelog", "??.json"), ("Styles", "*.css")):
               hashes[folder] = {}
-              for path in sorted(glob.glob("i18n/" + folder + "/??.json")):
+              for path in sorted(glob.glob("Assets/" + folder + "/" + pattern)):
                   with open(path, "rb") as file:
                       data = file.read()
-                  json.loads(data)  # a broken file must not be published
-                  hashes[folder][os.path.basename(path)[:-5]] = hashlib.sha256(data).hexdigest()
-          with open("i18n/hashes.json", "w", newline="\n") as file:
+                  if path.endswith(".json"):
+                      json.loads(data)  # a broken file must not be published
+                  name = os.path.splitext(os.path.basename(path))[0]
+                  hashes[folder][name] = hashlib.sha256(data).hexdigest()
+          with open("Assets/hashes.json", "w", newline="\n") as file:
               file.write(json.dumps(hashes, indent=2) + "\n")
           PY
       - name: Commit if changed
         run: |
-          git add i18n/hashes.json
+          git add Assets/hashes.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
