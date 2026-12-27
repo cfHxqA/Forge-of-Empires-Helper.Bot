@@ -1076,7 +1076,7 @@ section button:disabled {
 #snProfile b, .statTiles b{display:block;color:#ffdc81;font-size:16px;font-weight:600;font-variant-numeric:tabular-nums;margin-top:3px}
 #snProfile b.missing{font-size:13px;font-weight:400;color:#efcfaf}
 #snProfile #snCopperRate{color:#ffbd8c}
-#snControls{display:grid;grid-template-columns:1.2fr .95fr 1.15fr;gap:6px;margin:0 0 9px;align-items:stretch}
+#snControls{display:grid;grid-template-columns:1.45fr 1.15fr .9fr;gap:6px;margin:0 0 9px;align-items:stretch}
 #snControls>fieldset{margin:0;padding:4px 6px 6px;display:flex;flex-direction:column}
 #snControls legend{font-size:13px;padding:0 5px}
 .helperTop {
@@ -1120,6 +1120,8 @@ section button:disabled {
 #snControls .choiceTile{min-height:42px;padding:6px 18px 6px 8px;gap:6px;font-size:12px}
 #snControls svg{width:18px;height:18px}
 #snGroups{--columns:2}
+#snGroups .choiceTile{padding:6px 24px}
+#snGroups .choiceTile[aria-pressed=true]::after{right:7px}
 #snTiers{--columns:3}
 #snTiers .choiceTile{flex-direction:column;padding:8px 4px;gap:5px}
 #snTiers [data-tier=copper] svg{color:#ffbd8c}
@@ -1141,7 +1143,8 @@ section button:disabled {
 #snScanBox{margin:9px 0 0;padding:6px 9px 9px}
 #snActions{--columns:3;margin:2px 0 9px}
 #snTiers .choiceTile[aria-pressed=true]::after{top:auto;bottom:12px}
-#snStop span{position:relative;top:-1px;line-height:1}
+#snActions .choiceTile{align-items:center}
+#snActions .choiceTile span{line-height:18px}
 #snActions .choiceTile{min-height:40px;padding:7px 10px;gap:7px;font-size:12px}
 #snActions svg{width:18px;height:18px}
 #snRun:enabled{background:linear-gradient(#769344,#445a21);border-color:#354717;color:#fff6d1;box-shadow:inset 0 1px #b8cf7a,0 1px #fff3}
