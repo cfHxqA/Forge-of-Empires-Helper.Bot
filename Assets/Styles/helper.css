@@ -1163,6 +1163,8 @@ section button:disabled {
 .tavern .tvColumns .duration,.tavern .tvColumns .tvCounts{min-height:40px;align-content:center}
 .tavern .tvShop .tvKinds,.tavern .tvShop .tvLevels{gap:4px 5px}
 .tavern .tvShop .tvLevels{margin-top:4px}
+#snControls{grid-template-columns:minmax(0,1.65fr) minmax(0,1.2fr) minmax(0,.93fr)}
+#snControls #snGroups .choiceTile{padding-left:19px;padding-right:19px}
 :is([data-page='buildings'],[data-page='rewards']) .automation .selectionGrid .choiceTile{min-height:40px}
 :is([data-page='buildings'],[data-page='rewards']) .automation .selectionGrid.bActions{margin-top:4px;padding-top:0;border-top:0}
 }
