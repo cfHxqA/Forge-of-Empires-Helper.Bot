@@ -3,13 +3,12 @@
 # ![Forge of Empires Helper.Bot](docs/gallery/cover.png)
 
 <p align="center">
-  <strong>Helper</strong> <code>4.1.5.3</code> &nbsp; · &nbsp;
+  <strong>Helper</strong> <code>4.2.0.0</code> &nbsp; · &nbsp;
   <strong>.NET</strong> <code>10</code> &nbsp; · &nbsp;
   <strong>Interface</strong> 19 languages
 </p>
 
 <p align="center">
-  <a href="#whats-new">What’s new</a> &nbsp; · &nbsp;
   <a href="#features">Features</a> &nbsp; · &nbsp;
   <a href="#gallery">Gallery</a> &nbsp; · &nbsp;
   <a href="#setup">Setup</a> &nbsp; · &nbsp;
@@ -17,18 +16,10 @@
   <a href="#license">License</a>
 </p>
 
-**Forge of Empires Helper.Bot** is an unofficial browser overlay for city management, Forge Point contributions and guild battles. Open the golden gate to collect productions, watch your tavern, scan for snipes, run expedition encounters and fight in Guild Battlegrounds.
+**Forge of Empires Helper.Bot** is an unofficial browser overlay for city management, goods trading, Forge Point contributions and guild battles. Open the golden gate to collect productions, watch your tavern, post market offers, scan for snipes, run expedition encounters and fight in Guild Battlegrounds.
 
 > [!WARNING]
 > This helper is not affiliated with InnoGames. Automation violates the [Forge of Empires game rules, section 6](https://support.innogames.com/kb/ForgeOfEmpires/en_DK/98) and can lead to your account being banned. You use it at your own risk. The screenshots use simulated game data.
-
-## What’s new
-
-**4.1.5.3**
-- **Guild Battlegrounds:** Sectors are released as soon as their countdown ends, so they can be attacked without waiting for another map update.
-
-**4.1.5.2**
-- **Welcome window:** A notice opens in one of the game’s own windows each time you enter the game. In December it also carries Christmas greetings.
 
 ## Features
 
@@ -43,6 +34,18 @@
 
 Production and reward collection run **Manual**, **When available** (checks local game data every second) or **On a timer**. These helpers wait for each other and for pending game actions. City helpers work only in your main city, outside reconstruction mode.
 
+### Market
+
+The market opens in your main city once trading is unlocked in your game. It guides you through five steps:
+
+1. **Ages:** Pick the source age and request goods from the age before or after it. The helper suggests the side with more player demand.
+2. **Visibility:** Offer to everyone or to your guild only.
+3. **Give:** Choose one good. Tiles show your stock, sellers and the quantities offered and wanted.
+4. **Receive:** Choose one good in return. **Other good** lets you search beyond the suggested age.
+5. **Review:** Check stock and balances, set the number of identical offers or press **Max**, then create them.
+
+Each offer gives 500 units. The default rate asks for 250 units of the higher age or 1,000 of the lower age, and you can multiply or divide by 0.5 to 2. Offers are posted one at a time, and **Stop** takes effect after the current request.
+
 ### Auto-Snipe
 
 - Scan neighbors, friends and guild members for Forge Point contributions.
@@ -54,10 +57,14 @@ Production and reward collection run **Manual**, **When available** (checks loca
 
 - Follow the selected trial, current map, encounter and remaining attempts.
 - Choose an army with a minimum health, set up to **30 retries** after a defeat and run auto-battles.
+- Use **Instant attack** and **Instant collect** to speed up a run.
+- Set a medal reserve. Extra attempts are bought only if they do not dip into it.
 - Collect relics, open reward chests and move to the next unlocked map. The run stops when attempts run out, the retry limit is reached or the next map is locked.
 
 ### Guild Battlegrounds
 
+- **Prepare in the city:** Choose your army, limits and trial level in your main city. Sectors, mode switching and **Start** unlock on the battleground map.
+- **Trial level:** The **Trial** tile shows the current and scheduled level. Your preset is chosen on first entry. Later changes take effect at midnight server time.
 - **Sector map:** See owners, progress, victory points and attrition chance. Filter by all, available, attack, defend, our sectors, Target or Stop.
 - **Manual mode:** Queue sectors in order, remove single entries or stop the whole queue.
 - **Autonomous mode:** Set limits for attrition level, attrition chance and sector progress. Sectors with a **Target** marker take turns. Without a playable marked sector, the helper stays on one eligible sector. **Stop** sectors are never attacked or defended.
@@ -84,11 +91,11 @@ Expedition and Battlegrounds armies hold **1–8 units**. The attacking army is 
 
 Preferences and the log are stored in your browser separately for each world. If log storage is unavailable, new events stay in the current tab.
 
-**Languages:** Czech, Danish, Dutch, English, Finnish, French, German, Greek, Hungarian, Italian, Norwegian, Polish, Portuguese, Romanian, Russian, Slovak, Spanish, Swedish and Turkish. Some newer texts appear in English outside English and German.
+**Languages:** Czech, Danish, Dutch, English, Finnish, French, German, Greek, Hungarian, Italian, Norwegian, Polish, Portuguese, Romanian, Russian, Slovak, Spanish, Swedish and Turkish.
 
 ## Gallery
 
-Select a screenshot to see it at full size. The examples use the English interface in Chromium with local demo data and may show an earlier version.
+Select a screenshot to see it at full size. The examples use the English interface in Chromium with local demo data and some may show an earlier version.
 
 | Overview | Production collection |
 | --- | --- |
@@ -97,6 +104,10 @@ Select a screenshot to see it at full size. The examples use the English interfa
 | <a href="docs/gallery/rewards.png"><img width="402" src="docs/gallery/rewards.png" alt="Hidden rewards panel"></a> | <a href="docs/gallery/tavern.png"><img width="402" src="docs/gallery/tavern.png" alt="Friends Tavern panel"></a> |
 | **Battlegrounds · Manual** | **Battlegrounds · Autonomous** |
 | <a href="docs/gallery/battlegrounds.png"><img width="402" src="docs/gallery/battlegrounds.png" alt="Battlegrounds sector list"></a> | <a href="docs/gallery/autonomous.png"><img width="402" src="docs/gallery/autonomous.png" alt="Battlegrounds autonomous mode"></a> |
+| **Market · Ages** | **Market · Review** |
+| <a href="docs/gallery/market.png"><img width="402" src="docs/gallery/market.png" alt="Market age selection"></a> | <a href="docs/gallery/market-review.png"><img width="402" src="docs/gallery/market-review.png" alt="Market offer review"></a> |
+| **Battlegrounds · In the city** | **Battlegrounds · Trial level** |
+| <a href="docs/gallery/battlegrounds-city.png"><img width="402" src="docs/gallery/battlegrounds-city.png" alt="Battlegrounds preparation in the city"></a> | <a href="docs/gallery/battlegrounds-trial.png"><img width="402" src="docs/gallery/battlegrounds-trial.png" alt="Battlegrounds trial level selection"></a> |
 | **Guild Expedition** | **Activity log** |
 | <a href="docs/gallery/expedition.png"><img width="402" src="docs/gallery/expedition.png" alt="Expedition army selection"></a> | <a href="docs/gallery/log.png"><img width="402" src="docs/gallery/log.png" alt="Activity log"></a> |
 | **Settings** | |
