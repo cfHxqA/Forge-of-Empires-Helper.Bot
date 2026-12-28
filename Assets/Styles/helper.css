@@ -206,6 +206,9 @@ header {
 .bg #bgStopSectors { display: block; margin: 0 0 6px auto; padding: 4px 8px; font-size: 12px; }
 .bg #bgStopSectors[hidden] { display: none; }
 /* While the sector list is open, its own button is enough. */
+/* Guild Battlegrounds in the main city */
+.bg #bgSectorBox.locked { opacity: .58; cursor: not-allowed; }
+.bg #bgModes .choiceTile:disabled { cursor: not-allowed; }
 .bg #bgSectorBox[open] ~ #bgQueue button { display: none; }
 .bg #bgQueue {
     margin: 5px 0;

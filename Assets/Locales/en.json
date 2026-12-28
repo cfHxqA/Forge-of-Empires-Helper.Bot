@@ -199,7 +199,6 @@
   "bgTitle": "Guild Battlegrounds",
   "bgTrial": "Trial",
   "bgTrialHint": "Before the first entry your choice is preset. Later changes take effect at midnight (server time).",
-  "bgOnMap": "Available once you have entered the battleground.",
   "bgTrialActive": "Current",
   "bgTrialSoon": "From midnight",
   "bgTrialPreset": "Preset",

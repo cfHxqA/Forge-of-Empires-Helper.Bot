@@ -199,7 +199,6 @@
   "bgTitle": "Campos de Batalla",
   "bgTrial": "Prueba",
   "bgTrialHint": "Puedes preseleccionar el nivel antes de entrar por primera vez. Los cambios posteriores se aplican a medianoche (hora del servidor).",
-  "bgOnMap": "Disponible al entrar en el campo de batalla.",
   "bgTrialActive": "Actual",
   "bgTrialSoon": "Desde medianoche",
   "bgTrialPreset": "Preselección",

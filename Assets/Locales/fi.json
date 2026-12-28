@@ -199,7 +199,6 @@
   "bgTitle": "Kiltataistelukentät",
   "bgTrial": "Koe",
   "bgTrialHint": "Voit valita tason ennen ensimmäistä käyntiä. Myöhemmät muutokset tulevat voimaan keskiyöllä (palvelimen aikaa).",
-  "bgOnMap": "Käytettävissä taistelukentälle siirtymisen jälkeen.",
   "bgTrialActive": "Nykyinen",
   "bgTrialSoon": "Keskiyöstä",
   "bgTrialPreset": "Esivalinta",
