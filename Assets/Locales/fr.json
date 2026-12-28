@@ -390,8 +390,6 @@
   "seconds": "s",
   "minutes": "min",
   "mkTitle": "Marché",
-  "mkGiveEach": "Donné par offre",
-  "mkReceiveEach": "Reçu par offre",
   "mkOffers": "Offres",
   "mkSetup": "Préparer une offre",
   "mkAges": "Âges",
@@ -480,5 +478,9 @@
   "mkConfirmed": "confirmées.",
   "mkOtherGood": "Autre ressource",
   "mkFindGood": "Rechercher une ressource ou un âge",
-  "mkNoMatch": "Aucune ressource correspondante"
+  "mkNoMatch": "Aucune ressource correspondante",
+  "mkOwn": "Mes offres",
+  "mkTopDemand": "Demande maximale",
+  "mkHomeDemand": "Demande · Mon âge",
+  "mkNearDemand": "Demande · ±1 âge"
 }

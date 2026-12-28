@@ -390,8 +390,6 @@
   "seconds": "sn",
   "minutes": "dk",
   "mkTitle": "Pazar",
-  "mkGiveEach": "Teklif başına verilen",
-  "mkReceiveEach": "Teklif başına alınan",
   "mkOffers": "Teklifler",
   "mkSetup": "Teklif ayarları",
   "mkAges": "Çağlar",
@@ -480,5 +478,9 @@
   "mkConfirmed": "doğrulandı.",
   "mkOtherGood": "Başka mal",
   "mkFindGood": "Mal veya çağ ara",
-  "mkNoMatch": "Eşleşen mal yok"
+  "mkNoMatch": "Eşleşen mal yok",
+  "mkOwn": "Tekliflerim",
+  "mkTopDemand": "En yüksek talep",
+  "mkHomeDemand": "Talep · Çağım",
+  "mkNearDemand": "Talep · ±1 çağ"
 }

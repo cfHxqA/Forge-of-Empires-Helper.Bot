@@ -390,8 +390,6 @@
   "seconds": "s",
   "minutes": "min",
   "mkTitle": "Tori",
-  "mkGiveEach": "Annat tarjousta kohti",
-  "mkReceiveEach": "Saat tarjousta kohti",
   "mkOffers": "Tarjoukset",
   "mkSetup": "Luo tarjous",
   "mkAges": "Aikakaudet",
@@ -480,5 +478,9 @@
   "mkConfirmed": "vahvistettu.",
   "mkOtherGood": "Muu tavara",
   "mkFindGood": "Hae tavaraa tai aikakautta",
-  "mkNoMatch": "Ei sopivia tavaroita"
+  "mkNoMatch": "Ei sopivia tavaroita",
+  "mkOwn": "Omat tarjoukset",
+  "mkTopDemand": "Suurin kysyntä",
+  "mkHomeDemand": "Kysyntä · Oma aikakausi",
+  "mkNearDemand": "Kysyntä · ±1 aikakausi"
 }

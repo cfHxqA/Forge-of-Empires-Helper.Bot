@@ -390,8 +390,6 @@
   "seconds": "s",
   "minutes": "min",
   "mkTitle": "Mercado",
-  "mkGiveEach": "Dás por oferta",
-  "mkReceiveEach": "Recebes por oferta",
   "mkOffers": "Ofertas",
   "mkSetup": "Configurar oferta",
   "mkAges": "Eras",
@@ -480,5 +478,9 @@
   "mkConfirmed": "confirmadas.",
   "mkOtherGood": "Outro bem",
   "mkFindGood": "Pesquisar bens ou eras",
-  "mkNoMatch": "Nenhum bem encontrado"
+  "mkNoMatch": "Nenhum bem encontrado",
+  "mkOwn": "As minhas ofertas",
+  "mkTopDemand": "Maior procura",
+  "mkHomeDemand": "Procura · A minha era",
+  "mkNearDemand": "Procura · ±1 era"
 }

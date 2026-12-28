@@ -390,8 +390,6 @@
   "seconds": "sec",
   "minutes": "min",
   "mkTitle": "Markt",
-  "mkGiveEach": "Geven per aanbod",
-  "mkReceiveEach": "Ontvangen per aanbod",
   "mkOffers": "Aanbiedingen",
   "mkSetup": "Aanbod instellen",
   "mkAges": "Tijdperken",
@@ -480,5 +478,9 @@
   "mkConfirmed": "bevestigd.",
   "mkOtherGood": "Ander goed",
   "mkFindGood": "Zoek goederen of tijdperken",
-  "mkNoMatch": "Geen passende goederen"
+  "mkNoMatch": "Geen passende goederen",
+  "mkOwn": "Mijn aanbiedingen",
+  "mkTopDemand": "Hoogste vraag",
+  "mkHomeDemand": "Vraag · Mijn tijdperk",
+  "mkNearDemand": "Vraag · ±1 tijdperk"
 }

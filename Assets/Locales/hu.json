@@ -390,8 +390,6 @@
   "seconds": "mp",
   "minutes": "perc",
   "mkTitle": "Piac",
-  "mkGiveEach": "Adott mennyiség ajánlatonként",
-  "mkReceiveEach": "Kapott mennyiség ajánlatonként",
   "mkOffers": "Ajánlatok",
   "mkSetup": "Ajánlat beállítása",
   "mkAges": "Korszakok",
@@ -480,5 +478,9 @@
   "mkConfirmed": "megerősítve.",
   "mkOtherGood": "Másik áru",
   "mkFindGood": "Áru vagy korszak keresése",
-  "mkNoMatch": "Nincs megfelelő áru"
+  "mkNoMatch": "Nincs megfelelő áru",
+  "mkOwn": "Ajánlataim",
+  "mkTopDemand": "Legnagyobb kereslet",
+  "mkHomeDemand": "Kereslet · Saját korszak",
+  "mkNearDemand": "Kereslet · ±1 korszak"
 }

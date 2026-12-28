@@ -390,8 +390,6 @@
   "seconds": "sek",
   "minutes": "min",
   "mkTitle": "Marked",
-  "mkGiveEach": "Gi per tilbud",
-  "mkReceiveEach": "Motta per tilbud",
   "mkOffers": "Tilbud",
   "mkSetup": "Opprett tilbud",
   "mkAges": "Tidsaldre",
@@ -480,5 +478,9 @@
   "mkConfirmed": "bekreftet.",
   "mkOtherGood": "Annen vare",
   "mkFindGood": "Søk etter vare eller tidsalder",
-  "mkNoMatch": "Ingen treff på varer"
+  "mkNoMatch": "Ingen treff på varer",
+  "mkOwn": "Mine tilbud",
+  "mkTopDemand": "Størst etterspørsel",
+  "mkHomeDemand": "Etterspørsel · Min tidsalder",
+  "mkNearDemand": "Etterspørsel · ±1 tidsalder"
 }

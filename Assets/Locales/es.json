@@ -390,8 +390,6 @@
   "seconds": "s",
   "minutes": "min",
   "mkTitle": "Mercado",
-  "mkGiveEach": "Entregas por oferta",
-  "mkReceiveEach": "Recibes por oferta",
   "mkOffers": "Ofertas",
   "mkSetup": "Configurar oferta",
   "mkAges": "Edades",
@@ -480,5 +478,9 @@
   "mkConfirmed": "confirmadas.",
   "mkOtherGood": "Otro bien",
   "mkFindGood": "Buscar bienes o edades",
-  "mkNoMatch": "No se encontraron bienes"
+  "mkNoMatch": "No se encontraron bienes",
+  "mkOwn": "Mis ofertas",
+  "mkTopDemand": "Mayor demanda",
+  "mkHomeDemand": "Demanda · Mi edad",
+  "mkNearDemand": "Demanda · ±1 edad"
 }

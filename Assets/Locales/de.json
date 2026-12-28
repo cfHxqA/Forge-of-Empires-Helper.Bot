@@ -390,8 +390,6 @@
   "seconds": "Sek.",
   "minutes": "Min.",
   "mkTitle": "Markt",
-  "mkGiveEach": "Abgabe je Angebot",
-  "mkReceiveEach": "Erhalt je Angebot",
   "mkOffers": "Angebote",
   "mkSetup": "Angebot erstellen",
   "mkAges": "Zeitalter",
@@ -480,5 +478,9 @@
   "mkConfirmed": "bestätigt.",
   "mkOtherGood": "Anderes Gut",
   "mkFindGood": "Gut oder Zeitalter suchen",
-  "mkNoMatch": "Keine passenden Güter"
+  "mkNoMatch": "Keine passenden Güter",
+  "mkOwn": "Eigene Angebote",
+  "mkTopDemand": "Höchste Nachfrage",
+  "mkHomeDemand": "Nachfrage · Mein Zeitalter",
+  "mkNearDemand": "Nachfrage · ±1 Zeitalter"
 }

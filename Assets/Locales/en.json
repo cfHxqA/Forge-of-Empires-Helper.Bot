@@ -390,8 +390,6 @@
   "seconds": "sec",
   "minutes": "min",
   "mkTitle": "Market",
-  "mkGiveEach": "Give per offer",
-  "mkReceiveEach": "Receive per offer",
   "mkOffers": "Offers",
   "mkSetup": "Offer setup",
   "mkAges": "Ages",
@@ -480,5 +478,9 @@
   "mkConfirmed": "confirmed.",
   "mkOtherGood": "Other good",
   "mkFindGood": "Search goods or ages",
-  "mkNoMatch": "No matching goods"
+  "mkNoMatch": "No matching goods",
+  "mkOwn": "My offers",
+  "mkTopDemand": "Highest demand",
+  "mkHomeDemand": "Demand · My age",
+  "mkNearDemand": "Demand · ±1 age"
 }

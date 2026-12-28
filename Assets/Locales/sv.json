@@ -390,8 +390,6 @@
   "seconds": "sek",
   "minutes": "min",
   "mkTitle": "Marknad",
-  "mkGiveEach": "Ge per erbjudande",
-  "mkReceiveEach": "Få per erbjudande",
   "mkOffers": "Erbjudanden",
   "mkSetup": "Skapa erbjudande",
   "mkAges": "Tidsåldrar",
@@ -480,5 +478,9 @@
   "mkConfirmed": "bekräftade.",
   "mkOtherGood": "Annan vara",
   "mkFindGood": "Sök efter vara eller tidsålder",
-  "mkNoMatch": "Inga matchande varor"
+  "mkNoMatch": "Inga matchande varor",
+  "mkOwn": "Mina erbjudanden",
+  "mkTopDemand": "Störst efterfrågan",
+  "mkHomeDemand": "Efterfrågan · Min tidsålder",
+  "mkNearDemand": "Efterfrågan · ±1 tidsålder"
 }

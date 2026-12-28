@@ -390,8 +390,6 @@
   "seconds": "s",
   "minutes": "min",
   "mkTitle": "Rynek",
-  "mkGiveEach": "Oddajesz za ofertę",
-  "mkReceiveEach": "Otrzymujesz za ofertę",
   "mkOffers": "Oferty",
   "mkSetup": "Tworzenie oferty",
   "mkAges": "Epoki",
@@ -480,5 +478,9 @@
   "mkConfirmed": "potwierdzono.",
   "mkOtherGood": "Inny towar",
   "mkFindGood": "Szukaj towaru lub epoki",
-  "mkNoMatch": "Brak pasujących towarów"
+  "mkNoMatch": "Brak pasujących towarów",
+  "mkOwn": "Moje oferty",
+  "mkTopDemand": "Największy popyt",
+  "mkHomeDemand": "Popyt · Moja epoka",
+  "mkNearDemand": "Popyt · ±1 epoka"
 }

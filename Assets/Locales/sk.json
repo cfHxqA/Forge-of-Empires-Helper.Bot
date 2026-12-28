@@ -390,8 +390,6 @@
   "seconds": "s",
   "minutes": "min",
   "mkTitle": "Trh",
-  "mkGiveEach": "Dáš za ponuku",
-  "mkReceiveEach": "Získaš za ponuku",
   "mkOffers": "Ponuky",
   "mkSetup": "Vytvoriť ponuku",
   "mkAges": "Epochy",
@@ -480,5 +478,9 @@
   "mkConfirmed": "potvrdené.",
   "mkOtherGood": "Iný tovar",
   "mkFindGood": "Hľadať tovar alebo epochu",
-  "mkNoMatch": "Žiadny zodpovedajúci tovar"
+  "mkNoMatch": "Žiadny zodpovedajúci tovar",
+  "mkOwn": "Moje ponuky",
+  "mkTopDemand": "Najvyšší dopyt",
+  "mkHomeDemand": "Dopyt · Moja epocha",
+  "mkNearDemand": "Dopyt · ±1 epocha"
 }

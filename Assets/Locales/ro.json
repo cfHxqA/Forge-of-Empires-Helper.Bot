@@ -390,8 +390,6 @@
   "seconds": "s",
   "minutes": "min",
   "mkTitle": "Piață",
-  "mkGiveEach": "Dai pe ofertă",
-  "mkReceiveEach": "Primești pe ofertă",
   "mkOffers": "Oferte",
   "mkSetup": "Configurare ofertă",
   "mkAges": "Epoci",
@@ -480,5 +478,9 @@
   "mkConfirmed": "confirmate.",
   "mkOtherGood": "Alt bun",
   "mkFindGood": "Caută bunuri sau epoci",
-  "mkNoMatch": "Niciun bun găsit"
+  "mkNoMatch": "Niciun bun găsit",
+  "mkOwn": "Ofertele mele",
+  "mkTopDemand": "Cererea cea mai mare",
+  "mkHomeDemand": "Cerere · Epoca mea",
+  "mkNearDemand": "Cerere · ±1 epocă"
 }
