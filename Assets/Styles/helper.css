@@ -1597,3 +1597,46 @@ nav button[data-helper]:disabled {
     #foeNotices .notice{animation:foeAppear .18s ease-out}
     @keyframes foeAppear {from{opacity:0;transform:translateX(15px)}}
 }
+
+/* Guild Battlegrounds: the trial tile and two groups in one row, as high as the auto snipe tiles */
+.bg #bgStats { display: grid; grid-template-columns: auto auto auto; justify-content: stretch; grid-template-rows: auto; gap: 5px; align-items: stretch; margin: 0 0 9px; }
+.bg .helperTop > #bgStats { margin: 0; }
+/* Narrow window: the fight group gets its own row instead of cutting off numbers. */
+.bg #bgStats { container-type: inline-size; }
+@container (max-width: 760px) { .bg #bgStats > .bgLevels { grid-column: 2 / -1; } .bg #bgStats > .bgFightStats { grid-column: 1 / -1; } }
+.bg .statGroup, .bg #bgTrialTile { display: grid; margin: 0; background: linear-gradient(#57361f, #342013); border: 1px solid #6c3819; border-radius: 5px; box-shadow: inset 0 0 0 1px #b67a43; color: #ffe9bb; font: 12px/1.35 system-ui; text-align: center; text-shadow: none; }
+.bg .bgLevels { grid-template-columns: repeat(3, auto); }
+.bg .bgFightStats { grid-template-columns: repeat(4, auto); }
+.bg .statGroup > div, .bg #bgTrialTile { flex-direction: column; justify-content: center; align-content: center; justify-items: center; min-width: 0; min-height: 0; padding: 8px 3px; }
+.bg .statGroup > div { display: flex; align-items: center; }
+.bg .statGroup > div + div { position: relative; }
+.bg .statGroup > div + div::before { content: ""; position: absolute; left: 0; top: 9px; bottom: 9px; width: 1px; background: #b67a43; }
+.bg #bgStats b { display: block; margin: 3px 0 0; color: #ffdc81; font-size: 16px; line-height: 21px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bg #bgTrialTile { cursor: pointer; }
+.bg #bgTrialTile:hover { filter: brightness(1.18); }
+.bg #bgTrialTile b { margin: 0; }
+.bg #bgTrialTile .bgTrialValue { margin-top: 3px; }
+.bg .statGroup i { font-style: normal; white-space: nowrap; font-size: 12px; }
+.bg .statGroup i::before { content: "● "; color: #7fc4ff; }
+.bg .statGroup i + i::before { color: #f0735a; }
+.bg #bgStats #bgTrend { height: 21px; margin: 0; }
+.bg #bgStats #bgWins { color: #b8e06f; }
+.bg #bgStats #bgLosses { color: #ff9a84; }
+/* Every tile: one label line and one value line at the same height. */
+.bg .statGroup > div, .bg #bgTrialTile { display: grid; grid-template-columns: 100%; grid-template-rows: 16px 21px; row-gap: 3px; align-content: center; justify-items: center; align-items: center; padding: 8px 4px; line-height: 16px; white-space: nowrap; }
+.bg #bgStats b, .bg #bgTrialTile .bgTrialValue { margin: 0; }
+.bg #bgTrialTile .bgTrialValue { display: flex; gap: 4px; align-items: center; height: 21px; }
+:host([data-christmas]) .bg :is(.statGroup, #bgTrialTile) { background: linear-gradient(#215747, #113b33); border-color: #805a23; box-shadow: inset 0 0 0 1px #daaf66; }
+@media (max-width: 700px) {
+    .bg #bgStats { grid-template-columns: minmax(0,1fr) minmax(0,3fr); }
+    .bg .bgFightStats { grid-column: 1 / -1; }
+}
+/* Trial selection: compact tiles */
+#bgTrials { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; min-height: 0; overflow: auto; padding: 6px 8px 2px; }
+#bgTrials button { display: flex; flex-direction: column; align-items: center; justify-content: center; min-width: 0; min-height: 40px; margin: 0; padding: 3px 2px; line-height: 1.1; cursor: pointer; background: linear-gradient(#57361f, #342013); border: 1px solid #6c3819; border-radius: 5px; box-shadow: inset 0 0 0 1px #b67a43; color: #ffe9bb; text-shadow: none; }
+#bgTrials button:hover:enabled { filter: brightness(1.18); }
+#bgTrials button b { font-size: 16px; }
+#bgTrials button small { font-size: 10px; line-height: 12px; }
+#bgTrials button small:empty { display: none; }
+#bgTrials button[aria-pressed="true"] { background: linear-gradient(#738b36, #495e1d); }
+#bgTrialDialog p { margin: 0; padding: 8px 14px 2px; font-size: 12px; line-height: 1.4; text-align: center; }
