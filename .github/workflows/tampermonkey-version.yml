@@ -1,4 +1,4 @@
-name: Tampermonkey Version erhöhen
+name: Tampermonkey Version
 
 on:
   push:
