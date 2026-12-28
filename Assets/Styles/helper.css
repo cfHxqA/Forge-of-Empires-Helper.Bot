@@ -1641,25 +1641,20 @@ nav button[data-helper]:disabled {
 #bgTrials button[aria-pressed="true"] { background: linear-gradient(#738b36, #495e1d); }
 #bgTrialDialog p { margin: 0; padding: 8px 14px 2px; font-size: 12px; line-height: 1.4; text-align: center; }
 
-/* Keep the army count centred independently of the translated label. */
-#bgArmy > summary {
-    position: relative;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-    column-gap: 6px;
-    padding-inline: 14px;
+/* Keep the count on the right, vertically aligned with the army label. */
+:is(#bgArmy, #geArmy) > summary {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
     overflow-wrap: anywhere;
 }
-#bgArmy > summary::before {
-    position: absolute;
-    inset-inline-start: 0;
-    margin: 0;
-}
-#bgArmy > summary > #bgTotal {
-    grid-column: 2;
-    grid-row: 1;
-    margin: 0;
-    text-align: center;
+:is(#bgArmy, #geArmy) > summary > output {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 0 0 auto;
+    line-height: inherit;
     white-space: nowrap;
     font-variant-numeric: tabular-nums;
 }
