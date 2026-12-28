@@ -734,7 +734,7 @@ section button:disabled {
 .backup.debugButtons { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .backup button { padding: 6px 4px; font-size: 12px; }
 /* Same frame, header and bars as the main window. */
-:is(#changelog,#mkPicker,#mkReport) {
+:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) {
     pointer-events: auto;
     box-sizing: border-box;
     width: min(440px, 92vw);
@@ -749,9 +749,9 @@ section button:disabled {
     font: 13px/1.45 system-ui, sans-serif;
     text-shadow: 0 1px #180d07;
 }
-:is(#changelog,#mkPicker,#mkReport)[open] { display: flex; flex-direction: column; }
-:is(#changelog,#mkPicker,#mkReport)::backdrop { background: #0009; }
-:is(#changelog,#mkPicker,#mkReport) .head {
+:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport)[open] { display: flex; flex-direction: column; }
+:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport)::backdrop { background: #0009; }
+:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) .head {
     text-align: center;
     padding: 7px 10px 8px;
     border: 1px solid #281207;
@@ -759,7 +759,7 @@ section button:disabled {
     background: linear-gradient(#612316, #861219 46%, #700f13 55%, #44150a);
     box-shadow: inset 0 1px #c47841, inset 0 -2px #351107, 0 1px #bd874a;
 }
-:is(#changelog,#mkPicker,#mkReport) .head h2 {
+:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) .head h2 {
     margin: 0;
     padding: 0;
     border: 0;
@@ -768,16 +768,16 @@ section button:disabled {
     color: var(--cream);
     font: bold 18px/22px Arial, sans-serif;
 }
-:is(#changelog,#mkPicker,#mkReport) .head h2::before, :is(#changelog,#mkPicker,#mkReport) .head h2::after {
+:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) .head h2::before, :is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) .head h2::after {
     content: '◆';
     color: #e4ae63;
     font-size: 10px;
     vertical-align: middle;
     margin: 0 10px;
 }
-:is(#changelog,#mkPicker,#mkReport) .head small { color: #efdba6; }
-:is(#changelog,#mkPicker,#mkReport) .groups { min-height: 0; overflow: auto; padding: 0 2px 4px; }
-:is(#changelog,#mkPicker,#mkReport) h3 {
+:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) .head small { color: #efdba6; }
+:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) .groups { min-height: 0; overflow: auto; padding: 0 2px 4px; }
+:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) h3 {
     margin: 10px 0 5px;
     padding: 7px 5px 3px;
     font: bold 14px/16px Arial, sans-serif;
@@ -788,13 +788,13 @@ section button:disabled {
     border-radius: 3px;
     box-shadow: inset 0 1px #865635;
 }
-:is(#changelog,#mkPicker,#mkReport) ul { margin: 0; padding: 0; list-style: none; }
-:is(#changelog,#mkPicker,#mkReport) li { position: relative; padding: 4px 8px 4px 22px; border-bottom: 1px solid #00000040; }
-:is(#changelog,#mkPicker,#mkReport) li:last-child { border-bottom: 0; }
+:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) ul { margin: 0; padding: 0; list-style: none; }
+:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) li { position: relative; padding: 4px 8px 4px 22px; border-bottom: 1px solid #00000040; }
+:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) li:last-child { border-bottom: 0; }
 /* The marker takes the line height of the text, so it sits centred on the first line. */
-:is(#changelog,#mkPicker,#mkReport) li { line-height: 20px; }
-:is(#changelog,#mkPicker,#mkReport) li::before { content: '◆'; position: absolute; top: 4px; left: 8px; color: #e4ae63; font-size: 9px; line-height: 20px; }
-:is(#changelog,#mkPicker,#mkReport) > button { align-self: center; display: flex; align-items: center; justify-content: center; min-width: 50%; min-height: 30px; margin: 8px 0 2px; padding: 2px 10px 0; line-height: 16px; }
+:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) li { line-height: 20px; }
+:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) li::before { content: '◆'; position: absolute; top: 4px; left: 8px; color: #e4ae63; font-size: 9px; line-height: 20px; }
+:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) > button { align-self: center; display: flex; align-items: center; justify-content: center; min-width: 50%; min-height: 30px; margin: 8px 0 2px; padding: 2px 10px 0; line-height: 16px; }
 #saveWarning {
     color: #fff3ca;
     text-align: center;
@@ -1509,16 +1509,16 @@ nav button[data-helper]:disabled {
         radial-gradient(circle at 25px 22px,#fff8 0 1px,transparent 1.4px) 0 0/67px 41px;
     --holly:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 26'%3E%3Cg fill='%232d7453' stroke='%23e3c179' stroke-width='1'%3E%3Cpath d='M29 15Q20 4 15 6L3 3Q9 9 6 13Q15 12 16 19Z'/%3E%3Cpath d='M31 15Q40 4 45 6L57 3Q51 9 54 13Q45 12 44 19Z'/%3E%3Cpath d='M10 9L29 15M50 9L31 15'/%3E%3C/g%3E%3Cg fill='%23c5323a' stroke='%23ffd38a'%3E%3Ccircle cx='26' cy='13' r='4.4'/%3E%3Ccircle cx='34' cy='13' r='4.4'/%3E%3Ccircle cx='30' cy='19' r='4.4'/%3E%3C/g%3E%3C/svg%3E");
 }
-:host([data-christmas]) :is(section,:is(#changelog,#mkPicker,#mkReport)) {
+:host([data-christmas]) :is(section,:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport)) {
     background:var(--snow),linear-gradient(115deg,#10342c,#215445 52%,#102d29);
     border-color:#c6984c; box-shadow:0 0 0 1px #351915,0 6px 18px #120e0c99,inset 0 0 0 1px #ffdf97,inset 0 0 10px #092720;
 }
-:host([data-christmas]) header, :host([data-christmas]) :is(#changelog,#mkPicker,#mkReport) .head {
+:host([data-christmas]) header, :host([data-christmas]) :is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) .head {
     background:var(--snow),var(--berry); border-color:#601d22;
     box-shadow:inset 0 2px #f7eac7,inset 0 -2px #561626,0 1px #cc9b58;
 }
 :host([data-christmas]) #heading::before, :host([data-christmas]) #heading::after,
-:host([data-christmas]) :is(#changelog,#mkPicker,#mkReport) .head h2::before, :host([data-christmas]) :is(#changelog,#mkPicker,#mkReport) .head h2::after {
+:host([data-christmas]) :is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) .head h2::before, :host([data-christmas]) :is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) .head h2::after {
     content:'❄'; color:#fff6da; font-size:15px;
 }
 :host([data-christmas]) nav { background:#0b3027; border-color:#0b3027; }
@@ -1529,7 +1529,7 @@ nav button[data-helper]:disabled {
 }
 :host([data-christmas]) nav button[aria-pressed=true],
 :host([data-christmas]) .selectionGrid button.choiceTile[aria-pressed=true],
-:host([data-christmas]) :is(#changelog,#mkPicker,#mkReport) > button {
+:host([data-christmas]) :is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) > button {
     background:var(--berry); border-color:#ffc962; color:#fff8df; box-shadow:inset 0 0 0 1px #f6be69,0 0 3px #ffd98480;
 }
 :host([data-christmas]) main {
@@ -1550,10 +1550,10 @@ nav button[data-helper]:disabled {
 :host([data-christmas]) footer::before, :host([data-christmas]) footer::after {
     content:''; display:inline-block; width:38px; height:16px; vertical-align:middle; margin:0 9px; background:var(--holly) center/contain no-repeat;
 }
-:host([data-christmas]) :is(#changelog,#mkPicker,#mkReport) h3 { background:var(--berry); color:#ffedc5; border-color:#cd9b55; }
-:host([data-christmas]) :is(#changelog,#mkPicker,#mkReport) .groups { background:#0d302ceb; border-radius:4px; padding:0 8px 6px; }
-:host([data-christmas]) :is(#changelog,#mkPicker,#mkReport) li::before { content:'❄'; color:#ffe19b; }
-:host([data-christmas]) :is(#changelog,#mkPicker,#mkReport)::backdrop { background:#061d1bc2; }
+:host([data-christmas]) :is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) h3 { background:var(--berry); color:#ffedc5; border-color:#cd9b55; }
+:host([data-christmas]) :is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) .groups { background:#0d302ceb; border-radius:4px; padding:0 8px 6px; }
+:host([data-christmas]) :is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) li::before { content:'❄'; color:#ffe19b; }
+:host([data-christmas]) :is(#changelog,#bgTrialDialog,#mkPicker,#mkReport)::backdrop { background:#061d1bc2; }
 :host([data-christmas]) #foeNotices .notice {
     --tone:#104536; --light:#3a8566; border-color:var(--tone);
     background:var(--holly) right 9px bottom 5px/29px 13px no-repeat,linear-gradient(#fff9e6,#eddfbf);
@@ -1679,24 +1679,24 @@ nav button[data-helper]:disabled {
     --foe-edge: #1b4a3e;
 }
 @media (forced-colors: none) {
-    :is(:is(#changelog,#mkPicker,#mkReport) .groups, .foe-scrollbar) {
+    :is(:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) .groups, .foe-scrollbar) {
         scrollbar-color: var(--foe-thumb) var(--foe-track);
     }
     @supports selector(::-webkit-scrollbar) {
-        :is(:is(#changelog,#mkPicker,#mkReport) .groups, .foe-scrollbar) {
+        :is(:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) .groups, .foe-scrollbar) {
             scrollbar-color: auto;
             scrollbar-width: auto;
         }
-        :is(:is(#changelog,#mkPicker,#mkReport) .groups, .foe-scrollbar)::-webkit-scrollbar {
+        :is(:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) .groups, .foe-scrollbar)::-webkit-scrollbar {
             width: 13px;
             height: 13px;
         }
-        :is(:is(#changelog,#mkPicker,#mkReport) .groups, .foe-scrollbar)::-webkit-scrollbar-track {
+        :is(:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) .groups, .foe-scrollbar)::-webkit-scrollbar-track {
             background: var(--foe-track);
             border-radius: 7px;
             box-shadow: inset 0 0 3px #000b, inset 0 0 0 1px #daaf6680;
         }
-        :is(:is(#changelog,#mkPicker,#mkReport) .groups, .foe-scrollbar)::-webkit-scrollbar-thumb {
+        :is(:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) .groups, .foe-scrollbar)::-webkit-scrollbar-thumb {
             min-height: 28px;
             min-width: 28px;
             border: 2px solid transparent;
@@ -1704,13 +1704,13 @@ nav button[data-helper]:disabled {
             background: linear-gradient(to right, var(--foe-highlight), var(--foe-thumb) 42%, var(--foe-edge)) padding-box;
             box-shadow: inset 0 0 0 1px #edc37e;
         }
-        :is(:is(#changelog,#mkPicker,#mkReport) .groups, .foe-scrollbar)::-webkit-scrollbar-thumb:hover {
+        :is(:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) .groups, .foe-scrollbar)::-webkit-scrollbar-thumb:hover {
             background: linear-gradient(to right, #fff1ba, #e9af54 45%, #965621) padding-box;
         }
-        :is(:is(#changelog,#mkPicker,#mkReport) .groups, .foe-scrollbar)::-webkit-scrollbar-thumb:active {
+        :is(:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) .groups, .foe-scrollbar)::-webkit-scrollbar-thumb:active {
             background: #d69135 padding-box;
         }
-        :is(:is(#changelog,#mkPicker,#mkReport) .groups, .foe-scrollbar)::-webkit-scrollbar-corner {
+        :is(:is(#changelog,#bgTrialDialog,#mkPicker,#mkReport) .groups, .foe-scrollbar)::-webkit-scrollbar-corner {
             background: var(--foe-track);
         }
     }
@@ -1793,6 +1793,11 @@ nav button[data-helper]:disabled {
 #mkPanel #mkEra { justify-self:stretch; width:100%; height:32px; text-align:center; text-align-last:center; font-weight:600; }
 #mkHint { text-align:center; font-size:12px; }
 #mkActions { margin-top:8px; }
+#mkActions > #mkBack { margin-right:auto; }
+#mkPanel #mkActions > button {
+    min-width:min(88px, 100%); max-width:100%; min-height:32px; padding:5px 12px;
+    font:500 12px/18px system-ui; overflow-wrap:anywhere; border-radius:6px;
+}
 #mkPanel .mkCard .mkFlag { position:absolute; top:-7px; right:1px; border-radius:4px; background:#ffe298; color:#4b270c; border:1px solid #925820; padding:1px 5px; font:bold 10px/12px Arial; text-shadow:none; }
 #mkPanel .mkCard .mkTag { text-align:center; color:#ffe697; font-size:11px; padding-top:3px; border-top:1px solid #ffd78d57; }
 #mkPanel .mkGood { display:inline-flex; align-items:center; gap:5px; max-width:100%; vertical-align:middle; }
