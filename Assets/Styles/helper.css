@@ -1781,8 +1781,14 @@ nav button[data-helper]:disabled {
 #mkPricing #mkApply { flex:1; }
 #mkPricing #mkRemove { background:linear-gradient(#ac4c30,#702616); }
 #mkStatus .mkDemand { font-size:11px; font-weight:500; line-height:1.4; }
-#mkPanel #mkDirections .choiceTile { display:flex; flex-direction:column; gap:1px; min-height:0; padding:5px; font-size:12px; }
-#mkDirections b { font-size:13px; }
+#mkPanel :is(#mkDirections, #mkAudience) { --columns:2; }
+#mkPanel :is(#mkDirections, #mkAudience) .choiceTile {
+    display:flex; min-height:45px; padding:5px; gap:1px; font-size:12px;
+}
+#mkPanel #mkAudience .choiceTile { flex-direction:row; gap:7px; }
+#mkAudience svg { width:18px; height:18px; }
+#mkAudience button:disabled { opacity:.5; cursor:not-allowed; }
+:is(#mkDirections, #mkAudience) b { font-size:13px; min-width:0; }
 #mkPanel #mkDirections [data-best="yes"] { box-shadow:inset 0 0 0 2px #ffd471; }
 #mkDirections .mkPick { color:#ffe78e; font-weight:700; font-size:11px; }
 #mkAges { display:grid; grid-template-columns:32px minmax(0,1fr) 32px; gap:4px; width:100%; grid-column:1/-1; }
@@ -1842,9 +1848,8 @@ nav button[data-helper]:disabled {
 @container (max-width:315px) {
     #mkPanel :is(#mkFrom,#mkTo) { grid-template-columns:1fr; }
 }
-#mkPanel #mkDirections { --columns:2; }
-#mkPanel #mkSteps { --columns:4; }
-#mkSteps .choiceTile { min-height:32px; padding:6px 2px; }
+#mkPanel #mkSteps { --columns:5; }
+#mkPanel #mkSteps .choiceTile { min-height:32px; padding:6px 2px; font-size:clamp(11px, 2cqw, 12px); }
 #mkPanel .mkWide { grid-column:1/-1; overflow-wrap:anywhere; }
 #mkPanel .mkControls, #mkRunning { display:flex; flex-wrap:wrap; gap:7px; align-items:center; justify-content:flex-end; }
 #mkPanel :is(.mkControls, #mkRunning) button, #mkRetry { min-height:30px; padding:5px 12px; }
@@ -1869,7 +1874,7 @@ nav button[data-helper]:disabled {
 #mkStatus:not(:empty) { text-align:center; font-size:13px; padding:7px; }
 #mkRetry { display:block; margin:4px auto; }
 @container (max-width:480px) {
-    #mkPanel #mkSteps { --columns:2; }
+    #mkPanel #mkSteps { gap:3px; }
     #mkList { grid-template-columns:1fr; }
 }
 #mkPanel .mkCard .mkFind {
