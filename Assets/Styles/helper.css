@@ -1148,15 +1148,17 @@ section button:disabled {
 #snControls #snOptions .choiceTile[aria-pressed=true]::after{right:9px}}
 @media(min-width:751px){
 #snControls{margin-top:10px}
-#snControls>fieldset{min-height:138px;padding:6px 6px 9px}
-#snControls #snGroups,#snControls #snOptions{grid-template-rows:48px 40px;row-gap:17px}
+#snControls>fieldset{min-height:117px;padding:6px 6px 9px}
+#snControls #snGroups,#snControls #snOptions{grid-template-rows:40px 40px;row-gap:4px}
 #snControls #snGroups .choiceTile,#snControls #snOptions .choiceTile{min-height:40px;padding-top:3px;padding-bottom:3px}
-#snControls #snTiers{grid-auto-rows:105px}
+#snControls #snTiers{grid-auto-rows:84px}
 .tavern .tvColumns{margin-top:10px}
-.tavern .tvColumns>fieldset{margin:0;min-height:138px}
-.tavern .tvColumns .selectionGrid .choiceTile{min-height:max(48px,calc(var(--tvTextHeight,0px) + 10px))}
-.tavern .tvColumns .duration{margin-top:17px}
-.tavern .tvColumns .tvProgress{row-gap:17px}
+.tavern .tvColumns>fieldset{margin:0;min-height:117px}
+.tavern .tvColumns .selectionGrid .choiceTile{min-height:max(40px,calc(var(--tvTextHeight,0px) + 10px))}
+.tavern .tvColumns .duration{margin-top:4px}
+.tavern .tvColumns .tvProgress{row-gap:4px}
+:is([data-page='buildings'],[data-page='rewards']) .automation .selectionGrid .choiceTile{min-height:40px}
+:is([data-page='buildings'],[data-page='rewards']) .automation .selectionGrid.bActions{margin-top:4px;padding-top:0;border-top:0}
 }
 #snActions .choiceTile{align-items:center}
 #snActions .choiceTile svg{display:block;flex:0 0 18px}
