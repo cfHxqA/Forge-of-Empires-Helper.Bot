@@ -1641,6 +1641,9 @@ nav button[data-helper]:disabled {
 #bgTrials button[aria-pressed="true"] { background: linear-gradient(#738b36, #495e1d); }
 #bgTrialDialog p { margin: 0; padding: 8px 14px 2px; font-size: 12px; line-height: 1.4; text-align: center; }
 
+/* Split the existing 15px evenly above and below the army row. */
+:is(#bgArmy, #geArmy) { padding-block: 7.5px; }
+
 /* Keep the count on the right, vertically aligned with the army label. */
 :is(#bgArmy, #geArmy) > summary {
     display: flex;
