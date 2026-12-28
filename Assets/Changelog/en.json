@@ -1,4 +1,30 @@
 {
+  "4.2.0.0": {
+    "Market – Ages and goods": [
+      "Open the market in your city once you unlock trading. Four steps guide you through Ages, Give, Receive and Review.",
+      "Use the list or arrows to choose the source age. Request goods from the age immediately before or after it.",
+      "The helper compares how many units of your available goods players request in exchange for goods from each adjacent age. It suggests the direction with higher demand. You can override the suggestion.",
+      "Each offer pairs one good you give with one good you request. Changing the source age clears the selection."
+    ],
+    "Market – Supply and demand": [
+      "Each tile shows the goods icon on the left and stock directly below the name on the right. The rows below show unique sellers and the total quantities offered and requested.",
+      "Market statistics use player offers only. Your own offers and non-player traders are excluded. A dash indicates missing market data.",
+      "High demand on Give and High supply on Receive highlight volumes at least 50% above the respective age average.",
+      "The helper reads listings when comparing ages, selecting requested goods, checking an order before posting and refreshing after confirmed offers. There is no periodic polling."
+    ],
+    "Market – Rates and review": [
+      "Each offer gives 500 units. The default rate requests 250 units from the higher age or 1,000 from the lower age.",
+      "Click the good you give to open the rate dialog. Use the default rate or multiply or divide by a factor from 0.5 to 2. The preview rounds the requested quantity to whole units.",
+      "Review shows current stock, totals and projected balances for both goods if all offers are accepted.",
+      "Enter the number of identical offers or use the plus and minus buttons. Max accounts for both available stock and free offer slots."
+    ],
+    "Market – Posting offers": [
+      "The helper rechecks stock and free slots before posting public offers one at a time. A progress bar tracks the batch. Stop takes effect after the current request.",
+      "Posting stops if an offer is declined or stock or slots run out. If confirmation is missing, check the market and reload the game before trying again.",
+      "The success notification summarizes posted offers and quantities. The market window no longer repeats the success message.",
+      "The market interface is available in English and German. Obsolete selection logic and unused styles have been removed."
+    ]
+  },
   "4.1.5.10": {
     "Guild Battlegrounds": [
       "You can now prepare your army and configure Autonomous mode in your main city. Select sectors, switch modes and start battles on the battleground map.",

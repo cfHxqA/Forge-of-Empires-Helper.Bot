@@ -1,4 +1,30 @@
 {
+  "4.2.0.0": {
+    "Markt – Zeitalter und Güter": [
+      "Der Markt ist in der eigenen Stadt verfügbar, sobald du den Handel im Spiel freigeschaltet hast. Vier Schritte führen vom Zeitalter über Geben und Erhalten bis zur Übersicht.",
+      "Wähle das Ausgangszeitalter über die Liste oder die Pfeile. Du kannst Güter aus dem direkt vorherigen oder nächsten Zeitalter anfordern.",
+      "Der Helfer vergleicht, wie viele deiner verfügbaren Güter andere Spieler im Tausch gegen Güter der beiden Nachbarzeitalter suchen. Die Richtung mit der höheren Nachfrage wird vorgeschlagen. Du kannst sie selbst ändern.",
+      "Jedes Angebot verbindet genau ein Angebotsgut mit einem Wunschgut. Ein Wechsel des Zeitalters setzt die Auswahl zurück."
+    ],
+    "Markt – Angebot und Nachfrage": [
+      "Die Kacheln zeigen das Güterbild links und den Bestand direkt unter dem Namen rechts daneben. Darunter stehen die Anzahl unterschiedlicher Anbieter sowie die angebotenen und gesuchten Mengen.",
+      "Die Marktwerte stammen aus Spielerangeboten. Eigene Angebote und Angebote von Systemhändlern zählen nicht mit. Fehlende Marktdaten werden mit einem Strich gekennzeichnet.",
+      "„Hohe Nachfrage“ beim Geben und „Hohes Angebot“ beim Erhalten markieren Mengen, die mindestens 50 % über dem jeweiligen Zeitalterdurchschnitt liegen.",
+      "Die Angebotsliste wird beim Zeitaltervergleich, zur Auswahl der Wunschgüter, vor dem Einstellen und nach bestätigten Angeboten abgerufen. Es gibt keine regelmäßigen Hintergrundabfragen."
+    ],
+    "Markt – Tauschkurs und Übersicht": [
+      "Du bietest pro Angebot 500 Einheiten an. Der Standardkurs ergibt 250 Einheiten aus dem höheren oder 1.000 aus dem niedrigeren Zeitalter.",
+      "Ein Klick auf das Angebotsgut öffnet die Kursauswahl. Du kannst den Standardkurs verwenden oder mit einem Faktor von 0,5 bis 2 multiplizieren oder dividieren. Die Vorschau zeigt die auf ganze Einheiten gerundete Menge.",
+      "Die Übersicht zeigt für beide Güter den Bestand, die Gesamtmengen und den erwarteten Bestand, falls alle Angebote angenommen werden.",
+      "Lege die Anzahl gleicher Angebote mit den Plus- und Minustasten oder per Eingabe fest. „Max.“ berücksichtigt den verfügbaren Bestand und die freien Angebotsplätze."
+    ],
+    "Markt – Angebote einstellen": [
+      "Vor dem Start prüft der Helfer Bestand und freie Plätze erneut. Er stellt öffentliche Angebote nacheinander ein und zeigt den Fortschritt an. Stopp beendet den Vorgang nach der laufenden Anfrage.",
+      "Bei Ablehnung, fehlendem Bestand oder zu wenigen Plätzen wird der Vorgang abgebrochen. Bleibt die Bestätigung aus, prüfe den Markt und lade das Spiel vor einem neuen Versuch neu.",
+      "Die Erfolgsbenachrichtigung fasst die eingestellten Angebote und Mengen zusammen. Die zusätzliche Erfolgsmeldung im Marktfenster entfällt.",
+      "Die Marktoberfläche ist auf Deutsch und Englisch verfügbar. Überholte Auswahlfunktionen und ungenutzte Stile wurden entfernt."
+    ]
+  },
   "4.1.5.10": {
     "Gildengefechte": [
       "Du kannst deine Armee und die Einstellungen für den Autark-Modus jetzt schon in deiner Hauptstadt vorbereiten. Sektoren, Moduswahl und Kampfstart bleiben auf der Gefechtskarte.",
