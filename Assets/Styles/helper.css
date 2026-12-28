@@ -1640,3 +1640,77 @@ nav button[data-helper]:disabled {
 #bgTrials button small:empty { display: none; }
 #bgTrials button[aria-pressed="true"] { background: linear-gradient(#738b36, #495e1d); }
 #bgTrialDialog p { margin: 0; padding: 8px 14px 2px; font-size: 12px; line-height: 1.4; text-align: center; }
+
+/* Keep the army count centred independently of the translated label. */
+#bgArmy > summary {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    column-gap: 6px;
+    padding-inline: 14px;
+    overflow-wrap: anywhere;
+}
+#bgArmy > summary::before {
+    position: absolute;
+    inset-inline-start: 0;
+    margin: 0;
+}
+#bgArmy > summary > #bgTotal {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+    text-align: center;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Add .foe-scrollbar to any scroll container in the helper. */
+:host {
+    --foe-track: #311d10;
+    --foe-thumb: #b77939;
+    --foe-highlight: #f0c77c;
+    --foe-edge: #70401e;
+}
+:host([data-christmas]) {
+    --foe-track: #092d27;
+    --foe-thumb: #47816b;
+    --foe-highlight: #b7d6a5;
+    --foe-edge: #1b4a3e;
+}
+@media (forced-colors: none) {
+    :is(#changelog .groups, .foe-scrollbar) {
+        scrollbar-color: var(--foe-thumb) var(--foe-track);
+    }
+    @supports selector(::-webkit-scrollbar) {
+        :is(#changelog .groups, .foe-scrollbar) {
+            scrollbar-color: auto;
+            scrollbar-width: auto;
+        }
+        :is(#changelog .groups, .foe-scrollbar)::-webkit-scrollbar {
+            width: 13px;
+            height: 13px;
+        }
+        :is(#changelog .groups, .foe-scrollbar)::-webkit-scrollbar-track {
+            background: var(--foe-track);
+            border-radius: 7px;
+            box-shadow: inset 0 0 3px #000b, inset 0 0 0 1px #daaf6680;
+        }
+        :is(#changelog .groups, .foe-scrollbar)::-webkit-scrollbar-thumb {
+            min-height: 28px;
+            min-width: 28px;
+            border: 2px solid transparent;
+            border-radius: 7px;
+            background: linear-gradient(to right, var(--foe-highlight), var(--foe-thumb) 42%, var(--foe-edge)) padding-box;
+            box-shadow: inset 0 0 0 1px #edc37e;
+        }
+        :is(#changelog .groups, .foe-scrollbar)::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(to right, #fff1ba, #e9af54 45%, #965621) padding-box;
+        }
+        :is(#changelog .groups, .foe-scrollbar)::-webkit-scrollbar-thumb:active {
+            background: #d69135 padding-box;
+        }
+        :is(#changelog .groups, .foe-scrollbar)::-webkit-scrollbar-corner {
+            background: var(--foe-track);
+        }
+    }
+}
