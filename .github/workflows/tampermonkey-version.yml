@@ -1,0 +1,61 @@
+name: Tampermonkey Version
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'Assets/Tampermonkey.user.js'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  bump-version:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Version im Header hochzählen
+        run: |
+          node -e '
+            const fs = require("fs");
+            const file = "Assets/Tampermonkey.user.js";
+            let content = fs.readFileSync(file, "utf8");
+
+            const regex = /^(\/\/\s*@version\s+)(\d+)\.(\d+)\.(\d+)\.(\d+)/m;
+            const match = content.match(regex);
+
+            if (!match) {
+              console.error("Keine 4-stellige @version im Header gefunden!");
+              process.exit(1);
+            }
+
+            const prefix = match[1];
+            const nums = match.slice(2, 6).map(Number);
+
+            nums[3] += 1;
+            for (let i = 3; i > 0; i--) {
+              if (nums[i] > 10) {
+                nums[i] = 0;
+                nums[i - 1] += 1;
+              }
+            }
+
+            const newVersion = nums.join(".");
+            content = content.replace(regex, `${prefix}${newVersion}`);
+            fs.writeFileSync(file, content, "utf8");
+            console.log(`Neue Version: ${newVersion}`);
+          '
+
+      - name: Änderung committen und pushen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add Assets/Tampermonkey.user.js
+          git commit -m "FoE-Helper.Bot - updated. [skip ci]"
+          git push
