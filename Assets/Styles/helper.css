@@ -1079,6 +1079,7 @@ section button:disabled {
 #snControls{display:grid;grid-template-columns:1.45fr 1.15fr .9fr;gap:6px;margin:0 0 9px;align-items:stretch}
 #snControls>fieldset{margin:0;padding:4px 6px 6px;display:flex;flex-direction:column}
 #snControls legend{font-size:13px;padding:0 5px}
+#snScanBox legend,.tavern .automation legend,:is([data-page='buildings'],[data-page='rewards']) .automation legend{font-size:13px}
 .helperTop {
     display: grid;
     grid-template-columns: minmax(0, 1fr) clamp(36px, 5vw, 44px);
