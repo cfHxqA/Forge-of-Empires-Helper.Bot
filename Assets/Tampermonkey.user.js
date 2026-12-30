@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Forge-of-Empires-Helper
 // @namespace    botnix.foe.helper
-// @version      4.0.0.1
+// @version      4.0.0.2
 // @description  All-in-one management and utility assistant for Forge of Empires
 // @match        https://*.forgeofempires.com/game/index*
 // @match        https://*.forgeofempires.com/game/
