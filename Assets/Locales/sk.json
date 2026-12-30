@@ -208,6 +208,8 @@
   "bgTrialClosed": "Uložené. Na žiadnom bojisku teraz nemožno vybrať úroveň.",
   "bgTrialFailed": "Úroveň skúšky sa nepodarilo odoslať.",
   "bgKeys": "Klávesové skratky",
+  "bgEnterKey": "Vstúpiť do cechových bojov",
+  "geStartKey": "Cechová expedícia - Spustiť autonómny režim",
   "bgEditLabel": "Zmeniť skratku Cechových bojov",
   "bgRemove": "Odstrániť",
   "bgNone": "Nepriradené",

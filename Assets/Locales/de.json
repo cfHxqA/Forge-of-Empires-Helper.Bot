@@ -208,6 +208,8 @@
   "bgTrialClosed": "Gespeichert. Derzeit ist kein Gildengefecht für die Auswahl geöffnet.",
   "bgTrialFailed": "Die Stufe konnte nicht übermittelt werden.",
   "bgKeys": "Tastenkürzel",
+  "bgEnterKey": "Gildengefechte betreten",
+  "geStartKey": "Gilden-Expedition - Autark starten",
   "bgEditLabel": "Tastenkürzel für Gildengefechte ändern",
   "bgRemove": "Entfernen",
   "bgNone": "Nicht belegt",

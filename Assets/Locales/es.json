@@ -208,6 +208,8 @@
   "bgTrialClosed": "Guardado. Ningún campo de batalla admite selecciones en este momento.",
   "bgTrialFailed": "No se pudo enviar el nivel de la prueba.",
   "bgKeys": "Atajos de teclado",
+  "bgEnterKey": "Entrar en los Campos de Batalla",
+  "geStartKey": "Expedición de gremio - Iniciar modo autónomo",
   "bgEditLabel": "Cambiar atajo de Campos de Batalla",
   "bgRemove": "Quitar",
   "bgNone": "Sin asignar",

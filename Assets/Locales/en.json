@@ -208,6 +208,8 @@
   "bgTrialClosed": "Saved. No battleground is open for a selection right now.",
   "bgTrialFailed": "The trial level could not be sent.",
   "bgKeys": "Keyboard shortcuts",
+  "bgEnterKey": "Enter Guild Battlegrounds",
+  "geStartKey": "Guild Expedition - Start autonomous mode",
   "bgEditLabel": "Change Guild Battlegrounds shortcut",
   "bgRemove": "Remove",
   "bgNone": "Unassigned",

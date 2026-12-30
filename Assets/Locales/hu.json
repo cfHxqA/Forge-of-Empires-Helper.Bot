@@ -208,6 +208,8 @@
   "bgTrialClosed": "Mentve. Jelenleg egyik csatatéren sem lehet szintet választani.",
   "bgTrialFailed": "Nem sikerült elküldeni a próba szintjét.",
   "bgKeys": "Billentyűparancsok",
+  "bgEnterKey": "Belépés a céhcsatatérre",
+  "geStartKey": "Céhexpedíció - Autonóm mód indítása",
   "bgEditLabel": "Céhcsatatér gyorsbillentyű módosítása",
   "bgRemove": "Eltávolítás",
   "bgNone": "Nincs hozzárendelve",

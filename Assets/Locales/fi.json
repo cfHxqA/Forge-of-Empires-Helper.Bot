@@ -208,6 +208,8 @@
   "bgTrialClosed": "Tallennettu. Millään taistelukentällä ei voi juuri nyt valita tasoa.",
   "bgTrialFailed": "Kokeen tason lähettäminen epäonnistui.",
   "bgKeys": "Pikanäppäimet",
+  "bgEnterKey": "Siirry kiltataistelukentille",
+  "geStartKey": "Kiltaretkikunta - Käynnistä automaattitila",
   "bgEditLabel": "Muuta Kiltataistelukenttien pikanäppäintä",
   "bgRemove": "Poista",
   "bgNone": "Ei määritetty",

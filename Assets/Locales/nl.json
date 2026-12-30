@@ -208,6 +208,8 @@
   "bgTrialClosed": "Opgeslagen. Er is nu geen slagveld waar je een keuze kunt maken.",
   "bgTrialFailed": "Het niveau van de proef kon niet worden verzonden.",
   "bgKeys": "Sneltoetsen",
+  "bgEnterKey": "Gildestrijdperken betreden",
+  "geStartKey": "Gilde-expeditie - Autonome modus starten",
   "bgEditLabel": "Sneltoets voor Gildestrijdperken wijzigen",
   "bgRemove": "Verwijderen",
   "bgNone": "Niet toegewezen",

@@ -208,6 +208,8 @@
   "bgTrialClosed": "Sparat. Inget slagfält är öppet för val just nu.",
   "bgTrialFailed": "Det gick inte att skicka prövningens nivå.",
   "bgKeys": "Kortkommandon",
+  "bgEnterKey": "Gå till imperieslagfält",
+  "geStartKey": "Imperieexpedition - Starta autonomt läge",
   "bgEditLabel": "Ändra kortkommando för Imperieslagfält",
   "bgRemove": "Ta bort",
   "bgNone": "Ej tilldelad",

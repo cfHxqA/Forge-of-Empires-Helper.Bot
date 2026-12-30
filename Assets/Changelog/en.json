@@ -1,4 +1,19 @@
 {
+  "4.2.0.1": {
+    "Guild Expedition in your city": [
+      "Start an automatic run from your main city with Start in the helper or Shift + E. Use Stop or press the same shortcut again to end the run. Your city stays on screen.",
+      "The game’s expedition button in the bottom menu is disabled during a run. It returns to its previous state after completion, a stop or an error. Leaving your city ends the run.",
+      "You can edit your army selection and general settings even when no expedition is active. Starting a run requires an active expedition, a selected trial and an eligible army."
+    ],
+    "Changing maps in the expedition": [
+      "After you finish a map, the helper loads the next unlocked map in the game. It waits for the map and the next field to be ready before resuming battles. This prevents the loading error caused by fighting on the previous map.",
+      "The difficulty selection window closes after a successful map change. Other windows stay open. If the game does not confirm the new map within 20 seconds, the run pauses."
+    ],
+    "Keyboard shortcuts": [
+      "Settings → Keyboard shortcuts now lists “Enter Guild Battlegrounds” and “Guild Expedition - Start autonomous mode”.",
+      "The new shortcut works only in your main city. You can change or remove it. If Shift + E is already assigned to Guild Battlegrounds, the expedition shortcut starts unassigned."
+    ]
+  },
   "4.2.0.0": {
     "Market – Ages and goods": [
       "Open the market in your city once you unlock trading. Four steps guide you through Ages, Give, Receive and Review.",

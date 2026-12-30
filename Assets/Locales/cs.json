@@ -208,6 +208,8 @@
   "bgTrialClosed": "Uloženo. Na žádném bojišti nyní nelze vybrat úroveň.",
   "bgTrialFailed": "Úroveň zkoušky se nepodařilo odeslat.",
   "bgKeys": "Klávesové zkratky",
+  "bgEnterKey": "Vstoupit do cechovních bitev",
+  "geStartKey": "Cechovní expedice - spustit autonomní režim",
   "bgEditLabel": "Změnit zkratku Cechovních bitev",
   "bgRemove": "Odebrat",
   "bgNone": "Nepřiřazeno",

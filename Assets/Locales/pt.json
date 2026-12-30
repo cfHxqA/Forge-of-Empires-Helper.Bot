@@ -208,6 +208,8 @@
   "bgTrialClosed": "Guardado. De momento, nenhum campo de batalha permite a seleção.",
   "bgTrialFailed": "Não foi possível enviar o nível da prova.",
   "bgKeys": "Atalhos de teclado",
+  "bgEnterKey": "Entrar nos Campos de Batalha",
+  "geStartKey": "Expedição da Guilda - Iniciar modo autónomo",
   "bgEditLabel": "Alterar atalho dos Campos de Batalha",
   "bgRemove": "Remover",
   "bgNone": "Não atribuído",

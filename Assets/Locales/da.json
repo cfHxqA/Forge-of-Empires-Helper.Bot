@@ -208,6 +208,8 @@
   "bgTrialClosed": "Gemt. Ingen slagmark er åben for valg lige nu.",
   "bgTrialFailed": "Prøvens niveau kunne ikke sendes.",
   "bgKeys": "Tastaturgenveje",
+  "bgEnterKey": "Gå til klanslagmarker",
+  "geStartKey": "Klanekspedition - start automatisk",
   "bgEditLabel": "Skift genvej til Klanslagmarker",
   "bgRemove": "Fjern",
   "bgNone": "Ikke tildelt",

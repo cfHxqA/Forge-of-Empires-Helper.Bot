@@ -208,6 +208,8 @@
   "bgTrialClosed": "Choix enregistré. Aucun champ de bataille n’accepte de sélection actuellement.",
   "bgTrialFailed": "Impossible d’envoyer le niveau de l’épreuve.",
   "bgKeys": "Raccourcis clavier",
+  "bgEnterKey": "Accéder aux champs de bataille",
+  "geStartKey": "Expédition de guilde - Démarrer le mode autonome",
   "bgEditLabel": "Modifier le raccourci des Champs de bataille",
   "bgRemove": "Supprimer",
   "bgNone": "Non assigné",

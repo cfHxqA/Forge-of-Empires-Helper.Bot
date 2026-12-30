@@ -208,6 +208,8 @@
   "bgTrialClosed": "Salvat. Niciun câmp de luptă nu permite selecția momentan.",
   "bgTrialFailed": "Nivelul încercării nu a putut fi trimis.",
   "bgKeys": "Scurtături tastatură",
+  "bgEnterKey": "Intră pe câmpurile de luptă ale ghildelor",
+  "geStartKey": "Expediția Ghildei - Pornește modul autonom",
   "bgEditLabel": "Schimbă scurtătura Câmpurilor Ghildelor",
   "bgRemove": "Elimină",
   "bgNone": "Neatribuit",

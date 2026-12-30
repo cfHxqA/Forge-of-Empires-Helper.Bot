@@ -208,6 +208,8 @@
   "bgTrialClosed": "Zapisano. Obecnie żadne pole bitwy nie umożliwia wyboru.",
   "bgTrialFailed": "Nie udało się wysłać poziomu próby.",
   "bgKeys": "Skróty klawiszowe",
+  "bgEnterKey": "Wejdź na Pola Chwały",
+  "geStartKey": "Wyprawa Gildyjna - Uruchom tryb autonomiczny",
   "bgEditLabel": "Zmień skrót Pól Chwały",
   "bgRemove": "Usuń",
   "bgNone": "Nieprzypisany",

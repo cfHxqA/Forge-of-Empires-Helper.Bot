@@ -1,4 +1,19 @@
 {
+  "4.2.0.1": {
+    "Gilden-Expedition in der Stadt": [
+      "Du kannst die Automatik aus deiner eigenen Stadt über Starten im Helfer oder mit Umschalt + E starten. Mit Stoppen oder demselben Tastenkürzel beendest du den Lauf. Die Stadt bleibt sichtbar.",
+      "Während des Laufs ist der Expeditionsbutton im unteren Spielmenü gesperrt. Nach Abschluss, Stopp oder Fehler erhält er seinen vorherigen Zustand zurück. Beim Verlassen der Stadt endet der Lauf.",
+      "Die Truppenauswahl und die allgemeinen Einstellungen lassen sich auch ohne aktive Expedition bearbeiten. Für den Start brauchst du eine aktive Expedition mit gewählter Prüfung und eine passende Armee."
+    ],
+    "Kartenwechsel in der Expedition": [
+      "Nach Abschluss einer Karte lädt der Helfer die nächste freigeschaltete Karte im Spiel. Die Automatik wartet, bis die neue Karte und das nächste Feld bereit sind. Damit entfällt der Ladefehler durch den vorzeitigen Kampfstart.",
+      "Nach erfolgreichem Kartenwechsel schließt sich das Fenster für die Schwierigkeitsauswahl. Andere Fenster bleiben geöffnet. Bleibt die Ladebestätigung aus, pausiert der Helfer nach 20 Sekunden."
+    ],
+    "Tastenkürzel": [
+      "Unter Einstellungen → Tastenkürzel heißen die Aktionen jetzt „Gildengefechte betreten“ und „Gilden-Expedition - Autark starten“.",
+      "Das neue Tastenkürzel funktioniert nur in der eigenen Stadt. Du kannst es ändern oder entfernen. Ist Umschalt + E bereits für die Gildengefechte vergeben, bleibt die neue Belegung zunächst frei."
+    ]
+  },
   "4.2.0.0": {
     "Markt – Zeitalter und Güter": [
       "Der Markt ist in der eigenen Stadt verfügbar, sobald du den Handel im Spiel freigeschaltet hast. Vier Schritte führen vom Zeitalter über Geben und Erhalten bis zur Übersicht.",

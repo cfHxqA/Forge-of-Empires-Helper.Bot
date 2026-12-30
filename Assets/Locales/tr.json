@@ -208,6 +208,8 @@
   "bgTrialClosed": "Kaydedildi. Şu anda hiçbir savaş alanında seçim yapılamıyor.",
   "bgTrialFailed": "Deneme seviyesi gönderilemedi.",
   "bgKeys": "Klavye kısayolları",
+  "bgEnterKey": "Lonca Savaş Alanlarına gir",
+  "geStartKey": "Lonca Seferi - Otonom modu başlat",
   "bgEditLabel": "Lonca Savaş Alanları kısayolunu değiştir",
   "bgRemove": "Kaldır",
   "bgNone": "Atanmamış",

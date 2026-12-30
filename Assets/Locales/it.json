@@ -208,6 +208,8 @@
   "bgTrialClosed": "Salvato. Al momento nessun campo di battaglia consente la selezione.",
   "bgTrialFailed": "Impossibile inviare il livello della prova.",
   "bgKeys": "Scorciatoie da tastiera",
+  "bgEnterKey": "Entra nei Campi di Battaglia",
+  "geStartKey": "Spedizione di Gilda - Avvia modalità autonoma",
   "bgEditLabel": "Cambia scorciatoia Campi di Battaglia",
   "bgRemove": "Rimuovi",
   "bgNone": "Non assegnato",
