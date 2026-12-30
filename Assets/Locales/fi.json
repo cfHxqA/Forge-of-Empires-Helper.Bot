@@ -5,6 +5,8 @@
   "welcomeNoteTitle": "Huomio",
   "welcomeNote": "Tämä apuohjelma ei ole sidoksissa InnoGamesiin.<br>Automaatio rikkoo pelin sääntöjä ja voi johtaa tilisi sulkemiseen.<br>Käytät ohjelmaa omalla vastuullasi.",
   "welcomeGreeting": "Hyvää joulua ja mukavia pyhiä!<br>Toivotamme sinulle rauhallisia päiviä, täysiä aarrekammioita ja voitokkaita taisteluita.",
+  "welcomeEve": "Hyvää uudenvuodenaattoa!",
+  "welcomeNewYear": "Hyvää uutta vuotta!",
   "notificationSettings": "Ilmoitukset",
   "snTitle": "Auto-Snipe",
   "netTitle": "Peliyhteys",
