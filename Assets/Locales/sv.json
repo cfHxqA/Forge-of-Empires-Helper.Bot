@@ -489,5 +489,15 @@
   "mkOwn": "Mina erbjudanden",
   "mkTopDemand": "Störst efterfrågan",
   "mkHomeDemand": "Efterfrågan · Min tidsålder",
-  "mkNearDemand": "Efterfrågan · ±1 tidsålder"
+  "mkNearDemand": "Efterfrågan · ±1 tidsålder",
+  "navSidebar": "Sidopanel",
+  "navClassic": "Klassisk meny",
+  "navOrderTitle": "Meny · Ordning och synlighet",
+  "navResetList": "Återställ lista",
+  "navExpand": "Fäll ut menyn",
+  "navCollapse": "Fäll ihop menyn",
+  "navMoveUp": "Flytta upp",
+  "navMoveDown": "Flytta ned",
+  "navHide": "Dölj",
+  "navShow": "Visa"
 }

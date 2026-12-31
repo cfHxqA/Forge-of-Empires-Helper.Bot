@@ -489,5 +489,15 @@
   "mkOwn": "Ofertele mele",
   "mkTopDemand": "Cererea cea mai mare",
   "mkHomeDemand": "Cerere · Epoca mea",
-  "mkNearDemand": "Cerere · ±1 epocă"
+  "mkNearDemand": "Cerere · ±1 epocă",
+  "navSidebar": "Bară laterală",
+  "navClassic": "Meniu clasic",
+  "navOrderTitle": "Meniu · Ordine și vizibilitate",
+  "navResetList": "Resetează lista",
+  "navExpand": "Extinde meniul",
+  "navCollapse": "Restrânge meniul",
+  "navMoveUp": "Mută în sus",
+  "navMoveDown": "Mută în jos",
+  "navHide": "Ascunde",
+  "navShow": "Afișează"
 }

@@ -489,5 +489,15 @@
   "mkOwn": "Le mie offerte",
   "mkTopDemand": "Domanda più alta",
   "mkHomeDemand": "Domanda · La mia era",
-  "mkNearDemand": "Domanda · ±1 era"
+  "mkNearDemand": "Domanda · ±1 era",
+  "navSidebar": "Barra laterale",
+  "navClassic": "Menu classico",
+  "navOrderTitle": "Menu · Ordine e visibilità",
+  "navResetList": "Ripristina elenco",
+  "navExpand": "Espandi menu",
+  "navCollapse": "Comprimi menu",
+  "navMoveUp": "Sposta su",
+  "navMoveDown": "Sposta giù",
+  "navHide": "Nascondi",
+  "navShow": "Mostra"
 }

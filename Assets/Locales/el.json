@@ -489,5 +489,15 @@
   "mkOwn": "Οι προσφορές μου",
   "mkTopDemand": "Μεγαλύτερη ζήτηση",
   "mkHomeDemand": "Ζήτηση · Η εποχή μου",
-  "mkNearDemand": "Ζήτηση · ±1 εποχή"
+  "mkNearDemand": "Ζήτηση · ±1 εποχή",
+  "navSidebar": "Πλευρική γραμμή",
+  "navClassic": "Κλασικό μενού",
+  "navOrderTitle": "Μενού · Σειρά και ορατότητα",
+  "navResetList": "Επαναφορά λίστας",
+  "navExpand": "Ανάπτυξη μενού",
+  "navCollapse": "Σύμπτυξη μενού",
+  "navMoveUp": "Μετακίνηση πάνω",
+  "navMoveDown": "Μετακίνηση κάτω",
+  "navHide": "Απόκρυψη",
+  "navShow": "Εμφάνιση"
 }

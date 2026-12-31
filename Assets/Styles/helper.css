@@ -1,3 +1,56 @@
+/* Expedition and battleground layout */
+#geEdit { min-width:100px; text-align:center; }
+.bg #bgStats { display: flex; flex-direction: column; justify-content: center; gap: 5px; margin: 0 0 9px; }
+.bg .statTiles { grid-template-rows: auto auto; row-gap: 3px; margin: 0; }
+.bg .statTiles > * {
+    display: grid;
+    grid-row: 1 / 3;
+    grid-template-rows: subgrid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    justify-items: center;
+    min-width: 0;
+}
+.bg .statTiles b { margin: 0; line-height: 21px; white-space: nowrap; }
+.bg .bgLevels { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.bg .bgFightStats { grid-template-columns: minmax(0, .8fr) minmax(0, 1.4fr) minmax(0, 1.5fr) minmax(0, 1.6fr); }
+.bg .statTiles > button {
+    margin: 0;
+    min-height: 0;
+    padding: 8px 4px;
+    background: linear-gradient(#57361f, #342013);
+    border: 1px solid #6c3819;
+    border-radius: 5px;
+    box-shadow: inset 0 0 0 1px #b67a43;
+    color: #ffe9bb;
+    font: 12px/1.35 system-ui;
+    text-shadow: none;
+    cursor: pointer;
+}
+.bg .statTiles > button:hover { filter: brightness(1.18); }
+.bg .bgTrialValue { display: flex; align-items: center; justify-content: center; gap: 4px; }
+.bg .bgTrialValue small { display: block; font-size: 11px; line-height: 1; color: #b8e06f; }
+.bg .bgTrialValue small:empty { display: none; }
+.bg .bgTrialValue small.star {
+    display: block;
+    width: 11px;
+    height: 11px;
+    background: #b8e06f;
+    clip-path: polygon(50% 2%, 62% 37%, 99% 37%, 69% 60%, 80% 95%, 50% 74%, 20% 95%, 31% 60%, 1% 37%, 38% 37%);
+}
+:host([data-christmas]) .bg .statTiles > button {
+    background:linear-gradient(#215747,#113b33); border-color:#805a23; box-shadow:inset 0 0 0 1px #daaf66;
+}
+#bgTrend { width: calc(100% - 6px); height: 21px; }
+/* The labels are the legend of the two lines. */
+.bg .statTiles i { font-style: normal; white-space: nowrap; font-size: 11px; }
+.bg .statTiles i::before { content: "● "; color: #7fc4ff; }
+.bg .statTiles i + i::before { color: #f0735a; }
+@media (max-width: 440px) {
+    .bg .bgFightStats { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(4, auto); }
+    .bg .bgFightStats > :nth-child(n+3) { grid-row: 3 / 5; }
+}
+
 * {
     box-sizing: border-box;
 }
@@ -5,6 +58,7 @@
     display: none !important;
 }
 :host {
+    position:fixed; inset:0; pointer-events:none; z-index:2147483646;
     --ink: #4c2f1e;
     --gold: #ffb539;
     --rim: #895022;
@@ -1587,6 +1641,7 @@ nav button[data-helper]:disabled {
     color:#fff1ba;font:bold 24px/1 Georgia,serif;text-shadow:0 2px 1px #361906;
 }
 #foeNotices .caption {font:bold 15px/1.2 Georgia,serif;color:var(--tone);margin-bottom:3px;}
+#foeNotices .body {white-space:pre-line}
 #foeNotices .copy {overflow-wrap:anywhere;max-height:min(20vh,124px);overflow:auto;}
 #foeNotices .dismiss {
     pointer-events:auto;align-self:start;padding:0;width:22px;height:22px;border-radius:5px;
@@ -1956,3 +2011,63 @@ nav button[data-helper]:disabled {
     :host([data-year-event]) #heading::after {font-size:13px;margin:0 3px}
     :host([data-year-event]) header {background:var(--night-panel)}
 }
+
+/* Navigation and settings */
+#navEdit svg, #navShelf svg {width:18px;height:18px;flex:none;pointer-events:none}
+#navEdit button:focus-visible,#navShelf button:focus-visible {outline:2px solid #fff4bf;outline-offset:-3px}
+section.navSide {width:min(1090px,100%);container-type:inline-size}
+section.navSide.folded #navShelf {display:none}
+#navShelf {display:flex;flex:0 1 auto;min-height:0;gap:6px;margin-top:5px;position:relative}
+section.sized #navShelf {flex:1 1 auto}
+#navShelf main {min-width:0;flex:1 1 0;margin-top:0}
+#navShelf main > [data-page] {margin-top:0}
+#navShelf main > [data-page] > h2:first-child,#navShelf #cityOverview h2:first-child {margin-top:0}
+#navShelf nav {width:196px;flex:none;min-height:0;overflow:auto;overscroll-behavior:contain;
+  display:flex;flex-flow:column nowrap;padding:4px;gap:3px;border:1px solid var(--rim);border-radius:4px;
+  box-shadow:inset 0 0 0 1px #fff3;scrollbar-width:thin;scrollbar-color:var(--rim) transparent}
+#navShelf nav button {display:flex;align-items:center;justify-content:flex-start;gap:9px;
+  flex:0 0 auto;min-height:33px;width:100%;padding:5px 8px;text-align:left;font:600 12px/1.2 Arial,sans-serif;
+  color:var(--cream);border-radius:4px;position:relative}
+#navShelf nav button svg {color:var(--gold);filter:drop-shadow(0 1px 1px #130a0755)}
+#navShelf nav button[aria-pressed=true] {color:white;border-color:var(--gold)}
+#navShelf nav button[aria-pressed=true] svg {color:#fff7d4}
+#navShelf nav button:hover:enabled {filter:brightness(1.16)}
+#navShelf nav #navFold {justify-content:space-between;font:bold 12px Georgia,serif;letter-spacing:.6px;
+  min-height:27px;color:var(--gold);background:transparent;box-shadow:none;border:0;padding:3px 8px}
+#navShelf nav #navFold:hover {background:#fff1}
+#navShelf nav #navFold svg {width:16px;height:16px}
+#navShelf.navMini nav {width:48px}
+#navShelf.navMini nav button {justify-content:center;padding-inline:0;gap:0}
+#navShelf.navMini nav span {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+#navShelf.navMini #navFold svg {transform:rotate(180deg)}
+#panelContent > nav .navGlyph {display:none}
+#navShelf nav button:disabled {opacity:.55}
+@container (max-width:780px) {
+  #navShelf {padding-left:54px}
+  #navShelf nav {position:absolute;inset:0 auto 0 0;z-index:6}
+  #navShelf:not(.navMini) nav {max-width:90%;box-shadow:5px 0 10px #180e0766}
+  section:not(.sized) #navShelf {min-height:min(350px,max(0px,100vh - 105px))}
+  #navShelf main {min-height:0}
+}
+#navShelf nav button[aria-pressed=true]::before {content:"";position:absolute;inset:4px auto 4px 0;width:3px;border-radius:3px;background:var(--gold)}
+#navEdit {margin:9px 0;color:var(--ink);font:13px Arial,sans-serif}
+#navEdit .navModes,#navEdit .navTools,#navEdit .navRow,#navEdit button {display:flex;align-items:center;gap:6px}
+#navEdit .navModes {margin-bottom:7px}
+#navEdit .navModes button {flex:1;min-height:32px}
+#navEdit button {justify-content:center;padding:4px 8px;min-height:25px;font:600 12px Arial,sans-serif}
+#navEdit button[aria-pressed=true] {background:linear-gradient(#5f9037,#36551d);color:white;box-shadow:inset 0 0 0 1px #e4bf70}
+.settingsFold {margin:9px 0;border:1px solid #aa8659;border-radius:7px;background:linear-gradient(#fff6d985,#dfbc7d44) 0 0/100% 36px no-repeat}
+.settingsFold > summary {cursor:pointer;user-select:none;padding:9px 11px;font:600 13px/1.35 system-ui,sans-serif}
+.settingsFold > summary:hover {background:#fff5da55}
+.settingsFold > summary:focus-visible {outline:2px solid #935c21;outline-offset:-3px}
+#navEdit .navTools {justify-content:flex-end;margin:6px}
+#navEdit .navRow {padding:3px 6px;border-bottom:1px solid #79502f44;cursor:grab}
+#navEdit .navRow:nth-child(odd) {background:#fff5da66}
+#navEdit .navRow.drop {box-shadow:inset 0 0 0 2px #935c21}
+#navEdit .navRow span {flex:1;min-width:0;overflow-wrap:anywhere}
+#navEdit .navRow.off span {opacity:.65}
+#navEdit .navRow button {width:29px;padding:2px;font-size:15px}
+#navEdit .navRow button:disabled {opacity:.4}
+#navEdit .navRow button[data-toggle] {width:36px}
+#navEdit .navRow button[data-toggle][aria-pressed=false] {background:#675747;color:white}
+#navEdit .navRow:before {content:"⠿";opacity:.55;font-size:17px}

@@ -489,5 +489,15 @@
   "mkOwn": "Mine tilbud",
   "mkTopDemand": "Størst etterspørsel",
   "mkHomeDemand": "Etterspørsel · Min tidsalder",
-  "mkNearDemand": "Etterspørsel · ±1 tidsalder"
+  "mkNearDemand": "Etterspørsel · ±1 tidsalder",
+  "navSidebar": "Sidepanel",
+  "navClassic": "Klassisk meny",
+  "navOrderTitle": "Meny · Rekkefølge og synlighet",
+  "navResetList": "Tilbakestill liste",
+  "navExpand": "Utvid menyen",
+  "navCollapse": "Slå sammen menyen",
+  "navMoveUp": "Flytt opp",
+  "navMoveDown": "Flytt ned",
+  "navHide": "Skjul",
+  "navShow": "Vis"
 }

@@ -489,5 +489,15 @@
   "mkOwn": "Moje oferty",
   "mkTopDemand": "Największy popyt",
   "mkHomeDemand": "Popyt · Moja epoka",
-  "mkNearDemand": "Popyt · ±1 epoka"
+  "mkNearDemand": "Popyt · ±1 epoka",
+  "navSidebar": "Panel boczny",
+  "navClassic": "Menu klasyczne",
+  "navOrderTitle": "Menu · Kolejność i widoczność",
+  "navResetList": "Przywróć listę",
+  "navExpand": "Rozwiń menu",
+  "navCollapse": "Zwiń menu",
+  "navMoveUp": "Przenieś w górę",
+  "navMoveDown": "Przenieś w dół",
+  "navHide": "Ukryj",
+  "navShow": "Pokaż"
 }

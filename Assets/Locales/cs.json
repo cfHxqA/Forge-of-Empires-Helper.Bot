@@ -489,5 +489,15 @@
   "mkOwn": "Moje nabídky",
   "mkTopDemand": "Nejvyšší poptávka",
   "mkHomeDemand": "Poptávka · Moje epocha",
-  "mkNearDemand": "Poptávka · ±1 epocha"
+  "mkNearDemand": "Poptávka · ±1 epocha",
+  "navSidebar": "Postranní panel",
+  "navClassic": "Klasická nabídka",
+  "navOrderTitle": "Nabídka · Pořadí a viditelnost",
+  "navResetList": "Obnovit seznam",
+  "navExpand": "Rozbalit nabídku",
+  "navCollapse": "Sbalit nabídku",
+  "navMoveUp": "Posunout nahoru",
+  "navMoveDown": "Posunout dolů",
+  "navHide": "Skrýt",
+  "navShow": "Zobrazit"
 }

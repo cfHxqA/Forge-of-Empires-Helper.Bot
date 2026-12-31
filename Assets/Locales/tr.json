@@ -489,5 +489,15 @@
   "mkOwn": "Tekliflerim",
   "mkTopDemand": "En yüksek talep",
   "mkHomeDemand": "Talep · Çağım",
-  "mkNearDemand": "Talep · ±1 çağ"
+  "mkNearDemand": "Talep · ±1 çağ",
+  "navSidebar": "Kenar çubuğu",
+  "navClassic": "Klasik menü",
+  "navOrderTitle": "Menü · Sıralama ve görünürlük",
+  "navResetList": "Listeyi sıfırla",
+  "navExpand": "Menüyü genişlet",
+  "navCollapse": "Menüyü daralt",
+  "navMoveUp": "Yukarı taşı",
+  "navMoveDown": "Aşağı taşı",
+  "navHide": "Gizle",
+  "navShow": "Göster"
 }

@@ -489,5 +489,15 @@
   "mkOwn": "Мои предложения",
   "mkTopDemand": "Наибольший спрос",
   "mkHomeDemand": "Спрос · Моя эпоха",
-  "mkNearDemand": "Спрос · ±1 эпоха"
+  "mkNearDemand": "Спрос · ±1 эпоха",
+  "navSidebar": "Боковая панель",
+  "navClassic": "Классическое меню",
+  "navOrderTitle": "Меню · Порядок и видимость",
+  "navResetList": "Сбросить список",
+  "navExpand": "Развернуть меню",
+  "navCollapse": "Свернуть меню",
+  "navMoveUp": "Переместить вверх",
+  "navMoveDown": "Переместить вниз",
+  "navHide": "Скрыть",
+  "navShow": "Показать"
 }

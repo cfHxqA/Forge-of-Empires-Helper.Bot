@@ -489,5 +489,15 @@
   "mkOwn": "Ajánlataim",
   "mkTopDemand": "Legnagyobb kereslet",
   "mkHomeDemand": "Kereslet · Saját korszak",
-  "mkNearDemand": "Kereslet · ±1 korszak"
+  "mkNearDemand": "Kereslet · ±1 korszak",
+  "navSidebar": "Oldalsáv",
+  "navClassic": "Klasszikus menü",
+  "navOrderTitle": "Menü · Sorrend és láthatóság",
+  "navResetList": "Lista alaphelyzetbe állítása",
+  "navExpand": "Menü kibontása",
+  "navCollapse": "Menü összecsukása",
+  "navMoveUp": "Mozgatás felfelé",
+  "navMoveDown": "Mozgatás lefelé",
+  "navHide": "Elrejtés",
+  "navShow": "Megjelenítés"
 }

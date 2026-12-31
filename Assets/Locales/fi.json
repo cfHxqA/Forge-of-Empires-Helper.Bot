@@ -489,5 +489,15 @@
   "mkOwn": "Omat tarjoukset",
   "mkTopDemand": "Suurin kysyntä",
   "mkHomeDemand": "Kysyntä · Oma aikakausi",
-  "mkNearDemand": "Kysyntä · ±1 aikakausi"
+  "mkNearDemand": "Kysyntä · ±1 aikakausi",
+  "navSidebar": "Sivupalkki",
+  "navClassic": "Perinteinen valikko",
+  "navOrderTitle": "Valikko · Järjestys ja näkyvyys",
+  "navResetList": "Palauta luettelo",
+  "navExpand": "Laajenna valikko",
+  "navCollapse": "Kutista valikko",
+  "navMoveUp": "Siirrä ylös",
+  "navMoveDown": "Siirrä alas",
+  "navHide": "Piilota",
+  "navShow": "Näytä"
 }

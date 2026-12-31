@@ -489,5 +489,15 @@
   "mkOwn": "Mijn aanbiedingen",
   "mkTopDemand": "Hoogste vraag",
   "mkHomeDemand": "Vraag · Mijn tijdperk",
-  "mkNearDemand": "Vraag · ±1 tijdperk"
+  "mkNearDemand": "Vraag · ±1 tijdperk",
+  "navSidebar": "Zijbalk",
+  "navClassic": "Klassiek menu",
+  "navOrderTitle": "Menu · Volgorde en zichtbaarheid",
+  "navResetList": "Lijst herstellen",
+  "navExpand": "Menu uitklappen",
+  "navCollapse": "Menu inklappen",
+  "navMoveUp": "Omhoog",
+  "navMoveDown": "Omlaag",
+  "navHide": "Verbergen",
+  "navShow": "Tonen"
 }

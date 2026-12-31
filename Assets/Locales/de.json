@@ -489,5 +489,15 @@
   "mkOwn": "Eigene Angebote",
   "mkTopDemand": "Höchste Nachfrage",
   "mkHomeDemand": "Nachfrage · Mein Zeitalter",
-  "mkNearDemand": "Nachfrage · ±1 Zeitalter"
+  "mkNearDemand": "Nachfrage · ±1 Zeitalter",
+  "navSidebar": "Seitenleiste",
+  "navClassic": "Klassisches Menü",
+  "navOrderTitle": "Menü · Reihenfolge und Sichtbarkeit",
+  "navResetList": "Liste zurücksetzen",
+  "navExpand": "Menü ausklappen",
+  "navCollapse": "Menü einklappen",
+  "navMoveUp": "Nach oben",
+  "navMoveDown": "Nach unten",
+  "navHide": "Ausblenden",
+  "navShow": "Einblenden"
 }
