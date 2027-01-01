@@ -1,4 +1,15 @@
 {
+  "4.3.0.0": {
+    "Menu and window size": [
+      "The classic menu is the default for new users. Your saved menu choice and window size are preserved.",
+      "The default width is 960 px in classic mode and 1,162 px with the sidebar. Guild Battlegrounds statistics fit in one row. Double-click the resize handle to restore the default size."
+    ],
+    "Guild Battlegrounds Operations Center": [
+      "Unlocks lists available sectors and upcoming unlocks. Combine filters in AI analysis to narrow the list.",
+      "The map preview shows which routes a capture could open or cut off.",
+      "In manual mode, start or reserve a sector directly. In auto mode, select a priority target. Click again to clear your selection."
+    ]
+  },
   "4.2.0.1": {
     "Guild Expedition in your city": [
       "Start an automatic run from your main city with Start in the helper or Shift + E. Use Stop or press the same shortcut again to end the run. Your city stays on screen.",

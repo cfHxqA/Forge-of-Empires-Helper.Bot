@@ -1,4 +1,15 @@
 {
+  "4.3.0.0": {
+    "Menü und Fenstergröße": [
+      "Das klassische Menü ist bei der ersten Nutzung voreingestellt. Deine gespeicherte Menüwahl und Fenstergröße bleiben erhalten.",
+      "Die Standardbreite beträgt 960 px im klassischen Menü und 1.162 px mit Seitenleiste. So passen die Statistikgruppen im Gildengefecht nebeneinander. Ein Doppelklick auf den Größenanfasser stellt die Standardgröße wieder her."
+    ],
+    "Lagezentrum im Gildengefecht": [
+      "Unter „Öffnungen“ siehst du spielbare und bald entsperrte Sektoren. In der KI-Analyse kannst du mehrere Filter kombinieren.",
+      "Die Kartenvorschau zeigt, welche Zugänge bei einer Eroberung hinzukommen oder verloren gehen könnten.",
+      "Im manuellen Modus kannst du Sektoren direkt starten oder vormerken. Im Autark-Modus kannst du ein Ziel priorisieren. Erneutes Anklicken hebt die Auswahl auf."
+    ]
+  },
   "4.2.0.1": {
     "Gilden-Expedition in der Stadt": [
       "Du kannst die Automatik aus deiner eigenen Stadt über Starten im Helfer oder mit Umschalt + E starten. Mit Stoppen oder demselben Tastenkürzel beendest du den Lauf. Die Stadt bleibt sichtbar.",
