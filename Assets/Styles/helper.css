@@ -2119,7 +2119,27 @@ section.sized #navShelf {flex:1 1 auto}
 #snRadar .srMeter {display:block;height:4px;margin-top:3px;border-radius:5px;background:#d3b88a;overflow:hidden}
 #snRadar .srMeter i {height:100%;display:block;background:#668b34}
 #snRadar .srMeter.enemy i {background:#b24c2b}
-.bg .helperTop.srTop {grid-template-columns:minmax(0,1fr) repeat(2,clamp(36px,5vw,44px))}
+/* Keep the Operations Center and notification toggle alongside the statistics. */
+.bg .helperTop:is(.srTop, :has(> #srEnabled)) {
+    grid-template-columns: minmax(0,1fr) repeat(2,clamp(36px,5vw,44px));
+    grid-template-areas: "stats center notifications";
+    align-items: stretch;
+}
+.bg .helperTop.srTop > #bgStats { grid-area: stats; }
+.bg .helperTop > #srEnabled { grid-area: center; }
+.bg .helperTop.srTop > #notify-battlegrounds { grid-area: notifications; }
+.bg .helperTop > :is(#srEnabled,#notify-battlegrounds) {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    align-self: stretch;
+    box-sizing: border-box;
+}
+#snRadar .srFilters button, #snRadar .srTitle, #snRadar .srTabs button {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    min-width: 0;
+}
 #srEnabled[aria-pressed=false] svg {opacity:.85}
 #snRadar .srLevel {display:inline-flex;align-items:center;gap:4px;padding:2px 6px;border-radius:8px;font:700 10.5px system-ui;white-space:nowrap;flex:none}
 #snRadar .srLevel:before {content:"";width:8px;height:8px;border-radius:50%;background:var(--lamp);box-shadow:inset 0 0 0 1px #0002}
