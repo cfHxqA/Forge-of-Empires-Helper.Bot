@@ -20,10 +20,6 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Forge-of-Empires-Helper.Bot/master/Dependencies/WatsonWebserver.dll"
   },
   {
-    "md5": "bfd833226061c824e6210b9be71276bc",
-    "url": "https://raw.githubusercontent.com/cfHxqA/Forge-of-Empires-Helper.Bot/master/Dependencies/WatsonWebserver.Core.dll"
-  },
-  {
     "md5": "9861bd2e392e9cfd3d9cd7932893b816",
     "url": "https://raw.githubusercontent.com/cfHxqA/Forge-of-Empires-Helper.Bot/master/Dependencies/PostSharp.Patterns.Aggregation.dll"
   },
