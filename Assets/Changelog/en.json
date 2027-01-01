@@ -1,4 +1,11 @@
 {
+  "4.3.0.1": {
+    "Guild Battlegrounds · Boost mode": [
+      "With “Shorten requests” enabled, the helper waits 50 ms instead of 250 ms before the first verification after defender IDs change, provided both city and PvP Arena defense assignments match the server data.",
+      "The delay stays at 250 ms if assignments differ or a second check is needed. Standard mode and Boost mode without “Shorten requests” are unchanged.",
+      "The helper still checks the army before every battle and excludes city and PvP Arena defenders from selection. The tooltip now explains this behavior."
+    ]
+  },
   "4.3.0.0": {
     "Menu and window size": [
       "The classic menu is the default for new users. Your saved menu choice and window size are preserved.",

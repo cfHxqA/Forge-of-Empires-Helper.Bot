@@ -1,4 +1,11 @@
 {
+  "4.3.0.1": {
+    "Gildengefechte · Boost-Modus": [
+      "Mit „Anfragen verkürzen“ wartet der Helfer nach einem Wechsel der Verteidiger-IDs nur 50 statt 250 ms bis zur ersten Kontrollabfrage, wenn Stadt- und PvP-Verteidigung mit den Serverdaten übereinstimmen.",
+      "Bei abweichenden Daten und vor einer zweiten Kontrollabfrage bleiben es 250 ms. Der Standardmodus und der Boost-Modus ohne „Anfragen verkürzen“ bleiben unverändert.",
+      "Der Helfer prüft die Armee weiterhin vor jedem Kampf und schließt Stadt- und PvP-Verteidiger von der Auswahl aus. Der Hilfetext beschreibt jetzt diesen Ablauf."
+    ]
+  },
   "4.3.0.0": {
     "Menü und Fenstergröße": [
       "Das klassische Menü ist bei der ersten Nutzung voreingestellt. Deine gespeicherte Menüwahl und Fenstergröße bleiben erhalten.",
