@@ -4,7 +4,7 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Forge-of-Empires-Helper.Bot/master/Dependencies/System.Linq.Async.dll"
   },
   {
-    "md5": "05e3df2a1a3954ffb12886f4c628e371",
+    "md5": "c28142fa02f7cf54ffa4831e38c61c89",
     "url": "https://raw.githubusercontent.com/cfHxqA/Forge-of-Empires-Helper.Bot/master/Dependencies/Timestamps.dll"
   },
   {
@@ -16,7 +16,7 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Forge-of-Empires-Helper.Bot/master/Dependencies/PostSharp.Patterns.Threading.dll"
   },
   {
-    "md5": "d825612d269f697ebccd10359141c263",
+    "md5": "637075fe886a11998d5f619e7d947c89",
     "url": "https://raw.githubusercontent.com/cfHxqA/Forge-of-Empires-Helper.Bot/master/Dependencies/WatsonWebserver.dll"
   },
   {
@@ -36,7 +36,7 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Forge-of-Empires-Helper.Bot/master/Dependencies/System.IO.Hashing.dll"
   },
   {
-    "md5": "271cb7a76ce785084e88d383c6c415d2",
+    "md5": "841f4bcd15a363db2bf9efa99cee5439",
     "url": "https://raw.githubusercontent.com/cfHxqA/Forge-of-Empires-Helper.Bot/master/Dependencies/IpMatcher.dll"
   },
   {
@@ -44,7 +44,7 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Forge-of-Empires-Helper.Bot/master/Dependencies/PostSharp.Patterns.Model.dll"
   },
   {
-    "md5": "f225774726b0dc0775ea2394af1adacc",
+    "md5": "68f8a1e09203694f75a17c998903d269",
     "url": "https://raw.githubusercontent.com/cfHxqA/Forge-of-Empires-Helper.Bot/master/Dependencies/WatsonWebsocket.dll"
   },
   {
@@ -64,7 +64,7 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Forge-of-Empires-Helper.Bot/master/Dependencies/System.Security.Cryptography.ProtectedData.dll"
   },
   {
-    "md5": "10a7133aafd12b16d831ea06c30c110d",
+    "md5": "e9a0104af68a6253b654fea05316de59",
     "url": "https://raw.githubusercontent.com/cfHxqA/Forge-of-Empires-Helper.Bot/master/Dependencies/RegexMatcher.dll"
   },
   {
@@ -84,7 +84,11 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Forge-of-Empires-Helper.Bot/master/Dependencies/System.Diagnostics.EventLog.dll"
   },
   {
-    "md5": "4d6237b5b2db3a28453fa27ab4eeef51",
+    "md5": "b17b47144f867339b98ba7f528c1b10c",
     "url": "https://raw.githubusercontent.com/cfHxqA/Forge-of-Empires-Helper.Bot/master/Dependencies/UrlMatcher.dll"
+  },
+  {
+    "md5": "30bdbeeccaa49c7d63abef16e0361e74",
+    "url": "https://raw.githubusercontent.com/cfHxqA/Forge-of-Empires-Helper.Bot/master/Dependencies/Caching.dll"
   }
 ]
