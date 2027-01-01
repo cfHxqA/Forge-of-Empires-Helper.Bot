@@ -133,7 +133,7 @@
   "bgBoost": "Boost modu",
   "bgBoostMin": "Minimum aktif birim",
   "bgBoostSkipPreview": "İstekleri kısalt",
-  "bgBoostSkipPreviewHelp": "Önizlemeyi atlar, orduyu yalnızca birkaç savaşta bir yeniden okur (en geç 5 savaş veya 10 saniye sonra ve yenilgi sonrası) ve harita onayını yalnızca gerektiğinde bekler. Minimum aktif birim sayısı yalnızca bu okumalarda kontrol edilir. Bu, oyunun normal istek düzeninden sapar.",
+  "bgBoostSkipPreviewHelp": "Önizlemeyi atlar ve her savaştan önce orduyu kontrol eder. Kimlik değişikliğinden sonra savunma verileri eşleşirse ilk kontrol 250 ms yerine 50 ms sonra başlar. İstekler oyunun normal düzeninden farklıdır.",
   "bgBoostHelp": "Boost gecikmeleri atlar ve minimum sağlığı yok sayar. Eşiğin altında seçili orduyu tamamlar.",
   "bgHpBoost": "Boost açıkken uygulanmaz.",
   "bgBoostRisk": "Uyarı: Daha hızlı istekler algılanma riskini önemli ölçüde artırabilir. Yaralı birimler kaybedilebilir.",
@@ -578,5 +578,11 @@
   "srEnableOperationsCenter": "Operasyon merkezini etkinleştir",
   "srFilterSectors": "Sektörleri filtrele",
   "srMapPreviewNotAvailableYet": "Harita önizlemesi henüz kullanılamıyor",
-  "srSomeSectorsUnavailable": "Bazı sektör alanları eksik"
+  "srSomeSectorsUnavailable": "Bazı sektör alanları eksik",
+  "bgRotation": "Sektör rotasyonu",
+  "bgRotationOn": "Açık",
+  "bgRotationOff": "Kapalı",
+  "bgCityDefense": "Şehir savunması",
+  "bgArenaDefense": "PvP Arenası",
+  "bgDefenseUnconfirmed": "Diziliş doğrulanmadı"
 }

@@ -133,7 +133,7 @@
   "bgBoost": "Boost-läge",
   "bgBoostMin": "Minsta antal aktiva enheter",
   "bgBoostSkipPreview": "Förkorta förfrågningar",
-  "bgBoostSkipPreviewHelp": "Hoppar över förhandsvisning, läser bara om armén var några strider (senast efter 5 strider eller 10 sekunder samt efter förlust) och väntar bara på kartbekräftelse vid behov. Minsta antal aktiva enheter kontrolleras endast vid dessa omläsningar. Detta avviker från spelets normala förfrågningsmönster.",
+  "bgBoostSkipPreviewHelp": "Hoppar över förhandsvisningen och kontrollerar armén före varje strid. Efter ett ID-byte börjar den första kontrollen efter 50 i stället för 250 ms om försvarsuppgifterna stämmer överens. Förfrågningarna avviker från spelets vanliga mönster.",
   "bgBoostHelp": "Boost hoppar över pauser och ignorerar minsta hälsa. Fyller på vald armé under gränsen.",
   "bgHpBoost": "Gäller inte när boost är på.",
   "bgBoostRisk": "Varning: snabbare förfrågningar kan öka risken för upptäckt avsevärt. Skadade enheter kan gå förlorade.",
@@ -578,5 +578,11 @@
   "srEnableOperationsCenter": "Aktivera ledningscentralen",
   "srFilterSectors": "Filtrera sektorer",
   "srMapPreviewNotAvailableYet": "Kartförhandsvisningen är ännu inte tillgänglig",
-  "srSomeSectorsUnavailable": "Vissa sektorområden saknas"
+  "srSomeSectorsUnavailable": "Vissa sektorområden saknas",
+  "bgRotation": "Sektorrotation",
+  "bgRotationOn": "På",
+  "bgRotationOff": "Av",
+  "bgCityDefense": "Stadsförsvar",
+  "bgArenaDefense": "PvP-arena",
+  "bgDefenseUnconfirmed": "Uppställningen har inte bekräftats"
 }

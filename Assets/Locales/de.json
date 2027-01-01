@@ -133,7 +133,7 @@
   "bgBoost": "Boost-Modus",
   "bgBoostMin": "Mindestzahl aktiver Einheiten",
   "bgBoostSkipPreview": "Anfragen verkürzen",
-  "bgBoostSkipPreviewHelp": "Lässt die Vorschau weg, liest die Armee nur alle paar Kämpfe neu (spätestens nach 5 Kämpfen oder 10 Sekunden sowie nach einer Niederlage) und wartet nur bei Bedarf auf die Kartenbestätigung. Die Mindestzahl aktiver Einheiten wird nur bei diesem Neulesen geprüft. Das weicht vom normalen Anfragemuster des Spiels ab.",
+  "bgBoostSkipPreviewHelp": "Überspringt die Vorschau und prüft die Armee vor jedem Kampf. Nach einem ID-Wechsel beginnt die erste Kontrollabfrage bei übereinstimmenden Verteidigungsdaten nach 50 statt 250 ms. Das Anfragemuster weicht vom Spiel ab.",
   "bgBoostHelp": "Der Boost überspringt Pausen und ignoriert die Mindestlebenspunkte. Unterhalb der Grenze füllt er die Armee auf.",
   "bgHpBoost": "Gilt nicht, solange der Boost aktiv ist.",
   "bgBoostRisk": "Achtung! Schnellere Anfragen können das Erkennungsrisiko deutlich erhöhen. Angeschlagene Einheiten können verloren gehen.",
@@ -578,5 +578,11 @@
   "srEnableOperationsCenter": "Lagezentrum aktivieren",
   "srFilterSectors": "Sektoren filtern",
   "srMapPreviewNotAvailableYet": "Kartenvorschau noch nicht verfügbar",
-  "srSomeSectorsUnavailable": "Einzelne Sektorflächen fehlen"
+  "srSomeSectorsUnavailable": "Einzelne Sektorflächen fehlen",
+  "bgRotation": "Sektorrotation",
+  "bgRotationOn": "Ein",
+  "bgRotationOff": "Aus",
+  "bgCityDefense": "Stadtverteidigung",
+  "bgArenaDefense": "PvP-Arena",
+  "bgDefenseUnconfirmed": "Aufstellung nicht bestätigt"
 }

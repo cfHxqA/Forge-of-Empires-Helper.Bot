@@ -133,7 +133,7 @@
   "bgBoost": "Boost mode",
   "bgBoostMin": "Minimum active units",
   "bgBoostSkipPreview": "Shorten requests",
-  "bgBoostSkipPreviewHelp": "Skips the preview, re-reads the army only every few battles (after 5 battles or 10 seconds at the latest, and after a defeat) and waits for the map confirmation only when needed. The minimum of active units is checked only at those re-reads. This deviates from the game's normal request pattern.",
+  "bgBoostSkipPreviewHelp": "Skips the preview and checks the army before every battle. After an ID change, the first verification starts after 50 ms instead of 250 ms if defense assignments match. This differs from the game's usual request pattern.",
   "bgBoostHelp": "Boost skips delays and ignores minimum health. It replenishes the selected army below the threshold.",
   "bgHpBoost": "Not applied while boost is on.",
   "bgBoostRisk": "Warning: Faster requests can significantly increase the risk of detection. Wounded units may be lost.",
@@ -578,5 +578,11 @@
   "srEnableOperationsCenter": "Enable Operations Center",
   "srFilterSectors": "Filter sectors",
   "srMapPreviewNotAvailableYet": "Map preview not available yet",
-  "srSomeSectorsUnavailable": "Some sectors unavailable"
+  "srSomeSectorsUnavailable": "Some sectors unavailable",
+  "bgRotation": "Sector rotation",
+  "bgRotationOn": "On",
+  "bgRotationOff": "Off",
+  "bgCityDefense": "City defense",
+  "bgArenaDefense": "PvP Arena",
+  "bgDefenseUnconfirmed": "Formation not confirmed"
 }

@@ -133,7 +133,7 @@
   "bgBoost": "Režim Boost",
   "bgBoostMin": "Minimálny počet aktívnych jednotiek",
   "bgBoostSkipPreview": "Skrátiť požiadavky",
-  "bgBoostSkipPreviewHelp": "Preskakuje náhľad, znova načítava armádu len každých pár bitiek (najneskôr po 5 bitkách alebo 10 sekundách a po porážke) a čaká na potvrdenie mapy len v prípade potreby. Minimum aktívnych jednotiek sa kontroluje len pri týchto načítaniach. Odchyľuje sa to od bežného vzorca požiadaviek hry.",
+  "bgBoostSkipPreviewHelp": "Preskočí náhľad a pred každou bitkou skontroluje armádu. Po zmene ID sa pri zhode údajov o obrane prvá kontrola začne po 50 namiesto 250 ms. Požiadavky sa líšia od bežných požiadaviek hry.",
   "bgBoostHelp": "Boost preskakuje pauzy a ignoruje minimálne zdravie. Dopĺňa vybranú armádu pod prahom.",
   "bgHpBoost": "Neplatí, kým je boost zapnutý.",
   "bgBoostRisk": "Upozornenie: rýchlejšie požiadavky môžu výrazne zvýšiť riziko odhalenia. Zranené jednotky sa môžu stratiť.",
@@ -578,5 +578,11 @@
   "srEnableOperationsCenter": "Zapnúť operačné centrum",
   "srFilterSectors": "Filtrovať sektory",
   "srMapPreviewNotAvailableYet": "Náhľad mapy zatiaľ nie je dostupný",
-  "srSomeSectorsUnavailable": "Chýbajú plochy niektorých sektorov"
+  "srSomeSectorsUnavailable": "Chýbajú plochy niektorých sektorov",
+  "bgRotation": "Striedanie sektorov",
+  "bgRotationOn": "Zapnuté",
+  "bgRotationOff": "Vypnuté",
+  "bgCityDefense": "Obrana mesta",
+  "bgArenaDefense": "PvP aréna",
+  "bgDefenseUnconfirmed": "Zostava nepotvrdená"
 }

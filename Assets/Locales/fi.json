@@ -133,7 +133,7 @@
   "bgBoost": "Boost-tila",
   "bgBoostMin": "Aktiivisten yksiköiden vähimmäismäärä",
   "bgBoostSkipPreview": "Lyhennä pyyntöjä",
-  "bgBoostSkipPreviewHelp": "Ohittaa esikatselun, lukee armeijan uudelleen vain muutaman taistelun välein (viimeistään 5 taistelun tai 10 sekunnin kuluttua sekä tappion jälkeen) ja odottaa karttavahvistusta vain tarvittaessa. Aktiivisten yksiköiden vähimmäismäärä tarkistetaan vain näissä luvuissa. Tämä poikkeaa pelin normaalista pyyntömallista.",
+  "bgBoostSkipPreviewHelp": "Ohittaa esikatselun ja tarkistaa armeijan ennen jokaista taistelua. Tunnusten vaihtuessa ensimmäinen tarkistus alkaa 50 ms:n kuluttua 250 ms:n sijaan, jos puolustustiedot täsmäävät. Pyynnöt poikkeavat pelin normaalista käytännöstä.",
   "bgBoostHelp": "Boost ohittaa tauot ja jättää vähimmäisterveyden huomiotta. Täydentää valitun armeijan rajan alapuolella.",
   "bgHpBoost": "Ei käytössä, kun boost on päällä.",
   "bgBoostRisk": "Varoitus: nopeammat pyynnöt voivat lisätä havaitsemisriskiä merkittävästi. Haavoittuneita yksiköitä voidaan menettää.",
@@ -578,5 +578,11 @@
   "srEnableOperationsCenter": "Ota tilannekeskus käyttöön",
   "srFilterSectors": "Suodata sektoreita",
   "srMapPreviewNotAvailableYet": "Kartan esikatselu ei ole vielä käytettävissä",
-  "srSomeSectorsUnavailable": "Joidenkin sektorien alueet puuttuvat"
+  "srSomeSectorsUnavailable": "Joidenkin sektorien alueet puuttuvat",
+  "bgRotation": "Sektorien vuorottelu",
+  "bgRotationOn": "Käytössä",
+  "bgRotationOff": "Pois käytöstä",
+  "bgCityDefense": "Kaupungin puolustus",
+  "bgArenaDefense": "PvP-areena",
+  "bgDefenseUnconfirmed": "Kokoonpanoa ei vahvistettu"
 }

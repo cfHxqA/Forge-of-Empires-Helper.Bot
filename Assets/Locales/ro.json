@@ -133,7 +133,7 @@
   "bgBoost": "Mod Boost",
   "bgBoostMin": "Număr minim de unități active",
   "bgBoostSkipPreview": "Scurtează cererile",
-  "bgBoostSkipPreviewHelp": "Omite previzualizarea, recitește armata doar la câteva lupte (cel târziu după 5 lupte sau 10 secunde și după o înfrângere) și așteaptă confirmarea hărții doar când este necesar. Minimul de unități active este verificat doar la acele citiri. Aceasta diferă de tiparul normal al cererilor jocului.",
+  "bgBoostSkipPreviewHelp": "Omite previzualizarea și verifică armata înainte de fiecare luptă. După schimbarea ID-urilor, dacă datele apărării coincid, prima verificare începe după 50 ms în loc de 250 ms. Cererile diferă de cele obișnuite ale jocului.",
   "bgBoostHelp": "Boost omite pauzele și ignoră sănătatea minimă. Completează armata selectată sub prag.",
   "bgHpBoost": "Nu se aplică cât timp boostul este activ.",
   "bgBoostRisk": "Atenție: cererile mai rapide pot crește semnificativ riscul de detectare. Unitățile rănite se pot pierde.",
@@ -578,5 +578,11 @@
   "srEnableOperationsCenter": "Activează centrul de operațiuni",
   "srFilterSectors": "Filtrează sectoarele",
   "srMapPreviewNotAvailableYet": "Previzualizarea hărții nu este încă disponibilă",
-  "srSomeSectorsUnavailable": "Lipsesc zonele unor sectoare"
+  "srSomeSectorsUnavailable": "Lipsesc zonele unor sectoare",
+  "bgRotation": "Rotația sectoarelor",
+  "bgRotationOn": "Activată",
+  "bgRotationOff": "Dezactivată",
+  "bgCityDefense": "Apărarea orașului",
+  "bgArenaDefense": "Arena PvP",
+  "bgDefenseUnconfirmed": "Formație neconfirmată"
 }

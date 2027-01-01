@@ -133,7 +133,7 @@
   "bgBoost": "Boost mód",
   "bgBoostMin": "Minimum aktív egység",
   "bgBoostSkipPreview": "Kérések rövidítése",
-  "bgBoostSkipPreviewHelp": "Kihagyja az előnézetet, csak néhány csatánként olvassa újra a sereget (legkésőbb 5 csata vagy 10 másodperc után, illetve vereség után), és csak szükség esetén vár a térkép megerősítésére. Az aktív egységek minimumát csak ezeknél az olvasásoknál ellenőrzi. Ez eltér a játék normál kérésmintájától.",
+  "bgBoostSkipPreviewHelp": "Kihagyja az előnézetet, és minden csata előtt ellenőrzi a sereget. Azonosítóváltás után egyező védelmi adatok esetén az első ellenőrzés 250 helyett 50 ms múlva indul. A kérések eltérnek a játék szokásos kéréseitől.",
   "bgBoostHelp": "A Boost kihagyja a szüneteket és figyelmen kívül hagyja a minimális életerőt. A küszöb alatt feltölti a kiválasztott sereget.",
   "bgHpBoost": "Bekapcsolt boost mellett nem érvényes.",
   "bgBoostRisk": "Figyelem: a gyorsabb kérések jelentősen növelhetik a felismerés kockázatát. A sérült egységek elveszhetnek.",
@@ -578,5 +578,11 @@
   "srEnableOperationsCenter": "Műveleti központ bekapcsolása",
   "srFilterSectors": "Szektorok szűrése",
   "srMapPreviewNotAvailableYet": "A térkép előnézete még nem érhető el",
-  "srSomeSectorsUnavailable": "Egyes szektorok területe hiányzik"
+  "srSomeSectorsUnavailable": "Egyes szektorok területe hiányzik",
+  "bgRotation": "Szektorváltás",
+  "bgRotationOn": "Be",
+  "bgRotationOff": "Ki",
+  "bgCityDefense": "Városvédelem",
+  "bgArenaDefense": "PvP-aréna",
+  "bgDefenseUnconfirmed": "A felállás nincs megerősítve"
 }

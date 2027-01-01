@@ -133,7 +133,7 @@
   "bgBoost": "Modo Boost",
   "bgBoostMin": "Mínimo de unidades activas",
   "bgBoostSkipPreview": "Acortar solicitudes",
-  "bgBoostSkipPreviewHelp": "Omite la vista previa, vuelve a leer el ejército solo cada pocas batallas (como máximo tras 5 batallas o 10 segundos y tras una derrota) y espera la confirmación del mapa solo cuando es necesario. El mínimo de unidades activas se comprueba solo en esas lecturas. Esto se desvía del patrón normal de solicitudes del juego.",
+  "bgBoostSkipPreviewHelp": "Omite la vista previa y comprueba el ejército antes de cada batalla. Tras un cambio de ID, si los datos de defensa coinciden, la primera comprobación comienza a los 50 ms en lugar de 250 ms. Las solicitudes difieren de las habituales del juego.",
   "bgBoostHelp": "Boost omite las pausas e ignora la salud mínima. Repone el ejército seleccionado por debajo del umbral.",
   "bgHpBoost": "No se aplica mientras el boost está activo.",
   "bgBoostRisk": "Advertencia: las solicitudes más rápidas pueden aumentar notablemente el riesgo de detección. Las unidades heridas pueden perderse.",
@@ -578,5 +578,11 @@
   "srEnableOperationsCenter": "Activar el centro de operaciones",
   "srFilterSectors": "Filtrar sectores",
   "srMapPreviewNotAvailableYet": "Vista previa del mapa aún no disponible",
-  "srSomeSectorsUnavailable": "Faltan áreas de algunos sectores"
+  "srSomeSectorsUnavailable": "Faltan áreas de algunos sectores",
+  "bgRotation": "Rotación de sectores",
+  "bgRotationOn": "Activada",
+  "bgRotationOff": "Desactivada",
+  "bgCityDefense": "Defensa de la ciudad",
+  "bgArenaDefense": "Arena PvP",
+  "bgDefenseUnconfirmed": "Formación sin confirmar"
 }

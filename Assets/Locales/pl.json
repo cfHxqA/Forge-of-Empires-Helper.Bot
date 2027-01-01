@@ -133,7 +133,7 @@
   "bgBoost": "Tryb Boost",
   "bgBoostMin": "Minimalna liczba aktywnych jednostek",
   "bgBoostSkipPreview": "Skróć żądania",
-  "bgBoostSkipPreviewHelp": "Pomija podgląd, ponownie odczytuje armię tylko co kilka walk (najpóźniej po 5 walkach lub 10 sekundach oraz po porażce) i czeka na potwierdzenie mapy tylko w razie potrzeby. Minimalna liczba aktywnych jednostek jest sprawdzana tylko przy tych odczytach. Odbiega to od normalnego schematu żądań gry.",
+  "bgBoostSkipPreviewHelp": "Pomija podgląd i sprawdza armię przed każdą bitwą. Po zmianie ID przy zgodnych danych obrony pierwsza kontrola rozpoczyna się po 50 zamiast 250 ms. Zapytania różnią się od typowych zapytań gry.",
   "bgBoostHelp": "Boost pomija opóźnienia i ignoruje minimalne zdrowie. Uzupełnia wybraną armię poniżej progu.",
   "bgHpBoost": "Nie działa, gdy boost jest włączony.",
   "bgBoostRisk": "Uwaga: szybsze żądania mogą znacznie zwiększyć ryzyko wykrycia. Ranne jednostki mogą zostać utracone.",
@@ -578,5 +578,11 @@
   "srEnableOperationsCenter": "Włącz centrum operacyjne",
   "srFilterSectors": "Filtruj sektory",
   "srMapPreviewNotAvailableYet": "Podgląd mapy nie jest jeszcze dostępny",
-  "srSomeSectorsUnavailable": "Brakuje obszarów niektórych sektorów"
+  "srSomeSectorsUnavailable": "Brakuje obszarów niektórych sektorów",
+  "bgRotation": "Rotacja sektorów",
+  "bgRotationOn": "Włączona",
+  "bgRotationOff": "Wyłączona",
+  "bgCityDefense": "Obrona miasta",
+  "bgArenaDefense": "Arena PvP",
+  "bgDefenseUnconfirmed": "Skład niepotwierdzony"
 }

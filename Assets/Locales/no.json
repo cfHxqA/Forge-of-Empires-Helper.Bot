@@ -133,7 +133,7 @@
   "bgBoost": "Boost-modus",
   "bgBoostMin": "Minimum antall aktive enheter",
   "bgBoostSkipPreview": "Forkort forespørsler",
-  "bgBoostSkipPreviewHelp": "Hopper over forhåndsvisning, leser bare hæren på nytt hvert par kamper (senest etter 5 kamper eller 10 sekunder samt etter tap) og venter kun på kartbekreftelse ved behov. Minimum aktive enheter sjekkes bare ved disse lesingene. Dette avviker fra spillets normale forespørselsmønster.",
+  "bgBoostSkipPreviewHelp": "Hopper over forhåndsvisningen og sjekker hæren før hver kamp. Etter en ID-endring starter første kontroll etter 50 i stedet for 250 ms hvis forsvarsdataene stemmer overens. Forespørslene avviker fra spillets vanlige mønster.",
   "bgBoostHelp": "Boost hopper over pauser og ignorerer minimumshelse. Fyller på valgt hær under grensen.",
   "bgHpBoost": "Gjelder ikke mens boost er på.",
   "bgBoostRisk": "Advarsel: raskere forespørsler kan øke risikoen for oppdagelse betydelig. Skadde enheter kan gå tapt.",
@@ -578,5 +578,11 @@
   "srEnableOperationsCenter": "Aktiver operasjonssenteret",
   "srFilterSectors": "Filtrer sektorer",
   "srMapPreviewNotAvailableYet": "Forhåndsvisning av kartet er ikke tilgjengelig ennå",
-  "srSomeSectorsUnavailable": "Enkelte sektorområder mangler"
+  "srSomeSectorsUnavailable": "Enkelte sektorområder mangler",
+  "bgRotation": "Sektorrotasjon",
+  "bgRotationOn": "På",
+  "bgRotationOff": "Av",
+  "bgCityDefense": "Byforsvar",
+  "bgArenaDefense": "PvP-arena",
+  "bgDefenseUnconfirmed": "Oppstilling ikke bekreftet"
 }

@@ -133,7 +133,7 @@
   "bgBoost": "Mode Boost",
   "bgBoostMin": "Nombre minimal d'unités actives",
   "bgBoostSkipPreview": "Raccourcir les requêtes",
-  "bgBoostSkipPreviewHelp": "Ignore l'aperçu, relit l'armée uniquement tous les quelques combats (au plus tard après 5 combats ou 10 secondes, et après une défaite) et n'attend la confirmation de la carte qu'en cas de besoin. Le minimum d'unités actives n'est vérifié qu'à ces relectures. Cela s'écarte du schéma habituel de requêtes du jeu.",
+  "bgBoostSkipPreviewHelp": "Ignore l’aperçu et vérifie l’armée avant chaque bataille. Après un changement d’identifiant, si les données de défense concordent, le premier contrôle commence après 50 ms au lieu de 250 ms. Les requêtes diffèrent de celles du jeu.",
   "bgBoostHelp": "Le Boost ignore les pauses et la santé minimale. Il complète l'armée sélectionnée sous le seuil.",
   "bgHpBoost": "Non appliqué tant que le boost est actif.",
   "bgBoostRisk": "Attention : des requêtes plus rapides peuvent augmenter fortement le risque de détection. Des unités blessées peuvent être perdues.",
@@ -578,5 +578,11 @@
   "srEnableOperationsCenter": "Activer le centre des opérations",
   "srFilterSectors": "Filtrer les secteurs",
   "srMapPreviewNotAvailableYet": "Aperçu de la carte indisponible pour le moment",
-  "srSomeSectorsUnavailable": "Certaines zones de secteur manquent"
+  "srSomeSectorsUnavailable": "Certaines zones de secteur manquent",
+  "bgRotation": "Rotation des secteurs",
+  "bgRotationOn": "Activée",
+  "bgRotationOff": "Désactivée",
+  "bgCityDefense": "Défense de la ville",
+  "bgArenaDefense": "Arène JcJ",
+  "bgDefenseUnconfirmed": "Composition non confirmée"
 }

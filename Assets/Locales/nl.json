@@ -133,7 +133,7 @@
   "bgBoost": "Boost-modus",
   "bgBoostMin": "Minimum aantal actieve eenheden",
   "bgBoostSkipPreview": "Aanvragen inkorten",
-  "bgBoostSkipPreviewHelp": "Slaat het voorbeeld over, leest het leger slechts om de paar gevechten opnieuw (uiterlijk na 5 gevechten of 10 seconden en na een nederlaag) en wacht alleen indien nodig op kaartbevestiging. Het minimum aantal actieve eenheden wordt alleen bij die metingen gecontroleerd. Dit wijkt af van het normale aanvraagpatroon van het spel.",
+  "bgBoostSkipPreviewHelp": "Slaat het voorbeeld over en controleert het leger voor elk gevecht. Na een ID-wijziging begint de eerste controle na 50 in plaats van 250 ms als de verdedigingsgegevens overeenkomen. De verzoeken wijken af van het normale spelpatroon.",
   "bgBoostHelp": "Boost slaat pauzes over en negeert minimale gezondheid. Vult het gekozen leger aan onder de drempel.",
   "bgHpBoost": "Niet van toepassing zolang boost aan staat.",
   "bgBoostRisk": "Waarschuwing: snellere aanvragen kunnen het detectierisico aanzienlijk verhogen. Gewonde eenheden kunnen verloren gaan.",
@@ -578,5 +578,11 @@
   "srEnableOperationsCenter": "Operatiecentrum inschakelen",
   "srFilterSectors": "Sectoren filteren",
   "srMapPreviewNotAvailableYet": "Kaartvoorbeeld nog niet beschikbaar",
-  "srSomeSectorsUnavailable": "Sommige sectorvlakken ontbreken"
+  "srSomeSectorsUnavailable": "Sommige sectorvlakken ontbreken",
+  "bgRotation": "Sectorrotatie",
+  "bgRotationOn": "Aan",
+  "bgRotationOff": "Uit",
+  "bgCityDefense": "Stadsverdediging",
+  "bgArenaDefense": "PvP-arena",
+  "bgDefenseUnconfirmed": "Opstelling niet bevestigd"
 }
