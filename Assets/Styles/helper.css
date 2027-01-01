@@ -2156,3 +2156,11 @@ section.sized #navShelf {flex:1 1 auto}
 #snRadar .autoTip {white-space:pre-line;overflow-wrap:anywhere;max-width:min(310px,95%,95vw)}
 #snRadar .srItem[data-risk] .srLine {flex-wrap:wrap;gap:4px 6px}
 #snRadar .srItem[data-risk] .srOwner {flex:1;min-width:42px}
+
+/* Auto-Snipe: equal-width level and contribution tiles */
+#snProfile { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 750px) { #snProfile { grid-template-columns: minmax(0, 1fr); } }
+#snProfile > .snBonusTile { min-width: 0; }
+#snProfile .snBonusTile > .bPair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#snProfile .snBonusTile .bPair > span { display: flex; flex-direction: column; min-width: 0; padding: 0 4px; }
+#snProfile .snBonusTile b { margin-top: auto; padding-top: 3px; }
