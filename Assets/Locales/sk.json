@@ -598,6 +598,6 @@
   "ovWaiting": "Čakajúce",
   "ovEstimate": "Odhad bodov výskumu",
   "ovLater": "Ďalšie stretnutia",
-  "ovFallback": "WebGL 2 nie je k dispozícii.",
-  "menuWebGL": "Zapnúť WebGL pre celú ponuku pomocníka"
+  "ovFallback": "Canvas 2D nie je k dispozícii.",
+  "menuCanvas": "Zapnúť Canvas 2D pre celú ponuku pomocníka"
 }

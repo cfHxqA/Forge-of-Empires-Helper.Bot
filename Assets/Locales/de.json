@@ -598,6 +598,6 @@
   "ovWaiting": "Wartend",
   "ovEstimate": "Geschätzte FP",
   "ovLater": "Weitere Begegnungen",
-  "ovFallback": "WebGL 2 ist nicht verfügbar.",
-  "menuWebGL": "WebGL für das gesamte Helfer-Menü aktivieren"
+  "ovFallback": "Canvas 2D ist nicht verfügbar.",
+  "menuCanvas": "Canvas 2D für das gesamte Helfer-Menü aktivieren"
 }

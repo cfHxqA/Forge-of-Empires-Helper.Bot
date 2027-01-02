@@ -598,6 +598,6 @@
   "ovWaiting": "Várakozik",
   "ovEstimate": "Becsült FP",
   "ovLater": "További találkozások",
-  "ovFallback": "A WebGL 2 nem érhető el.",
-  "menuWebGL": "WebGL engedélyezése a segéd teljes menüjében"
+  "ovFallback": "A Canvas 2D nem érhető el.",
+  "menuCanvas": "Canvas 2D engedélyezése a segéd teljes menüjében"
 }

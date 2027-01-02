@@ -598,6 +598,6 @@
   "ovWaiting": "Odottaa",
   "ovEstimate": "Arvioidut FP",
   "ovLater": "Seuraavat kohtaamiset",
-  "ovFallback": "WebGL 2 ei ole käytettävissä.",
-  "menuWebGL": "Käytä WebGL:ää avustajan koko valikossa"
+  "ovFallback": "Canvas 2D ei ole käytettävissä.",
+  "menuCanvas": "Käytä Canvas 2D:tä avustajan koko valikossa"
 }

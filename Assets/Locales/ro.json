@@ -598,6 +598,6 @@
   "ovWaiting": "În așteptare",
   "ovEstimate": "PF estimate",
   "ovLater": "Întâlniri următoare",
-  "ovFallback": "WebGL 2 nu este disponibil.",
-  "menuWebGL": "Activează WebGL pentru întregul meniu al asistentului"
+  "ovFallback": "Canvas 2D nu este disponibil.",
+  "menuCanvas": "Activează Canvas 2D pentru întregul meniu al asistentului"
 }

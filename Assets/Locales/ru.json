@@ -598,6 +598,6 @@
   "ovWaiting": "В ожидании",
   "ovEstimate": "Ожидаемые СО",
   "ovLater": "Следующие встречи",
-  "ovFallback": "WebGL 2 недоступен.",
-  "menuWebGL": "Включить WebGL для всего меню помощника"
+  "ovFallback": "Canvas 2D недоступен.",
+  "menuCanvas": "Включить Canvas 2D для всего меню помощника"
 }

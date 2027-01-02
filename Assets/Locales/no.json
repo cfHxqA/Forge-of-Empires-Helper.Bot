@@ -598,6 +598,6 @@
   "ovWaiting": "Venter",
   "ovEstimate": "Anslåtte FP",
   "ovLater": "Neste møter",
-  "ovFallback": "WebGL 2 er ikke tilgjengelig.",
-  "menuWebGL": "Aktiver WebGL for hele hjelpermenyen"
+  "ovFallback": "Canvas 2D er ikke tilgjengelig.",
+  "menuCanvas": "Aktiver Canvas 2D for hele hjelpermenyen"
 }

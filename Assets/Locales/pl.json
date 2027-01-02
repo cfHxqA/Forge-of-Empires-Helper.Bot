@@ -598,6 +598,6 @@
   "ovWaiting": "Oczekujące",
   "ovEstimate": "Szacowane PR",
   "ovLater": "Kolejne spotkania",
-  "ovFallback": "WebGL 2 jest niedostępny.",
-  "menuWebGL": "Włącz WebGL w całym menu pomocnika"
+  "ovFallback": "Canvas 2D jest niedostępny.",
+  "menuCanvas": "Włącz Canvas 2D w całym menu pomocnika"
 }

@@ -598,6 +598,6 @@
   "ovWaiting": "Bekleyen",
   "ovEstimate": "Tahmini FP",
   "ovLater": "Sonraki karşılaşmalar",
-  "ovFallback": "WebGL 2 kullanılamıyor.",
-  "menuWebGL": "Tüm yardımcı menüsü için WebGL'yi etkinleştir"
+  "ovFallback": "Canvas 2D kullanılamıyor.",
+  "menuCanvas": "Tüm yardımcı menüsü için Canvas 2D'yi etkinleştir"
 }
