@@ -597,5 +597,7 @@
   "ovPacks": "FP-csomagok",
   "ovWaiting": "Várakozik",
   "ovEstimate": "Becsült FP",
-  "ovLater": "További találkozások"
+  "ovLater": "További találkozások",
+  "ovWebGL": "WebGL engedélyezése az áttekintésben",
+  "ovFallback": "A WebGL 2 nem érhető el. Az áttekintés SVG-t használ."
 }

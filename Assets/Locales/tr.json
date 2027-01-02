@@ -597,5 +597,7 @@
   "ovPacks": "FP paketleri",
   "ovWaiting": "Bekleyen",
   "ovEstimate": "Tahmini FP",
-  "ovLater": "Sonraki karşılaşmalar"
+  "ovLater": "Sonraki karşılaşmalar",
+  "ovWebGL": "Genel bakışta WebGL'yi etkinleştir",
+  "ovFallback": "WebGL 2 kullanılamıyor. Genel bakış SVG kullanıyor."
 }

@@ -597,5 +597,7 @@
   "ovPacks": "FP-Pakete",
   "ovWaiting": "Wartend",
   "ovEstimate": "Geschätzte FP",
-  "ovLater": "Weitere Begegnungen"
+  "ovLater": "Weitere Begegnungen",
+  "ovWebGL": "WebGL für die Übersicht aktivieren",
+  "ovFallback": "WebGL 2 ist nicht verfügbar. Die Übersicht verwendet SVG."
 }

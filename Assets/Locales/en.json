@@ -597,5 +597,7 @@
   "ovPacks": "FP packages",
   "ovWaiting": "Waiting",
   "ovEstimate": "Estimated FP",
-  "ovLater": "Later encounters"
+  "ovLater": "Later encounters",
+  "ovWebGL": "Enable WebGL for the overview",
+  "ovFallback": "WebGL 2 is unavailable. The overview uses SVG."
 }

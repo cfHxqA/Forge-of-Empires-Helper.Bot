@@ -597,5 +597,7 @@
   "ovPacks": "FP-paketit",
   "ovWaiting": "Odottaa",
   "ovEstimate": "Arvioidut FP",
-  "ovLater": "Seuraavat kohtaamiset"
+  "ovLater": "Seuraavat kohtaamiset",
+  "ovWebGL": "Käytä WebGL:ää yleisnäkymässä",
+  "ovFallback": "WebGL 2 ei ole käytettävissä. Yleisnäkymä käyttää SVG:tä."
 }

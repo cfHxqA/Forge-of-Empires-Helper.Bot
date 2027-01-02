@@ -597,5 +597,7 @@
   "ovPacks": "Paquetes de PF",
   "ovWaiting": "En espera",
   "ovEstimate": "PF estimados",
-  "ovLater": "Encuentros posteriores"
+  "ovLater": "Encuentros posteriores",
+  "ovWebGL": "Activar WebGL en el resumen",
+  "ovFallback": "WebGL 2 no está disponible. El resumen usa SVG."
 }

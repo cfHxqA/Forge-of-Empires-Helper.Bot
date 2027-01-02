@@ -597,5 +597,7 @@
   "ovPacks": "Pachete PF",
   "ovWaiting": "În așteptare",
   "ovEstimate": "PF estimate",
-  "ovLater": "Întâlniri următoare"
+  "ovLater": "Întâlniri următoare",
+  "ovWebGL": "Activează WebGL în prezentarea generală",
+  "ovFallback": "WebGL 2 nu este disponibil. Prezentarea generală folosește SVG."
 }

@@ -597,5 +597,7 @@
   "ovPacks": "Pacchetti di PF",
   "ovWaiting": "In attesa",
   "ovEstimate": "PF stimati",
-  "ovLater": "Incontri successivi"
+  "ovLater": "Incontri successivi",
+  "ovWebGL": "Attiva WebGL nella panoramica",
+  "ovFallback": "WebGL 2 non è disponibile. La panoramica usa SVG."
 }

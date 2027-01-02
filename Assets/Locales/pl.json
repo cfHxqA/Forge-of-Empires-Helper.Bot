@@ -597,5 +597,7 @@
   "ovPacks": "Pakiety PR",
   "ovWaiting": "Oczekujące",
   "ovEstimate": "Szacowane PR",
-  "ovLater": "Kolejne spotkania"
+  "ovLater": "Kolejne spotkania",
+  "ovWebGL": "Włącz WebGL w przeglądzie",
+  "ovFallback": "WebGL 2 jest niedostępny. Przegląd używa SVG."
 }

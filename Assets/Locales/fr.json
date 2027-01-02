@@ -597,5 +597,7 @@
   "ovPacks": "Packs de PF",
   "ovWaiting": "En attente",
   "ovEstimate": "PF estimés",
-  "ovLater": "Rencontres suivantes"
+  "ovLater": "Rencontres suivantes",
+  "ovWebGL": "Activer WebGL dans la vue d’ensemble",
+  "ovFallback": "WebGL 2 est indisponible. La vue d’ensemble utilise SVG."
 }

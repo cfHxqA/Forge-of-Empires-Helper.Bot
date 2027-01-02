@@ -597,5 +597,7 @@
   "ovPacks": "FP-paket",
   "ovWaiting": "Väntar",
   "ovEstimate": "Beräknade FP",
-  "ovLater": "Följande möten"
+  "ovLater": "Följande möten",
+  "ovWebGL": "Aktivera WebGL i översikten",
+  "ovFallback": "WebGL 2 är inte tillgängligt. Översikten använder SVG."
 }

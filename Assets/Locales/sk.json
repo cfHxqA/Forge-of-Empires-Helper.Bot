@@ -597,5 +597,7 @@
   "ovPacks": "Balíčky bodov výskumu",
   "ovWaiting": "Čakajúce",
   "ovEstimate": "Odhad bodov výskumu",
-  "ovLater": "Ďalšie stretnutia"
+  "ovLater": "Ďalšie stretnutia",
+  "ovWebGL": "Zapnúť WebGL v prehľade",
+  "ovFallback": "WebGL 2 nie je k dispozícii. Prehľad používa SVG."
 }

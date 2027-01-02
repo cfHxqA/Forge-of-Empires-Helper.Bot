@@ -597,5 +597,7 @@
   "ovPacks": "FP-pakketten",
   "ovWaiting": "In afwachting",
   "ovEstimate": "Geschatte FP",
-  "ovLater": "Volgende ontmoetingen"
+  "ovLater": "Volgende ontmoetingen",
+  "ovWebGL": "WebGL inschakelen voor het overzicht",
+  "ovFallback": "WebGL 2 is niet beschikbaar. Het overzicht gebruikt SVG."
 }

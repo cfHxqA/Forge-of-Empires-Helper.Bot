@@ -597,5 +597,7 @@
   "ovPacks": "FP-pakker",
   "ovWaiting": "Venter",
   "ovEstimate": "Anslåede FP",
-  "ovLater": "Flere møder"
+  "ovLater": "Flere møder",
+  "ovWebGL": "Aktivér WebGL i oversigten",
+  "ovFallback": "WebGL 2 er ikke tilgængelig. Oversigten bruger SVG."
 }
