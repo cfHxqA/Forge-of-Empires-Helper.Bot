@@ -597,7 +597,5 @@
   "ovPacks": "Пакеты СО",
   "ovWaiting": "В ожидании",
   "ovEstimate": "Ожидаемые СО",
-  "ovLater": "Следующие встречи",
-  "ovFallback": "Canvas 2D недоступен.",
-  "menuCanvas": "Включить Canvas 2D для всего меню помощника"
+  "ovLater": "Следующие встречи"
 }

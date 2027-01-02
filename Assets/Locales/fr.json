@@ -597,7 +597,5 @@
   "ovPacks": "Packs de PF",
   "ovWaiting": "En attente",
   "ovEstimate": "PF estimés",
-  "ovLater": "Rencontres suivantes",
-  "ovFallback": "Canvas 2D est indisponible.",
-  "menuCanvas": "Activer Canvas 2D pour tout le menu de l’assistant"
+  "ovLater": "Rencontres suivantes"
 }

@@ -597,7 +597,5 @@
   "ovPacks": "Pachete PF",
   "ovWaiting": "În așteptare",
   "ovEstimate": "PF estimate",
-  "ovLater": "Întâlniri următoare",
-  "ovFallback": "Canvas 2D nu este disponibil.",
-  "menuCanvas": "Activează Canvas 2D pentru întregul meniu al asistentului"
+  "ovLater": "Întâlniri următoare"
 }

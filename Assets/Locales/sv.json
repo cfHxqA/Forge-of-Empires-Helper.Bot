@@ -597,7 +597,5 @@
   "ovPacks": "FP-paket",
   "ovWaiting": "Väntar",
   "ovEstimate": "Beräknade FP",
-  "ovLater": "Följande möten",
-  "ovFallback": "Canvas 2D är inte tillgängligt.",
-  "menuCanvas": "Aktivera Canvas 2D för hela hjälparmenyn"
+  "ovLater": "Följande möten"
 }

@@ -597,7 +597,5 @@
   "ovPacks": "FP paketleri",
   "ovWaiting": "Bekleyen",
   "ovEstimate": "Tahmini FP",
-  "ovLater": "Sonraki karşılaşmalar",
-  "ovFallback": "Canvas 2D kullanılamıyor.",
-  "menuCanvas": "Tüm yardımcı menüsü için Canvas 2D'yi etkinleştir"
+  "ovLater": "Sonraki karşılaşmalar"
 }

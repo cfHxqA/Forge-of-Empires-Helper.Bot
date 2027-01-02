@@ -597,7 +597,5 @@
   "ovPacks": "FP-pakketten",
   "ovWaiting": "In afwachting",
   "ovEstimate": "Geschatte FP",
-  "ovLater": "Volgende ontmoetingen",
-  "ovFallback": "Canvas 2D is niet beschikbaar.",
-  "menuCanvas": "Canvas 2D inschakelen voor het volledige hulpmenu"
+  "ovLater": "Volgende ontmoetingen"
 }

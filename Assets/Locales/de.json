@@ -597,7 +597,5 @@
   "ovPacks": "FP-Pakete",
   "ovWaiting": "Wartend",
   "ovEstimate": "Geschätzte FP",
-  "ovLater": "Weitere Begegnungen",
-  "ovFallback": "Canvas 2D ist nicht verfügbar.",
-  "menuCanvas": "Canvas 2D für das gesamte Helfer-Menü aktivieren"
+  "ovLater": "Weitere Begegnungen"
 }

@@ -597,7 +597,5 @@
   "ovPacks": "FP-paketit",
   "ovWaiting": "Odottaa",
   "ovEstimate": "Arvioidut FP",
-  "ovLater": "Seuraavat kohtaamiset",
-  "ovFallback": "Canvas 2D ei ole käytettävissä.",
-  "menuCanvas": "Käytä Canvas 2D:tä avustajan koko valikossa"
+  "ovLater": "Seuraavat kohtaamiset"
 }

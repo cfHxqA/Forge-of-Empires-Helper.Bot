@@ -597,7 +597,5 @@
   "ovPacks": "Balíčky bodů výzkumu",
   "ovWaiting": "Čekající",
   "ovEstimate": "Odhad bodů výzkumu",
-  "ovLater": "Další střety",
-  "ovFallback": "Canvas 2D není k dispozici.",
-  "menuCanvas": "Zapnout Canvas 2D pro celou nabídku pomocníka"
+  "ovLater": "Další střety"
 }

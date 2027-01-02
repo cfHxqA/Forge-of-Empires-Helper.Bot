@@ -597,7 +597,5 @@
   "ovPacks": "FP packages",
   "ovWaiting": "Waiting",
   "ovEstimate": "Estimated FP",
-  "ovLater": "Later encounters",
-  "ovFallback": "Canvas 2D is unavailable.",
-  "menuCanvas": "Enable Canvas 2D for the entire helper menu"
+  "ovLater": "Later encounters"
 }

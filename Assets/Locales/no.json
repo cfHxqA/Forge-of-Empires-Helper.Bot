@@ -597,7 +597,5 @@
   "ovPacks": "FP-pakker",
   "ovWaiting": "Venter",
   "ovEstimate": "Anslåtte FP",
-  "ovLater": "Neste møter",
-  "ovFallback": "Canvas 2D er ikke tilgjengelig.",
-  "menuCanvas": "Aktiver Canvas 2D for hele hjelpermenyen"
+  "ovLater": "Neste møter"
 }
