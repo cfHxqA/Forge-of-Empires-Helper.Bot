@@ -598,6 +598,6 @@
   "ovWaiting": "Waiting",
   "ovEstimate": "Estimated FP",
   "ovLater": "Later encounters",
-  "ovWebGL": "Enable WebGL for the overview",
-  "ovFallback": "WebGL 2 is unavailable. The overview uses SVG."
+  "ovFallback": "WebGL 2 is unavailable.",
+  "menuWebGL": "Enable WebGL for the entire helper menu"
 }

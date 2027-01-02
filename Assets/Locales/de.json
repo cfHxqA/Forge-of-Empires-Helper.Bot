@@ -598,6 +598,6 @@
   "ovWaiting": "Wartend",
   "ovEstimate": "Geschätzte FP",
   "ovLater": "Weitere Begegnungen",
-  "ovWebGL": "WebGL für die Übersicht aktivieren",
-  "ovFallback": "WebGL 2 ist nicht verfügbar. Die Übersicht verwendet SVG."
+  "ovFallback": "WebGL 2 ist nicht verfügbar.",
+  "menuWebGL": "WebGL für das gesamte Helfer-Menü aktivieren"
 }

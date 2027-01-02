@@ -598,6 +598,6 @@
   "ovWaiting": "En attente",
   "ovEstimate": "PF estimés",
   "ovLater": "Rencontres suivantes",
-  "ovWebGL": "Activer WebGL dans la vue d’ensemble",
-  "ovFallback": "WebGL 2 est indisponible. La vue d’ensemble utilise SVG."
+  "ovFallback": "WebGL 2 est indisponible.",
+  "menuWebGL": "Activer WebGL pour tout le menu de l’assistant"
 }

@@ -598,6 +598,6 @@
   "ovWaiting": "En espera",
   "ovEstimate": "PF estimados",
   "ovLater": "Encuentros posteriores",
-  "ovWebGL": "Activar WebGL en el resumen",
-  "ovFallback": "WebGL 2 no está disponible. El resumen usa SVG."
+  "ovFallback": "WebGL 2 no está disponible.",
+  "menuWebGL": "Activar WebGL en todo el menú del asistente"
 }

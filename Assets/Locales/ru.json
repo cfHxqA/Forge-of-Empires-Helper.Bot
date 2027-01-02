@@ -598,6 +598,6 @@
   "ovWaiting": "В ожидании",
   "ovEstimate": "Ожидаемые СО",
   "ovLater": "Следующие встречи",
-  "ovWebGL": "Включить WebGL в обзоре",
-  "ovFallback": "WebGL 2 недоступен. В обзоре используется SVG."
+  "ovFallback": "WebGL 2 недоступен.",
+  "menuWebGL": "Включить WebGL для всего меню помощника"
 }

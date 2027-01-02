@@ -598,6 +598,6 @@
   "ovWaiting": "Čekající",
   "ovEstimate": "Odhad bodů výzkumu",
   "ovLater": "Další střety",
-  "ovWebGL": "Zapnout WebGL v přehledu",
-  "ovFallback": "WebGL 2 není k dispozici. Přehled používá SVG."
+  "ovFallback": "WebGL 2 není k dispozici.",
+  "menuWebGL": "Zapnout WebGL pro celou nabídku pomocníka"
 }

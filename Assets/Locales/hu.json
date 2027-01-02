@@ -598,6 +598,6 @@
   "ovWaiting": "Várakozik",
   "ovEstimate": "Becsült FP",
   "ovLater": "További találkozások",
-  "ovWebGL": "WebGL engedélyezése az áttekintésben",
-  "ovFallback": "A WebGL 2 nem érhető el. Az áttekintés SVG-t használ."
+  "ovFallback": "A WebGL 2 nem érhető el.",
+  "menuWebGL": "WebGL engedélyezése a segéd teljes menüjében"
 }

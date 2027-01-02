@@ -598,6 +598,6 @@
   "ovWaiting": "Bekleyen",
   "ovEstimate": "Tahmini FP",
   "ovLater": "Sonraki karşılaşmalar",
-  "ovWebGL": "Genel bakışta WebGL'yi etkinleştir",
-  "ovFallback": "WebGL 2 kullanılamıyor. Genel bakış SVG kullanıyor."
+  "ovFallback": "WebGL 2 kullanılamıyor.",
+  "menuWebGL": "Tüm yardımcı menüsü için WebGL'yi etkinleştir"
 }

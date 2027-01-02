@@ -598,6 +598,6 @@
   "ovWaiting": "In afwachting",
   "ovEstimate": "Geschatte FP",
   "ovLater": "Volgende ontmoetingen",
-  "ovWebGL": "WebGL inschakelen voor het overzicht",
-  "ovFallback": "WebGL 2 is niet beschikbaar. Het overzicht gebruikt SVG."
+  "ovFallback": "WebGL 2 is niet beschikbaar.",
+  "menuWebGL": "WebGL inschakelen voor het volledige hulpmenu"
 }

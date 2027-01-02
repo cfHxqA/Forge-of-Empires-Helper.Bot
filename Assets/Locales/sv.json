@@ -598,6 +598,6 @@
   "ovWaiting": "Väntar",
   "ovEstimate": "Beräknade FP",
   "ovLater": "Följande möten",
-  "ovWebGL": "Aktivera WebGL i översikten",
-  "ovFallback": "WebGL 2 är inte tillgängligt. Översikten använder SVG."
+  "ovFallback": "WebGL 2 är inte tillgängligt.",
+  "menuWebGL": "Aktivera WebGL för hela hjälparmenyn"
 }

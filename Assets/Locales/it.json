@@ -598,6 +598,6 @@
   "ovWaiting": "In attesa",
   "ovEstimate": "PF stimati",
   "ovLater": "Incontri successivi",
-  "ovWebGL": "Attiva WebGL nella panoramica",
-  "ovFallback": "WebGL 2 non è disponibile. La panoramica usa SVG."
+  "ovFallback": "WebGL 2 non è disponibile.",
+  "menuWebGL": "Attiva WebGL per tutto il menu dell’assistente"
 }

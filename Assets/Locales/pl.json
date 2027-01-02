@@ -598,6 +598,6 @@
   "ovWaiting": "Oczekujące",
   "ovEstimate": "Szacowane PR",
   "ovLater": "Kolejne spotkania",
-  "ovWebGL": "Włącz WebGL w przeglądzie",
-  "ovFallback": "WebGL 2 jest niedostępny. Przegląd używa SVG."
+  "ovFallback": "WebGL 2 jest niedostępny.",
+  "menuWebGL": "Włącz WebGL w całym menu pomocnika"
 }

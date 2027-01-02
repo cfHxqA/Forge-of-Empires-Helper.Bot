@@ -598,6 +598,6 @@
   "ovWaiting": "Venter",
   "ovEstimate": "Anslåede FP",
   "ovLater": "Flere møder",
-  "ovWebGL": "Aktivér WebGL i oversigten",
-  "ovFallback": "WebGL 2 er ikke tilgængelig. Oversigten bruger SVG."
+  "ovFallback": "WebGL 2 er ikke tilgængelig.",
+  "menuWebGL": "Aktivér WebGL for hele hjælpermenuen"
 }

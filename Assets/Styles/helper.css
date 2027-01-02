@@ -2251,3 +2251,81 @@ section.sized #navShelf {flex:1 1 auto}
   #cityOverview.ovGL .statTiles>div {padding:8px}
   #cityOverview.ovGL .statTiles b {font-size:18px}
 }
+
+/* WebGL material atlas. Only decorate the helper panel, never the game or its popups. */
+section.menuGL {
+  background: #48250f var(--foe-skin) center 0% / 100% 900% no-repeat;
+  border-color:#78401b;
+}
+.menuGL header {
+  background:#731711 var(--foe-skin) center 12.5% / 100% 900% no-repeat;
+  font-family:Georgia,serif;color:#ffe4ae;
+  box-shadow:inset 0 0 0 1px #be7834,inset 0 0 9px #240900,0 1px #c7904b;
+}
+.menuGL nav {
+  background:#311a0f var(--foe-skin) center 25% / 100% 900% no-repeat;
+}
+.menuGL header button[data-go], .menuGL header #fold, .menuGL .selectionGrid .choiceTile:not([aria-pressed=true]):not(input:checked + .choiceTile):not(:disabled) {
+  background-image:var(--foe-skin);background-size:100% 900%;background-position:center 37.5%;
+}
+.menuGL main button:not([class]):enabled:hover {filter:brightness(1.13)}
+.menuGL nav button[data-go] {
+  background:#312626 var(--foe-skin) center 50% / 100% 900% no-repeat;
+  box-shadow:inset 0 1px #997352,inset 0 -1px #210f0a;
+  color:#ffe8b6;
+}
+.menuGL nav button[data-go][aria-pressed=true], .menuGL header button[data-go][aria-pressed=true] {
+  background:#9e4c15 var(--foe-skin) center 62.5% / 100% 900% no-repeat;
+  border-color:#ffdb70;box-shadow:inset 0 0 0 1px #f7a444,0 0 5px #ff96004d;color:white;
+}
+.menuGL main {
+  background:#ead2a4 var(--foe-skin) center 75% / 100% 900% no-repeat;
+  box-shadow:inset 0 0 10px #7f4921;
+}
+.menuGL main h2,.menuGL #cityOverview.ovGL h2,.menuGL .automation legend {
+  background:#482512 var(--foe-skin) center 87.5% / 100% 900% no-repeat;
+  color:#ffe1a3;font-family:Georgia,serif;text-shadow:0 1px 2px #190904;
+  box-shadow:inset 0 1px #b97840,inset 0 -1px #291002;
+}
+.menuGL .automation legend {border-radius:4px;padding:2px 8px;max-width:100%}
+.menuGL .automation {
+  background:#f7e3ba var(--foe-skin) center 100% / 100% 900% no-repeat;
+  border-color:#a66b30;box-shadow:inset 0 0 6px #9f682c46;
+}
+.menuGL :is(#snProfile>div,.statTiles>div,.statTiles.mkStats>button,.bg .statGroup,.bg #bgTrialTile,.helperTop .helperBell[aria-pressed=false]) {
+  background:#40200f var(--foe-skin) center 25% / 100% 900% no-repeat;
+  border-color:#522408;color:#ffe8ba;
+  box-shadow:inset 0 0 0 1px #c9863d,inset 0 0 8px #170801;
+  text-shadow:0 1px 2px #1a0901;
+}
+.menuGL #snProfile b,.menuGL .statTiles b {font-family:Georgia,serif}
+.menuGL #navShelf nav button[data-go] {min-height:37px}
+.menuGL #navShelf nav {gap:4px;padding:6px}
+.menuGL #navShelf.navMini nav {padding-inline:3px}
+.menuGL #navShelf nav button[aria-pressed=true]::before {display:none}
+.menuGL #cityOverview.ovGL .ovCard {padding-block:21px}
+@container (min-width:821px) {
+  .menuGL #cityOverview.ovGL .ovRing {width:136px}
+  .menuGL #cityOverview.ovGL .statTiles>div {padding-block:19px}
+}
+.menuGL #navShelf:not(.navMini) nav {width:213px}
+.menuGL .ge details.automation > summary {
+  background:#482512 var(--foe-skin) center 87.5% / 100% 900% no-repeat;
+  color:#ffe1a3;font-family:Georgia,serif;text-shadow:0 1px 2px #190904;
+  border-radius:4px;padding:6px 9px;
+}
+.menuGL .ge summary output {color:#ffdc81}
+.menuGL .bg article.sector {
+  background:#392010 var(--foe-skin) center 25% / 100% 900% no-repeat;
+  color:#ffeabc;text-shadow:0 1px 2px #170801;border-color:#5b2b0d;
+  box-shadow:inset 0 0 0 1px #b57533,inset 0 0 8px #170801;
+}
+.menuGL .bg article.sector > div, .menuGL .bg article.sector small {color:#edd2a6}
+.menuGL .bg article.sector > div span {background:#14050066;color:#ffe1a3}
+.menuGL .bg article.sector progress {accent-color:#94be57}
+.menuGL .bg article.sector.ready small:not(.guildPoints) {color:#c8e988}
+.menuGL .bg article.sector.ready strong {color:#ffcf65}
+.menuGL .bg article.sector.own {box-shadow:inset 0 0 0 1px #a4b95d,inset 0 0 48px #53752b95}
+.menuGL .bg article.sector.own strong {color:#ccee8e}
+.menuGL .bg article.sector[data-signal="focus"] {box-shadow:inset 0 0 0 2px #ffcf52,inset 0 0 12px #cd791657}
+.menuGL .bg article.sector[data-signal="ignore"] {box-shadow:inset 0 0 0 2px #de7458,inset 0 0 35px #95160180}
