@@ -210,8 +210,8 @@
   "bgTrialClosed": "Lagret. Ingen slagmark er åpen for valg akkurat nå.",
   "bgTrialFailed": "Kunne ikke sende nivået for prøven.",
   "bgKeys": "Tastatursnarveier",
-  "bgEnterKey": "Gå til klanslagmarker",
-  "geStartKey": "Klanekspedisjon - Start autonom modus",
+  "bgEnterKey": "Åpne kartet",
+  "geStartKey": "Start eller stopp automatikken",
   "bgEditLabel": "Endre snarvei for Klanslagmarker",
   "bgRemove": "Fjern",
   "bgNone": "Ikke tildelt",
@@ -584,5 +584,11 @@
   "bgRotationOff": "Av",
   "bgCityDefense": "Byforsvar",
   "bgArenaDefense": "PvP-arena",
-  "bgDefenseUnconfirmed": "Oppstilling ikke bekreftet"
+  "bgDefenseUnconfirmed": "Oppstilling ikke bekreftet",
+  "bgModeKey": "Bytt kampmodus",
+  "bgRotationKey": "Slå Sektorrotasjon av/på",
+  "bgQuickBoostKey": "Slå Boost-modus (+ Forkort forespørsler) av/på",
+  "bgQuickBoostLabel": "Boost-modus (+ Forkort forespørsler)",
+  "consentCancel": "Avbryt",
+  "consentAccept": "Godta"
 }

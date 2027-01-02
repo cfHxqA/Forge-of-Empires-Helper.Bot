@@ -210,8 +210,8 @@
   "bgTrialClosed": "Uložené. Na žiadnom bojisku teraz nemožno vybrať úroveň.",
   "bgTrialFailed": "Úroveň skúšky sa nepodarilo odoslať.",
   "bgKeys": "Klávesové skratky",
-  "bgEnterKey": "Vstúpiť do cechových bojov",
-  "geStartKey": "Cechová expedícia - Spustiť autonómny režim",
+  "bgEnterKey": "Vstúpiť na mapu",
+  "geStartKey": "Spustiť alebo zastaviť automatiku",
   "bgEditLabel": "Zmeniť skratku Cechových bojov",
   "bgRemove": "Odstrániť",
   "bgNone": "Nepriradené",
@@ -584,5 +584,11 @@
   "bgRotationOff": "Vypnuté",
   "bgCityDefense": "Obrana mesta",
   "bgArenaDefense": "PvP aréna",
-  "bgDefenseUnconfirmed": "Zostava nepotvrdená"
+  "bgDefenseUnconfirmed": "Zostava nepotvrdená",
+  "bgModeKey": "Prepnúť režim boja",
+  "bgRotationKey": "Zapnúť/vypnúť Striedanie sektorov",
+  "bgQuickBoostKey": "Zapnúť/vypnúť Režim Boost (+ Skrátiť požiadavky)",
+  "bgQuickBoostLabel": "Režim Boost (+ Skrátiť požiadavky)",
+  "consentCancel": "Zrušiť",
+  "consentAccept": "Prijať"
 }

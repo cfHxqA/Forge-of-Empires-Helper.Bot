@@ -210,8 +210,8 @@
   "bgTrialClosed": "Сохранено. Сейчас ни на одном поле битвы нельзя выбрать уровень.",
   "bgTrialFailed": "Не удалось отправить уровень испытания.",
   "bgKeys": "Горячие клавиши",
-  "bgEnterKey": "Войти на поля битв гильдий",
-  "geStartKey": "Экспедиция гильдии - Запустить автономный режим",
+  "bgEnterKey": "Открыть карту",
+  "geStartKey": "Запустить или остановить автоматику",
   "bgEditLabel": "Изменить горячую клавишу Полей битв гильдий",
   "bgRemove": "Удалить",
   "bgNone": "Не назначено",
@@ -584,5 +584,11 @@
   "bgRotationOff": "Выключено",
   "bgCityDefense": "Оборона города",
   "bgArenaDefense": "Арена PvP",
-  "bgDefenseUnconfirmed": "Состав не подтверждён"
+  "bgDefenseUnconfirmed": "Состав не подтверждён",
+  "bgModeKey": "Сменить режим боя",
+  "bgRotationKey": "Вкл./выкл. Чередование секторов",
+  "bgQuickBoostKey": "Вкл./выкл. Режим Boost (+ Сократить запросы)",
+  "bgQuickBoostLabel": "Режим Boost (+ Сократить запросы)",
+  "consentCancel": "Отмена",
+  "consentAccept": "Принять"
 }

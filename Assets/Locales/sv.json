@@ -210,8 +210,8 @@
   "bgTrialClosed": "Sparat. Inget slagfält är öppet för val just nu.",
   "bgTrialFailed": "Det gick inte att skicka prövningens nivå.",
   "bgKeys": "Kortkommandon",
-  "bgEnterKey": "Gå till imperieslagfält",
-  "geStartKey": "Imperieexpedition - Starta autonomt läge",
+  "bgEnterKey": "Öppna kartan",
+  "geStartKey": "Starta eller stoppa automatiken",
   "bgEditLabel": "Ändra kortkommando för Imperieslagfält",
   "bgRemove": "Ta bort",
   "bgNone": "Ej tilldelad",
@@ -584,5 +584,11 @@
   "bgRotationOff": "Av",
   "bgCityDefense": "Stadsförsvar",
   "bgArenaDefense": "PvP-arena",
-  "bgDefenseUnconfirmed": "Uppställningen har inte bekräftats"
+  "bgDefenseUnconfirmed": "Uppställningen har inte bekräftats",
+  "bgModeKey": "Byt stridsläge",
+  "bgRotationKey": "Slå på/av Sektorrotation",
+  "bgQuickBoostKey": "Slå på/av Boost-läge (+ Förkorta förfrågningar)",
+  "bgQuickBoostLabel": "Boost-läge (+ Förkorta förfrågningar)",
+  "consentCancel": "Avbryt",
+  "consentAccept": "Acceptera"
 }

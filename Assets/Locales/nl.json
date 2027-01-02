@@ -210,8 +210,8 @@
   "bgTrialClosed": "Opgeslagen. Er is nu geen slagveld waar je een keuze kunt maken.",
   "bgTrialFailed": "Het niveau van de proef kon niet worden verzonden.",
   "bgKeys": "Sneltoetsen",
-  "bgEnterKey": "Gildestrijdperken betreden",
-  "geStartKey": "Gilde-expeditie - Autonome modus starten",
+  "bgEnterKey": "Kaart openen",
+  "geStartKey": "Automatisering starten of stoppen",
   "bgEditLabel": "Sneltoets voor Gildestrijdperken wijzigen",
   "bgRemove": "Verwijderen",
   "bgNone": "Niet toegewezen",
@@ -584,5 +584,11 @@
   "bgRotationOff": "Uit",
   "bgCityDefense": "Stadsverdediging",
   "bgArenaDefense": "PvP-arena",
-  "bgDefenseUnconfirmed": "Opstelling niet bevestigd"
+  "bgDefenseUnconfirmed": "Opstelling niet bevestigd",
+  "bgModeKey": "Gevechtsmodus wisselen",
+  "bgRotationKey": "Sectorrotatie aan/uit",
+  "bgQuickBoostKey": "Boost-modus (+ Aanvragen inkorten) aan/uit",
+  "bgQuickBoostLabel": "Boost-modus (+ Aanvragen inkorten)",
+  "consentCancel": "Annuleren",
+  "consentAccept": "Accepteren"
 }

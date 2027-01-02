@@ -210,8 +210,8 @@
   "bgTrialClosed": "Gemt. Ingen slagmark er åben for valg lige nu.",
   "bgTrialFailed": "Prøvens niveau kunne ikke sendes.",
   "bgKeys": "Tastaturgenveje",
-  "bgEnterKey": "Gå til klanslagmarker",
-  "geStartKey": "Klanekspedition - start automatisk",
+  "bgEnterKey": "Åbn kortet",
+  "geStartKey": "Start eller stop automatikken",
   "bgEditLabel": "Skift genvej til Klanslagmarker",
   "bgRemove": "Fjern",
   "bgNone": "Ikke tildelt",
@@ -584,5 +584,11 @@
   "bgRotationOff": "Fra",
   "bgCityDefense": "Byforsvar",
   "bgArenaDefense": "PvP-arena",
-  "bgDefenseUnconfirmed": "Opstilling ikke bekræftet"
+  "bgDefenseUnconfirmed": "Opstilling ikke bekræftet",
+  "bgModeKey": "Skift kamptilstand",
+  "bgRotationKey": "Slå Sektorskift til/fra",
+  "bgQuickBoostKey": "Slå Boost-tilstand (+ Forkort anmodninger) til/fra",
+  "bgQuickBoostLabel": "Boost-tilstand (+ Forkort anmodninger)",
+  "consentCancel": "Annuller",
+  "consentAccept": "Accepter"
 }

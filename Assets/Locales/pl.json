@@ -210,8 +210,8 @@
   "bgTrialClosed": "Zapisano. Obecnie żadne pole bitwy nie umożliwia wyboru.",
   "bgTrialFailed": "Nie udało się wysłać poziomu próby.",
   "bgKeys": "Skróty klawiszowe",
-  "bgEnterKey": "Wejdź na Pola Chwały",
-  "geStartKey": "Wyprawa Gildyjna - Uruchom tryb autonomiczny",
+  "bgEnterKey": "Wejdź na mapę",
+  "geStartKey": "Uruchom lub zatrzymaj automatyzację",
   "bgEditLabel": "Zmień skrót Pól Chwały",
   "bgRemove": "Usuń",
   "bgNone": "Nieprzypisany",
@@ -584,5 +584,11 @@
   "bgRotationOff": "Wyłączona",
   "bgCityDefense": "Obrona miasta",
   "bgArenaDefense": "Arena PvP",
-  "bgDefenseUnconfirmed": "Skład niepotwierdzony"
+  "bgDefenseUnconfirmed": "Skład niepotwierdzony",
+  "bgModeKey": "Zmień tryb walki",
+  "bgRotationKey": "Włącz/wyłącz Rotacja sektorów",
+  "bgQuickBoostKey": "Włącz/wyłącz Tryb Boost (+ Skróć żądania)",
+  "bgQuickBoostLabel": "Tryb Boost (+ Skróć żądania)",
+  "consentCancel": "Anuluj",
+  "consentAccept": "Akceptuj"
 }

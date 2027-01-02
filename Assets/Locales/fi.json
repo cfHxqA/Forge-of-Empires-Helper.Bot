@@ -210,8 +210,8 @@
   "bgTrialClosed": "Tallennettu. Millään taistelukentällä ei voi juuri nyt valita tasoa.",
   "bgTrialFailed": "Kokeen tason lähettäminen epäonnistui.",
   "bgKeys": "Pikanäppäimet",
-  "bgEnterKey": "Siirry kiltataistelukentille",
-  "geStartKey": "Kiltaretkikunta - Käynnistä automaattitila",
+  "bgEnterKey": "Avaa kartta",
+  "geStartKey": "Käynnistä tai pysäytä automatiikka",
   "bgEditLabel": "Muuta Kiltataistelukenttien pikanäppäintä",
   "bgRemove": "Poista",
   "bgNone": "Ei määritetty",
@@ -584,5 +584,11 @@
   "bgRotationOff": "Pois käytöstä",
   "bgCityDefense": "Kaupungin puolustus",
   "bgArenaDefense": "PvP-areena",
-  "bgDefenseUnconfirmed": "Kokoonpanoa ei vahvistettu"
+  "bgDefenseUnconfirmed": "Kokoonpanoa ei vahvistettu",
+  "bgModeKey": "Vaihda taistelutilaa",
+  "bgRotationKey": "Sektorien vuorottelu päälle/pois",
+  "bgQuickBoostKey": "Boost-tila (+ Lyhennä pyyntöjä) päälle/pois",
+  "bgQuickBoostLabel": "Boost-tila (+ Lyhennä pyyntöjä)",
+  "consentCancel": "Peruuta",
+  "consentAccept": "Hyväksy"
 }

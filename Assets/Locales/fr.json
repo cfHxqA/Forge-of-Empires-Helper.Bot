@@ -210,8 +210,8 @@
   "bgTrialClosed": "Choix enregistré. Aucun champ de bataille n’accepte de sélection actuellement.",
   "bgTrialFailed": "Impossible d’envoyer le niveau de l’épreuve.",
   "bgKeys": "Raccourcis clavier",
-  "bgEnterKey": "Accéder aux champs de bataille",
-  "geStartKey": "Expédition de guilde - Démarrer le mode autonome",
+  "bgEnterKey": "Ouvrir la carte",
+  "geStartKey": "Démarrer ou arrêter le mode automatique",
   "bgEditLabel": "Modifier le raccourci des Champs de bataille",
   "bgRemove": "Supprimer",
   "bgNone": "Non assigné",
@@ -584,5 +584,11 @@
   "bgRotationOff": "Désactivée",
   "bgCityDefense": "Défense de la ville",
   "bgArenaDefense": "Arène JcJ",
-  "bgDefenseUnconfirmed": "Composition non confirmée"
+  "bgDefenseUnconfirmed": "Composition non confirmée",
+  "bgModeKey": "Changer de mode de combat",
+  "bgRotationKey": "Activer/désactiver Rotation des secteurs",
+  "bgQuickBoostKey": "Activer/désactiver Mode Boost (+ Raccourcir les requêtes)",
+  "bgQuickBoostLabel": "Mode Boost (+ Raccourcir les requêtes)",
+  "consentCancel": "Annuler",
+  "consentAccept": "Accepter"
 }

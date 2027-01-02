@@ -210,8 +210,8 @@
   "bgTrialClosed": "Kaydedildi. Şu anda hiçbir savaş alanında seçim yapılamıyor.",
   "bgTrialFailed": "Deneme seviyesi gönderilemedi.",
   "bgKeys": "Klavye kısayolları",
-  "bgEnterKey": "Lonca Savaş Alanlarına gir",
-  "geStartKey": "Lonca Seferi - Otonom modu başlat",
+  "bgEnterKey": "Haritaya gir",
+  "geStartKey": "Otomasyonu başlat veya durdur",
   "bgEditLabel": "Lonca Savaş Alanları kısayolunu değiştir",
   "bgRemove": "Kaldır",
   "bgNone": "Atanmamış",
@@ -584,5 +584,11 @@
   "bgRotationOff": "Kapalı",
   "bgCityDefense": "Şehir savunması",
   "bgArenaDefense": "PvP Arenası",
-  "bgDefenseUnconfirmed": "Diziliş doğrulanmadı"
+  "bgDefenseUnconfirmed": "Diziliş doğrulanmadı",
+  "bgModeKey": "Savaş modunu değiştir",
+  "bgRotationKey": "Sektör rotasyonu aç/kapat",
+  "bgQuickBoostKey": "Boost modu (+ İstekleri kısalt) aç/kapat",
+  "bgQuickBoostLabel": "Boost modu (+ İstekleri kısalt)",
+  "consentCancel": "İptal",
+  "consentAccept": "Kabul et"
 }

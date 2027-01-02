@@ -210,8 +210,8 @@
   "bgTrialClosed": "Guardado. De momento, nenhum campo de batalha permite a seleção.",
   "bgTrialFailed": "Não foi possível enviar o nível da prova.",
   "bgKeys": "Atalhos de teclado",
-  "bgEnterKey": "Entrar nos Campos de Batalha",
-  "geStartKey": "Expedição da Guilda - Iniciar modo autónomo",
+  "bgEnterKey": "Entrar no mapa",
+  "geStartKey": "Iniciar ou parar a automação",
   "bgEditLabel": "Alterar atalho dos Campos de Batalha",
   "bgRemove": "Remover",
   "bgNone": "Não atribuído",
@@ -584,5 +584,11 @@
   "bgRotationOff": "Desativada",
   "bgCityDefense": "Defesa da cidade",
   "bgArenaDefense": "Arena PvP",
-  "bgDefenseUnconfirmed": "Formação não confirmada"
+  "bgDefenseUnconfirmed": "Formação não confirmada",
+  "bgModeKey": "Mudar o modo de combate",
+  "bgRotationKey": "Ativar/desativar Rotação de setores",
+  "bgQuickBoostKey": "Ativar/desativar Modo Boost (+ Encurtar pedidos)",
+  "bgQuickBoostLabel": "Modo Boost (+ Encurtar pedidos)",
+  "consentCancel": "Cancelar",
+  "consentAccept": "Aceitar"
 }

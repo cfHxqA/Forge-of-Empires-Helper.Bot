@@ -210,8 +210,8 @@
   "bgTrialClosed": "Uloženo. Na žádném bojišti nyní nelze vybrat úroveň.",
   "bgTrialFailed": "Úroveň zkoušky se nepodařilo odeslat.",
   "bgKeys": "Klávesové zkratky",
-  "bgEnterKey": "Vstoupit do cechovních bitev",
-  "geStartKey": "Cechovní expedice - spustit autonomní režim",
+  "bgEnterKey": "Vstoupit na mapu",
+  "geStartKey": "Spustit nebo zastavit automatiku",
   "bgEditLabel": "Změnit zkratku Cechovních bitev",
   "bgRemove": "Odebrat",
   "bgNone": "Nepřiřazeno",
@@ -584,5 +584,11 @@
   "bgRotationOff": "Vypnuto",
   "bgCityDefense": "Obrana města",
   "bgArenaDefense": "PvP aréna",
-  "bgDefenseUnconfirmed": "Sestava nepotvrzena"
+  "bgDefenseUnconfirmed": "Sestava nepotvrzena",
+  "bgModeKey": "Přepnout režim boje",
+  "bgRotationKey": "Zapnout/vypnout Střídání sektorů",
+  "bgQuickBoostKey": "Zapnout/vypnout Režim Boost (+ Zkrátit požadavky)",
+  "bgQuickBoostLabel": "Režim Boost (+ Zkrátit požadavky)",
+  "consentCancel": "Zrušit",
+  "consentAccept": "Přijmout"
 }

@@ -210,8 +210,8 @@
   "bgTrialClosed": "Salvat. Niciun câmp de luptă nu permite selecția momentan.",
   "bgTrialFailed": "Nivelul încercării nu a putut fi trimis.",
   "bgKeys": "Scurtături tastatură",
-  "bgEnterKey": "Intră pe câmpurile de luptă ale ghildelor",
-  "geStartKey": "Expediția Ghildei - Pornește modul autonom",
+  "bgEnterKey": "Deschide harta",
+  "geStartKey": "Pornește sau oprește automatizarea",
   "bgEditLabel": "Schimbă scurtătura Câmpurilor Ghildelor",
   "bgRemove": "Elimină",
   "bgNone": "Neatribuit",
@@ -584,5 +584,11 @@
   "bgRotationOff": "Dezactivată",
   "bgCityDefense": "Apărarea orașului",
   "bgArenaDefense": "Arena PvP",
-  "bgDefenseUnconfirmed": "Formație neconfirmată"
+  "bgDefenseUnconfirmed": "Formație neconfirmată",
+  "bgModeKey": "Schimbă modul de luptă",
+  "bgRotationKey": "Activează/dezactivează Rotația sectoarelor",
+  "bgQuickBoostKey": "Activează/dezactivează Mod Boost (+ Scurtează cererile)",
+  "bgQuickBoostLabel": "Mod Boost (+ Scurtează cererile)",
+  "consentCancel": "Anulează",
+  "consentAccept": "Acceptă"
 }
