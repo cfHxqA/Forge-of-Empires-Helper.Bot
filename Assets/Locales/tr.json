@@ -590,5 +590,12 @@
   "bgQuickBoostKey": "Boost modu (+ İstekleri kısalt) aç/kapat",
   "bgQuickBoostLabel": "Boost modu (+ İstekleri kısalt)",
   "consentCancel": "İptal",
-  "consentAccept": "Kabul et"
+  "consentAccept": "Kabul et",
+  "ovFp": "Kullanılabilir Forge Puanları",
+  "ovOccupied": "Dolu",
+  "ovFree": "Boş yerler",
+  "ovPacks": "FP paketleri",
+  "ovWaiting": "Bekleyen",
+  "ovEstimate": "Tahmini FP",
+  "ovLater": "Sonraki karşılaşmalar"
 }

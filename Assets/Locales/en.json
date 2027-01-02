@@ -590,5 +590,12 @@
   "bgQuickBoostKey": "Toggle Boost mode (+ Shorten requests)",
   "bgQuickBoostLabel": "Boost mode (+ Shorten requests)",
   "consentCancel": "Cancel",
-  "consentAccept": "Accept"
+  "consentAccept": "Accept",
+  "ovFp": "Available Forge Points",
+  "ovOccupied": "Occupied",
+  "ovFree": "Free seats",
+  "ovPacks": "FP packages",
+  "ovWaiting": "Waiting",
+  "ovEstimate": "Estimated FP",
+  "ovLater": "Later encounters"
 }

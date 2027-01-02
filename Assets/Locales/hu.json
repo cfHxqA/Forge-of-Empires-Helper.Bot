@@ -590,5 +590,12 @@
   "bgQuickBoostKey": "Boost mód (+ Kérések rövidítése) be/ki",
   "bgQuickBoostLabel": "Boost mód (+ Kérések rövidítése)",
   "consentCancel": "Mégse",
-  "consentAccept": "Elfogadom"
+  "consentAccept": "Elfogadom",
+  "ovFp": "Elérhető Forge pontok",
+  "ovOccupied": "Foglalt",
+  "ovFree": "Szabad helyek",
+  "ovPacks": "FP-csomagok",
+  "ovWaiting": "Várakozik",
+  "ovEstimate": "Becsült FP",
+  "ovLater": "További találkozások"
 }

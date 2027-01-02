@@ -590,5 +590,12 @@
   "bgQuickBoostKey": "Activează/dezactivează Mod Boost (+ Scurtează cererile)",
   "bgQuickBoostLabel": "Mod Boost (+ Scurtează cererile)",
   "consentCancel": "Anulează",
-  "consentAccept": "Acceptă"
+  "consentAccept": "Acceptă",
+  "ovFp": "Puncte Forge disponibile",
+  "ovOccupied": "Ocupate",
+  "ovFree": "Locuri libere",
+  "ovPacks": "Pachete PF",
+  "ovWaiting": "În așteptare",
+  "ovEstimate": "PF estimate",
+  "ovLater": "Întâlniri următoare"
 }

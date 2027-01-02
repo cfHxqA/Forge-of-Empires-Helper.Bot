@@ -590,5 +590,12 @@
   "bgQuickBoostKey": "Activer/désactiver Mode Boost (+ Raccourcir les requêtes)",
   "bgQuickBoostLabel": "Mode Boost (+ Raccourcir les requêtes)",
   "consentCancel": "Annuler",
-  "consentAccept": "Accepter"
+  "consentAccept": "Accepter",
+  "ovFp": "Points Forge disponibles",
+  "ovOccupied": "Occupées",
+  "ovFree": "Places libres",
+  "ovPacks": "Packs de PF",
+  "ovWaiting": "En attente",
+  "ovEstimate": "PF estimés",
+  "ovLater": "Rencontres suivantes"
 }

@@ -590,5 +590,12 @@
   "bgQuickBoostKey": "Zapnout/vypnout Režim Boost (+ Zkrátit požadavky)",
   "bgQuickBoostLabel": "Režim Boost (+ Zkrátit požadavky)",
   "consentCancel": "Zrušit",
-  "consentAccept": "Přijmout"
+  "consentAccept": "Přijmout",
+  "ovFp": "Dostupné body výzkumu",
+  "ovOccupied": "Obsazeno",
+  "ovFree": "Volná místa",
+  "ovPacks": "Balíčky bodů výzkumu",
+  "ovWaiting": "Čekající",
+  "ovEstimate": "Odhad bodů výzkumu",
+  "ovLater": "Další střety"
 }

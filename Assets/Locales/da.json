@@ -590,5 +590,12 @@
   "bgQuickBoostKey": "Slå Boost-tilstand (+ Forkort anmodninger) til/fra",
   "bgQuickBoostLabel": "Boost-tilstand (+ Forkort anmodninger)",
   "consentCancel": "Annuller",
-  "consentAccept": "Accepter"
+  "consentAccept": "Accepter",
+  "ovFp": "Tilgængelige Forge-point",
+  "ovOccupied": "Optaget",
+  "ovFree": "Ledige pladser",
+  "ovPacks": "FP-pakker",
+  "ovWaiting": "Venter",
+  "ovEstimate": "Anslåede FP",
+  "ovLater": "Flere møder"
 }

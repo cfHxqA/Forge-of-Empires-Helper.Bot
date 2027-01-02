@@ -590,5 +590,12 @@
   "bgQuickBoostKey": "Boost-tila (+ Lyhennä pyyntöjä) päälle/pois",
   "bgQuickBoostLabel": "Boost-tila (+ Lyhennä pyyntöjä)",
   "consentCancel": "Peruuta",
-  "consentAccept": "Hyväksy"
+  "consentAccept": "Hyväksy",
+  "ovFp": "Käytettävissä olevat Forge-pisteet",
+  "ovOccupied": "Varattu",
+  "ovFree": "Vapaat paikat",
+  "ovPacks": "FP-paketit",
+  "ovWaiting": "Odottaa",
+  "ovEstimate": "Arvioidut FP",
+  "ovLater": "Seuraavat kohtaamiset"
 }

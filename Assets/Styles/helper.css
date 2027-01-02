@@ -2179,3 +2179,48 @@ section.sized #navShelf {flex:1 1 auto}
 #snProfile .snBonusTile > .bPair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 #snProfile .snBonusTile .bPair > span { display: flex; flex-direction: column; min-width: 0; padding: 0 4px; }
 #snProfile .snBonusTile b { margin-top: auto; padding-top: 3px; }
+
+/* City overview */
+#cityOverview {container-type:inline-size}
+#cityOverview>h2:first-child {margin-top:0}
+.ovInset {fill:#3c2111;stroke:#b57f40}
+#cityOverview .statTiles b {font-size:20px}
+.ovPair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0 4px}
+.ovPair>div {display:flex;flex-direction:column;min-width:0}
+.ovPair h2 {margin:0 0 6px}
+.ovCard {
+    flex:1;display:flex;align-items:center;padding:15px 2.45cqi;gap:2.6cqi;
+    border:1px solid #6c3819;border-radius:5px;background:linear-gradient(#57361f,#342013);
+    box-shadow:inset 0 0 0 1px #b67a43;color:#ffe9bb;font:13px system-ui;
+}
+.ovStats {flex:1;min-width:0}
+.ovStats>div {display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;padding:9px 0;overflow-wrap:anywhere}
+.ovStats>div+div {border-top:1px solid #99623499}
+.ovStats b {font-size:16px;color:#ffdc81;font-variant-numeric:tabular-nums}
+.ovStats b.ovEmpty {color:#ffa18d}
+.ovRing {width:116px;aspect-ratio:1;flex:none;display:grid;place-items:center;position:relative}
+.ovRing svg {position:absolute;width:100%;height:100%;filter:drop-shadow(0 2px 2px #1e0e08)}
+.ovRim {fill:#23130c;stroke:#bc854b;stroke-width:1.5}
+.ovTrack,.ovFill,.ovSegment {fill:none;stroke-width:10;stroke:#664629}
+.ovFill {stroke:#b3c55f}
+.ovFill.ovFull,.ovSegment.ovLit {stroke:#ecad49}
+.ovSegment.ovDone {stroke:#b3c55f}
+.ovRing>div {position:relative;text-align:center;font-size:12px;line-height:1.15;max-width:83px;overflow-wrap:anywhere}
+.ovRing b {display:block;font-size:20px;color:#ffdc81;margin-bottom:3px;white-space:nowrap}
+@media (prefers-reduced-motion:no-preference) {
+    .ovSegment,.ovFill {transition:stroke .22s}
+    .ovFill {transition:stroke .22s,stroke-dasharray .26s ease-out}
+}
+@container (max-width:710px) {
+    .ovPair {grid-template-columns:minmax(0,1fr)}
+    .ovCard {padding:10px 5cqi;gap:6cqi}
+}
+@container (max-width:420px) {
+    #cityOverview .statTiles {grid-template-columns:minmax(0,1fr)}
+    #cityOverview .statTiles>div {flex-direction:row;justify-content:space-between;padding:5px 9px;gap:4px;text-align:left}
+    #cityOverview .statTiles b {font-size:16px;margin:0}
+}
+@container (max-width:290px) {
+    .ovCard {flex-direction:column;gap:2px}
+    .ovStats {width:100%}
+}

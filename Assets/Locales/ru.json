@@ -590,5 +590,12 @@
   "bgQuickBoostKey": "Вкл./выкл. Режим Boost (+ Сократить запросы)",
   "bgQuickBoostLabel": "Режим Boost (+ Сократить запросы)",
   "consentCancel": "Отмена",
-  "consentAccept": "Принять"
+  "consentAccept": "Принять",
+  "ovFp": "Доступные стратегические очки",
+  "ovOccupied": "Занято",
+  "ovFree": "Свободные места",
+  "ovPacks": "Пакеты СО",
+  "ovWaiting": "В ожидании",
+  "ovEstimate": "Ожидаемые СО",
+  "ovLater": "Следующие встречи"
 }

@@ -590,5 +590,12 @@
   "bgQuickBoostKey": "Włącz/wyłącz Tryb Boost (+ Skróć żądania)",
   "bgQuickBoostLabel": "Tryb Boost (+ Skróć żądania)",
   "consentCancel": "Anuluj",
-  "consentAccept": "Akceptuj"
+  "consentAccept": "Akceptuj",
+  "ovFp": "Dostępne punkty rozwoju",
+  "ovOccupied": "Zajęte",
+  "ovFree": "Wolne miejsca",
+  "ovPacks": "Pakiety PR",
+  "ovWaiting": "Oczekujące",
+  "ovEstimate": "Szacowane PR",
+  "ovLater": "Kolejne spotkania"
 }

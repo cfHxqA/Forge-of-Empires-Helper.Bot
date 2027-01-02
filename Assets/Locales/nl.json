@@ -590,5 +590,12 @@
   "bgQuickBoostKey": "Boost-modus (+ Aanvragen inkorten) aan/uit",
   "bgQuickBoostLabel": "Boost-modus (+ Aanvragen inkorten)",
   "consentCancel": "Annuleren",
-  "consentAccept": "Accepteren"
+  "consentAccept": "Accepteren",
+  "ovFp": "Beschikbare Forgepunten",
+  "ovOccupied": "Bezet",
+  "ovFree": "Vrije plaatsen",
+  "ovPacks": "FP-pakketten",
+  "ovWaiting": "In afwachting",
+  "ovEstimate": "Geschatte FP",
+  "ovLater": "Volgende ontmoetingen"
 }

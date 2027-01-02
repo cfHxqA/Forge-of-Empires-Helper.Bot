@@ -590,5 +590,12 @@
   "bgQuickBoostKey": "Attiva/disattiva Modalità Boost (+ Abbrevia richieste)",
   "bgQuickBoostLabel": "Modalità Boost (+ Abbrevia richieste)",
   "consentCancel": "Annulla",
-  "consentAccept": "Accetta"
+  "consentAccept": "Accetta",
+  "ovFp": "Punti Forge disponibili",
+  "ovOccupied": "Occupati",
+  "ovFree": "Posti liberi",
+  "ovPacks": "Pacchetti di PF",
+  "ovWaiting": "In attesa",
+  "ovEstimate": "PF stimati",
+  "ovLater": "Incontri successivi"
 }

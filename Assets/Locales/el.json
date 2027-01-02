@@ -590,5 +590,12 @@
   "bgQuickBoostKey": "Ενεργοποίηση/απενεργοποίηση Λειτουργία Boost (+ Συντόμευση αιτημάτων)",
   "bgQuickBoostLabel": "Λειτουργία Boost (+ Συντόμευση αιτημάτων)",
   "consentCancel": "Άκυρο",
-  "consentAccept": "Αποδοχή"
+  "consentAccept": "Αποδοχή",
+  "ovFp": "Διαθέσιμοι Πόντοι Forge",
+  "ovOccupied": "Πιασμένες",
+  "ovFree": "Ελεύθερες θέσεις",
+  "ovPacks": "Πακέτα Πόντων Forge",
+  "ovWaiting": "Σε αναμονή",
+  "ovEstimate": "Εκτιμώμενοι πόντοι",
+  "ovLater": "Επόμενες συναντήσεις"
 }
