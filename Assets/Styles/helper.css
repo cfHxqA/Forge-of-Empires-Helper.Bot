@@ -2019,7 +2019,7 @@ nav button[data-helper]:disabled {
 }
 
 /* Navigation and settings */
-#navEdit svg, #navShelf svg {width:18px;height:18px;flex:none;pointer-events:none}
+#navEdit .navGlyph, #navShelf nav .navGlyph {width:18px;height:18px;flex:none;pointer-events:none}
 #navEdit button:focus-visible,#navShelf button:focus-visible {outline:2px solid #fff4bf;outline-offset:-3px}
 section.navSide {width:min(1162px,100%);container-type:inline-size}
 section.navSide.folded #navShelf {display:none}
@@ -2199,7 +2199,7 @@ section.sized #navShelf {flex:1 1 auto}
 .ovStats b {font-size:16px;color:#ffdc81;font-variant-numeric:tabular-nums}
 .ovStats b.ovEmpty {color:#ffa18d}
 .ovRing {width:116px;aspect-ratio:1;flex:none;display:grid;place-items:center;position:relative}
-.ovRing svg {position:absolute;width:100%;height:100%;filter:drop-shadow(0 2px 2px #1e0e08)}
+#cityOverview .ovRing svg {position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 2px 2px #1e0e08)}
 .ovRim {fill:#23130c;stroke:#bc854b;stroke-width:1.5}
 .ovTrack,.ovFill,.ovSegment {fill:none;stroke-width:10;stroke:#664629}
 .ovFill {stroke:#b3c55f}
